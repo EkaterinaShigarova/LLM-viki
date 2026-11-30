@@ -1,0 +1,2 @@
+series_x,series_y,n_levels,n_differences,first_year,last_year,coverage,units,pearson_r_levels,pearson_r_changes,limitations
+bpt-fresh,bpt-discharge,9,8,2015,2023,"БПТ, таблица 1.3.11.1",млн м³,0.980514,0.982749,Две формы водохозяйственного учёта. Описательная корреляция без причинной интерпретации и p.

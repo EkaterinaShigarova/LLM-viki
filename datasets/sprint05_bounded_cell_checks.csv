@@ -1,0 +1,2 @@
+station,depth,substance,observation_period,printed_min,printed_max,statistic,value,unit,source_id,source_sha256,physical_page,original_cell,decision
+т.33,250 м,∑ГХЦГ,2021–2025,"142,7","192,2",mean,"121,9",пг/дм³,official-b4e3fcfe0e41e26ea03b,f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920,170,"(142,7 - 192,2) / 121,9 / 147,7",Исходная ячейка сохранена. Для исправления нужны исходные пробы или издательское уточнение.
