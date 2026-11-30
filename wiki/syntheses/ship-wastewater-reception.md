@@ -54,4 +54,10 @@
 
 [Сводный разбор главы](anthropogenic-pressure-baikal.md).
 
+## Проверка приёма за три последовательные навигации
+
+В 2022 на «Самотлоре» принято 1035,74 т вод, в 2023 — 953,9 т, в 2024 — 1347,2 т. Последний доклад повторяет число 953,9 для 2023 и отдельно указывает 308,3 т нефтесодержащих и 1038,9 т сточных вод за 2024. Приём увеличился после снижения в 2023. Требуются правила категорий, число обслуженных судов и объёмы их образования для сопоставления нагрузки на озеро. [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p224](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-224) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p229](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-229) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p327](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-327)
+
+[Воспроизводимая выборка](../../datasets/sprint05_analysis_points.csv) · [Портовые концентрации](ports-and-petroleum.md).
+
 <!-- HUMAN NOTES -->

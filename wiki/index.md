@@ -99,4 +99,8 @@
 
 [Синтез по корпусу 2015–2025](syntheses/long-term-environmental-dynamics-baikal.md) · [Аудит исходных наборов](../docs/MULTIYEAR_DATA_AUDIT.md) · [Отчёт, графики и инструкции сборки](../docs/MULTIYEAR_ENVIRONMENTAL_DYNAMICS_2015_2025.md).
 
+## Спринт 5. Проверка расхождений и экологическая динамика
+
+[Сводный научный разбор](syntheses/long-term-environmental-dynamics-baikal.md) · [Результаты проверки 12 случаев](../datasets/sprint05_conflict_verification.json) · [Отчёт и графики](../docs/SPRINT_05_SCIENTIFIC_VERIFICATION.md).
+
 <!-- HUMAN NOTES -->

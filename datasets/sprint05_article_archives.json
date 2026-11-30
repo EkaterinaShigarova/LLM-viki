@@ -1,0 +1,52 @@
+{
+  "archives": [
+    {
+      "article": "syntheses/long-term-environmental-dynamics-baikal.md",
+      "sha256": "fdd4feb5e6c40545840ca4f7f2315dc632b6755bf2c18947ae0d212c13c12b30",
+      "path": "data/wiki_updates/versions/fdd4feb5e6c40545840ca4f7f2315dc632b6755bf2c18947ae0d212c13c12b30.md",
+      "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+    },
+    {
+      "article": "syntheses/water-quality-evidence.md",
+      "sha256": "b27b469043b72330898c58628d8d6b858d921634d91419dccfe6335fa8a963af",
+      "path": "data/wiki_updates/versions/b27b469043b72330898c58628d8d6b858d921634d91419dccfe6335fa8a963af.md",
+      "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+    },
+    {
+      "article": "syntheses/river-inputs-2025.md",
+      "sha256": "4307fad9642b640a4c15b76de087792a97528fe780a3682bd0f1d54d0415e6e4",
+      "path": "data/wiki_updates/versions/4307fad9642b640a4c15b76de087792a97528fe780a3682bd0f1d54d0415e6e4.md",
+      "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+    },
+    {
+      "article": "syntheses/bottom-sediment-monitoring.md",
+      "sha256": "15422ca60a1c22f89019ccf9068aaccccaef9db32e3569686e2a40d05c216311",
+      "path": "data/wiki_updates/versions/15422ca60a1c22f89019ccf9068aaccccaef9db32e3569686e2a40d05c216311.md",
+      "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+    },
+    {
+      "article": "syntheses/emissions-and-comparability.md",
+      "sha256": "417513931158c7e0dbc4db023458fe04cfda65fc76bc6ebfad8a3cca17b15c9a",
+      "path": "data/wiki_updates/versions/417513931158c7e0dbc4db023458fe04cfda65fc76bc6ebfad8a3cca17b15c9a.md",
+      "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+    },
+    {
+      "article": "syntheses/air-pollution.md",
+      "sha256": "5b46012a78e85110dc9bde8f13467b7f991b5d49afb2587620e1f6e9de59b571",
+      "path": "data/wiki_updates/versions/5b46012a78e85110dc9bde8f13467b7f991b5d49afb2587620e1f6e9de59b571.md",
+      "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+    },
+    {
+      "article": "syntheses/anthropogenic-pressure-baikal.md",
+      "sha256": "c2647c0b689c534e7aef6c888a3956472fced5871eb454763806b5cf4ba6c335",
+      "path": "data/wiki_updates/versions/c2647c0b689c534e7aef6c888a3956472fced5871eb454763806b5cf4ba6c335.md",
+      "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+    },
+    {
+      "article": "syntheses/ship-wastewater-reception.md",
+      "sha256": "4cec365ed680bba3da035617049f7dee2bb966a45561937dd3020a7db0aaa67c",
+      "path": "data/wiki_updates/versions/4cec365ed680bba3da035617049f7dee2bb966a45561937dd3020a7db0aaa67c.md",
+      "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+    }
+  ]
+}

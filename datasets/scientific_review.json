@@ -2872,7 +2872,7 @@
     "syntheses/river-inputs-2025.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "river-inputs-2025-01",
         "river-inputs-2025-02",
@@ -2886,7 +2886,9 @@
         "hydrology3-20261104-04",
         "hydrology3-20261104-15",
         "water-geochemistry-20261104-16",
-        "sediment-tributary-20261105-16"
+        "sediment-tributary-20261105-16",
+        "sprint05-river-inputs-2025-01",
+        "sprint05-river-inputs-2025-02"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -2896,7 +2898,7 @@
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
       "coverage": "Выбранные смысловые блоки сверены; весь корпус и все атомарные утверждения не объявлены проверенными. Требуется научная рецензия.",
-      "body_sha256": "4a065afcde9ca1ec4504a01c2217ed3c44cf782cf2208b9e28406178b9e05fdb",
+      "body_sha256": "8aae9dd23a581f9462ece8e726f40b48353a073f864cf09b92d7a53db723dd03",
       "open_questions": [
         "Проверить первичные методы интегрирования годового выноса и отбора проб; межтабличное и межтерриториальное сравнение не разрешено автоматически."
       ],
@@ -2991,6 +2993,32 @@
           ],
           "review_method": "Knowledge-base agent reads exact source blocks and selected original figures/tables; no local model; not specialist review",
           "coverage": "Выбранные содержательные блоки сверены с источниками, часть графики/таблиц просмотрена в оригинале; полная атомизация и научная рецензия не заявляются."
+        },
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/river-inputs-2025.md",
+            "sha256": "4307fad9642b640a4c15b76de087792a97528fe780a3682bd0f1d54d0415e6e4",
+            "path": "data/wiki_updates/versions/4307fad9642b640a4c15b76de087792a97528fe780a3682bd0f1d54d0415e6e4.md",
+            "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+          },
+          "previous_body_sha256": "4a065afcde9ca1ec4504a01c2217ed3c44cf782cf2208b9e28406178b9e05fdb",
+          "previous_claim_ids": [
+            "river-inputs-2025-01",
+            "river-inputs-2025-02",
+            "river-inputs-2025-03",
+            "river-inputs-2025-04",
+            "river-inputs-2025-05",
+            "river-inputs-2025-06",
+            "hydrology3-20261104-01",
+            "hydrology3-20261104-02",
+            "hydrology3-20261104-03",
+            "hydrology3-20261104-04",
+            "hydrology3-20261104-15",
+            "water-geochemistry-20261104-16",
+            "sediment-tributary-20261105-16"
+          ],
+          "scope": "Добавлены сопоставления и сверки спринта 5."
         }
       ]
     },
@@ -3013,7 +3041,9 @@
         "air2023-emissions-and-comparability-01",
         "air2023-emissions-and-comparability-02",
         "air2023-emissions-and-comparability-03",
-        "pressure23-emissions-and-comparability"
+        "pressure23-emissions-and-comparability",
+        "sprint05-emissions-and-comparability-01",
+        "sprint05-emissions-and-comparability-02"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -3022,10 +3052,11 @@
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
         "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
         "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
-        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391"
       },
       "coverage": "Прежние выбранные сверки сохранены. Новые блоки 2023 проверены локально; сопоставление 2019/2024 использует зарегистрированные выдержки, без нового локального подтверждения. Полная атомизация/научная рецензия не заявлены. Дополнено проверенным блоком главы 1.3 за 2023.",
-      "body_sha256": "f716d89d3368ddedd5fc4084c86a68e276507a9f1f6ed6351ca78f7b7e82da79",
+      "body_sha256": "2fdacbb2309025f6b0aeedeab489f0a08c2779fbc13fb37631ebde684c1e4a7b",
       "open_questions": [
         "Независимо установить преемственность источников разных компаний; не объединять ряды по одному названию.",
         "Охват сети и интервалы нормативов атмосферного мониторинга 2024 года",
@@ -3276,6 +3307,34 @@
             "air2020-emissions-and-comparability-02"
           ],
           "scope": "Добавлено полное исследование атмосферного раздела 2023 и сопоставление пяти лет. Прежние научные блоки и HUMAN NOTES сохранены."
+        },
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/emissions-and-comparability.md",
+            "sha256": "417513931158c7e0dbc4db023458fe04cfda65fc76bc6ebfad8a3cca17b15c9a",
+            "path": "data/wiki_updates/versions/417513931158c7e0dbc4db023458fe04cfda65fc76bc6ebfad8a3cca17b15c9a.md",
+            "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+          },
+          "previous_body_sha256": "f716d89d3368ddedd5fc4084c86a68e276507a9f1f6ed6351ca78f7b7e82da79",
+          "previous_claim_ids": [
+            "emissions-and-comparability-01",
+            "emissions-and-comparability-02",
+            "emissions-and-comparability-03",
+            "emissions-and-comparability-04",
+            "night-air2024_complete-20261109-07",
+            "night-air2024_complete-20261109-08",
+            "night-air2019_complete-20261109-04",
+            "air2018-emissions-and-comparability-01",
+            "air2018-emissions-and-comparability-02",
+            "air2020-emissions-and-comparability-01",
+            "air2020-emissions-and-comparability-02",
+            "air2023-emissions-and-comparability-01",
+            "air2023-emissions-and-comparability-02",
+            "air2023-emissions-and-comparability-03",
+            "pressure23-emissions-and-comparability"
+          ],
+          "scope": "Добавлены сопоставления и сверки спринта 5."
         }
       ]
     },
@@ -4458,7 +4517,10 @@
         "water-geochemistry-20261104-15",
         "sediment-tributary-20261105-15",
         "snow2023-water-quality-evidence-01",
-        "soz25-water-quality-evidence-depth"
+        "soz25-water-quality-evidence-depth",
+        "sprint05-water-quality-evidence-01",
+        "sprint05-water-quality-evidence-02",
+        "sprint05-water-quality-evidence-03"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -4471,7 +4533,7 @@
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
       "coverage": "Прежние выбранные сверки сохранены;новые блоки1.2.7за2023 и сопоставление программ проверены локально. Полная атомизация и научная рецензия не заявляются. Дополнительно сверены выбранные блоки о токсикантах и ограничения сопоставимости.",
-      "body_sha256": "82ddb3e0076662b055954c85a0fe4c73ef3a9be2bd23be3911464203ea0d5161",
+      "body_sha256": "4bbf97336cd3b3d18a01c0e25b8eba5b8609866b452257f91d9492f1938ad31f",
       "open_questions": [
         "Получить журналы проб и правила агрегации: фенолы 70–5 и 7–7 за 2024 пока не согласованы."
       ],
@@ -4590,6 +4652,32 @@
             "sediment-tributary-20261105-15"
           ],
           "scope": "Добавлен раздел1.2.7за2023:осадки,снег,снежная химия;прежние блоки и HUMAN NOTES сохранены."
+        },
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/water-quality-evidence.md",
+            "sha256": "b27b469043b72330898c58628d8d6b858d921634d91419dccfe6335fa8a963af",
+            "path": "data/wiki_updates/versions/b27b469043b72330898c58628d8d6b858d921634d91419dccfe6335fa8a963af.md",
+            "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+          },
+          "previous_body_sha256": "82ddb3e0076662b055954c85a0fe4c73ef3a9be2bd23be3911464203ea0d5161",
+          "previous_claim_ids": [
+            "water-quality-evidence-01",
+            "water-quality-evidence-02",
+            "water-quality-evidence-03",
+            "water-quality-evidence-04",
+            "water-quality-evidence-05",
+            "water-quality-evidence-06",
+            "water-quality-evidence-07",
+            "water-quality-evidence-knowledge-20261104-1",
+            "water-geochemistry-20261104-14",
+            "water-geochemistry-20261104-15",
+            "sediment-tributary-20261105-15",
+            "snow2023-water-quality-evidence-01",
+            "soz25-water-quality-evidence-depth"
+          ],
+          "scope": "Добавлены сопоставления и сверки спринта 5."
         }
       ]
     },
@@ -4670,7 +4758,9 @@
         "air2023-air-pollution-04",
         "air2023-air-pollution-05",
         "soz25-air-pollution-stations",
-        "pressure23-air-pollution"
+        "pressure23-air-pollution",
+        "sprint05-air-pollution-01",
+        "sprint05-air-pollution-02"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -4684,7 +4774,7 @@
         "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d"
       },
       "coverage": "Прежние выбранные сверки сохранены. Новые блоки 2023 проверены локально; сопоставление 2019/2024 использует зарегистрированные выдержки, без нового локального подтверждения. Полная атомизация/научная рецензия не заявлены. Дополнительно сверены выбранные блоки о токсикантах и ограничения сопоставимости. Дополнено проверенным блоком главы 1.3 за 2023.",
-      "body_sha256": "3574832ecc8177a384f515e19ae4212c04dc6c162205c01ef5ee9e270c17794b",
+      "body_sha256": "92b58eff8ac0e3c2be91f56ed1eb53a2e662df48f8b26f9c937c65643f625346",
       "open_questions": [
         "Проверить состав источников предприятий, методы учёта и связь выбросов с измеренными концентрациями.",
         "Охват сети и интервалы нормативов атмосферного мониторинга 2024 года",
@@ -4988,6 +5078,47 @@
             "air2020-air-pollution-04"
           ],
           "scope": "Добавлено полное исследование атмосферного раздела 2023 и сопоставление пяти лет. Прежние научные блоки и HUMAN NOTES сохранены."
+        },
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/air-pollution.md",
+            "sha256": "5b46012a78e85110dc9bde8f13467b7f991b5d49afb2587620e1f6e9de59b571",
+            "path": "data/wiki_updates/versions/5b46012a78e85110dc9bde8f13467b7f991b5d49afb2587620e1f6e9de59b571.md",
+            "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+          },
+          "previous_body_sha256": "3574832ecc8177a384f515e19ae4212c04dc6c162205c01ef5ee9e270c17794b",
+          "previous_claim_ids": [
+            "air-pollution-01",
+            "air-pollution-02",
+            "air-pollution-03",
+            "air-pollution-04",
+            "air-pollution-05",
+            "night-air2024_complete-20261109-01",
+            "night-air2024_complete-20261109-02",
+            "night-air2024_complete-20261109-03",
+            "night-air2024_complete-20261109-04",
+            "night-air2024_complete-20261109-05",
+            "night-air2024_complete-20261109-06",
+            "night-air2019_complete-20261109-01",
+            "night-air2019_complete-20261109-02",
+            "night-air2019_complete-20261109-03",
+            "air2018-air-pollution-01",
+            "air2018-air-pollution-02",
+            "air2018-air-pollution-03",
+            "air2020-air-pollution-01",
+            "air2020-air-pollution-02",
+            "air2020-air-pollution-03",
+            "air2020-air-pollution-04",
+            "air2023-air-pollution-01",
+            "air2023-air-pollution-02",
+            "air2023-air-pollution-03",
+            "air2023-air-pollution-04",
+            "air2023-air-pollution-05",
+            "soz25-air-pollution-stations",
+            "pressure23-air-pollution"
+          ],
+          "scope": "Добавлены сопоставления и сверки спринта 5."
         }
       ]
     },
@@ -6192,7 +6323,8 @@
         "ship-wastewater-reception-knowledge-20261104-2",
         "ship-wastewater-reception-knowledge-20261104-3",
         "ship-wastewater-reception-knowledge-20261104-4",
-        "pressure23-ship-wastewater-reception"
+        "pressure23-ship-wastewater-reception",
+        "sprint05-ship-wastewater-reception-01"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -6201,13 +6333,34 @@
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки."
       ],
-      "body_sha256": "4159c1d56164d5ad84c7b5e2d51d528f8b04a6d3d2334f7712bf1bcabc87c8dc",
+      "body_sha256": "62f69ea0506c59e34eb3a5659e13b1cf00411d01e7041bc47d5cad569f26c0d4",
       "source_revisions": {
         "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
         "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
-        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
-      "review_method": "Codex selected source-to-note synthesis and provenance validation; not specialist review"
+      "review_method": "Codex selected source-to-note synthesis and provenance validation; not specialist review",
+      "review_history": [
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/ship-wastewater-reception.md",
+            "sha256": "4cec365ed680bba3da035617049f7dee2bb966a45561937dd3020a7db0aaa67c",
+            "path": "data/wiki_updates/versions/4cec365ed680bba3da035617049f7dee2bb966a45561937dd3020a7db0aaa67c.md",
+            "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+          },
+          "previous_body_sha256": "4159c1d56164d5ad84c7b5e2d51d528f8b04a6d3d2334f7712bf1bcabc87c8dc",
+          "previous_claim_ids": [
+            "ship-wastewater-reception-knowledge-20261104-1",
+            "ship-wastewater-reception-knowledge-20261104-2",
+            "ship-wastewater-reception-knowledge-20261104-3",
+            "ship-wastewater-reception-knowledge-20261104-4",
+            "pressure23-ship-wastewater-reception"
+          ],
+          "scope": "Добавлены сопоставления и сверки спринта 5."
+        }
+      ]
     },
     "syntheses/hunting-resources-irkutsk-bpt.md": {
       "status": "ai_source_checked",
@@ -6791,7 +6944,7 @@
       "reviewed_at": "2026-11-30",
       "human_confirmation": null,
       "scientific_review_required": true,
-      "body_sha256": "5e04197c43e9a1ad9510d505ea5e5744d2f247d8c12016e6a1f95239b5ed121c",
+      "body_sha256": "5ac92e46c7c43f70d265646624ada1e6f9870aad0ae05a071a1ecdb4039bd907",
       "source_revisions": {
         "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
@@ -6809,11 +6962,36 @@
         "sediment-tributary-20261105-06",
         "sediment-tributary-20261105-07",
         "soz25-bottom-sediment-monitoring-matrix",
-        "soz25-bottom-sediment-monitoring-series"
+        "soz25-bottom-sediment-monitoring-series",
+        "sprint05-bottom-sediment-monitoring-01",
+        "sprint05-bottom-sediment-monitoring-02"
       ],
       "coverage": "Выбранные смысловые блоки сверены; весь корпус и все атомарные утверждения не объявлены проверенными. Требуется научная рецензия. Дополнительно сверены выбранные блоки о токсикантах и ограничения сопоставимости.",
       "review_method": "Agent reads original scientific text, selected plots/tables and source context; not specialist review",
-      "review_history": []
+      "review_history": [
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/bottom-sediment-monitoring.md",
+            "sha256": "15422ca60a1c22f89019ccf9068aaccccaef9db32e3569686e2a40d05c216311",
+            "path": "data/wiki_updates/versions/15422ca60a1c22f89019ccf9068aaccccaef9db32e3569686e2a40d05c216311.md",
+            "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+          },
+          "previous_body_sha256": "5e04197c43e9a1ad9510d505ea5e5744d2f247d8c12016e6a1f95239b5ed121c",
+          "previous_claim_ids": [
+            "sediment-tributary-20261105-01",
+            "sediment-tributary-20261105-02",
+            "sediment-tributary-20261105-03",
+            "sediment-tributary-20261105-04",
+            "sediment-tributary-20261105-05",
+            "sediment-tributary-20261105-06",
+            "sediment-tributary-20261105-07",
+            "soz25-bottom-sediment-monitoring-matrix",
+            "soz25-bottom-sediment-monitoring-series"
+          ],
+          "scope": "Добавлены сопоставления и сверки спринта 5."
+        }
+      ]
     },
     "syntheses/baikal-golomyanka.md": {
       "review_history": [],
@@ -8820,7 +8998,11 @@
         "pressure23-synthesis-14",
         "pressure23-comparison-187",
         "pressure23-comparison-188",
-        "pressure23-comparison-209"
+        "pressure23-comparison-209",
+        "sprint05-anthropogenic-pressure-baikal-01",
+        "sprint05-anthropogenic-pressure-baikal-02",
+        "sprint05-anthropogenic-pressure-baikal-03",
+        "sprint05-anthropogenic-pressure-baikal-04"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -8830,7 +9012,39 @@
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
       "coverage": "Выбранные утверждения PDF198–251 доклада 2023 и три прямые сверки с докладами 2021 и 2024.",
-      "body_sha256": "ae7308c827b37a246165e8336f2274de19d53ad2ccbc79493b2c9ab55f3a8ed2"
+      "body_sha256": "7a5af330207ca789b92d462b41a97a6d4408f46f12a1b24d4bb7890967bafc07",
+      "review_history": [
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/anthropogenic-pressure-baikal.md",
+            "sha256": "c2647c0b689c534e7aef6c888a3956472fced5871eb454763806b5cf4ba6c335",
+            "path": "data/wiki_updates/versions/c2647c0b689c534e7aef6c888a3956472fced5871eb454763806b5cf4ba6c335.md",
+            "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+          },
+          "previous_body_sha256": "ae7308c827b37a246165e8336f2274de19d53ad2ccbc79493b2c9ab55f3a8ed2",
+          "previous_claim_ids": [
+            "pressure23-synthesis-01",
+            "pressure23-synthesis-02",
+            "pressure23-synthesis-03",
+            "pressure23-synthesis-04",
+            "pressure23-synthesis-05",
+            "pressure23-synthesis-06",
+            "pressure23-synthesis-07",
+            "pressure23-synthesis-08",
+            "pressure23-synthesis-09",
+            "pressure23-synthesis-10",
+            "pressure23-synthesis-11",
+            "pressure23-synthesis-12",
+            "pressure23-synthesis-13",
+            "pressure23-synthesis-14",
+            "pressure23-comparison-187",
+            "pressure23-comparison-188",
+            "pressure23-comparison-209"
+          ],
+          "scope": "Добавлены сопоставления и сверки спринта 5."
+        }
+      ]
     },
     "syntheses/long-term-environmental-dynamics-baikal.md": {
       "status": "ai_source_checked",
@@ -8849,7 +9063,9 @@
         "multiyear-synthesis-10",
         "multiyear-synthesis-11",
         "multiyear-synthesis-12",
-        "multiyear-synthesis-13"
+        "multiyear-synthesis-13",
+        "sprint05-long-term-environmental-dynamics-baikal-01",
+        "sprint05-long-term-environmental-dynamics-baikal-02"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -8862,7 +9078,35 @@
         "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920"
       },
       "coverage": "Выбранные числовые и методические результаты из источниковых наборов 2015–2025; проверены указанные ссылки.",
-      "body_sha256": "acf04796126a2ffed4560e13290ec8c021a403acbdf757ca8fb10cbf3f233fea"
+      "body_sha256": "f8b2220e4d7d9e4f613c4df9852aef69fed6408860ca755b44e73d096a1abdf9",
+      "review_history": [
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/long-term-environmental-dynamics-baikal.md",
+            "sha256": "fdd4feb5e6c40545840ca4f7f2315dc632b6755bf2c18947ae0d212c13c12b30",
+            "path": "data/wiki_updates/versions/fdd4feb5e6c40545840ca4f7f2315dc632b6755bf2c18947ae0d212c13c12b30.md",
+            "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4"
+          },
+          "previous_body_sha256": "acf04796126a2ffed4560e13290ec8c021a403acbdf757ca8fb10cbf3f233fea",
+          "previous_claim_ids": [
+            "multiyear-synthesis-01",
+            "multiyear-synthesis-02",
+            "multiyear-synthesis-03",
+            "multiyear-synthesis-04",
+            "multiyear-synthesis-05",
+            "multiyear-synthesis-06",
+            "multiyear-synthesis-07",
+            "multiyear-synthesis-08",
+            "multiyear-synthesis-09",
+            "multiyear-synthesis-10",
+            "multiyear-synthesis-11",
+            "multiyear-synthesis-12",
+            "multiyear-synthesis-13"
+          ],
+          "scope": "Добавлены сопоставления и сверки спринта 5."
+        }
+      ]
     }
   },
   "issues": [

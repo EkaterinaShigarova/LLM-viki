@@ -1165,4 +1165,8 @@
 
 [Динамика воды, воздуха, отложений, биоресурсов и хозяйственной деятельности](syntheses/long-term-environmental-dynamics-baikal.md) · [Реестр наборов](../datasets/multiyear_dataset_registry.json) · [Реестр сопоставимости](../datasets/multiyear_comparability.csv).
 
+## Научная верификация динамики 2015–2025
+
+[Динамика Байкала и БПТ](syntheses/long-term-environmental-dynamics-baikal.md) · [Реестр выводов](../datasets/sprint05_analysis_results.csv) · [Сверка противоречий](../docs/SPRINT_05_SCIENTIFIC_VERIFICATION.md).
+
 <!-- HUMAN NOTES -->

@@ -109,4 +109,12 @@
 
 [Сводный разбор главы](anthropogenic-pressure-baikal.md).
 
+## Сопоставление трёх зон и проверка различий внутри программ
+
+В таблице 4.9 за 2025 опубликованы средние бенз(а)пирена для Байкальска 0,29, Листвянки 0,34 и Усть-Баргузина 7,2 нг/м³. В рисунке 4.28 для тех же пунктов напечатаны 0,32, 0,34 и 9,2. По обоим представлениям Усть-Баргузин имеет наиболее высокое значение среди этих трёх пунктов. Расхождения касаются Байкальска и Усть-Баргузина. У Листвянки совпадение. Средние по трём станциям нельзя распространить на всю ЦЭЗ. [official-b4e3fcfe0e41e26ea03b:p166](../sources/official-b4e3fcfe0e41e26ea03b.md#page-166) [official-b4e3fcfe0e41e26ea03b:p168](../sources/official-b4e3fcfe0e41e26ea03b.md#page-168)
+
+Годовые средние бенз(а)пирена по трём строкам БЭЗ в 2023 году составили 6,7 нг/м³ в Улан-Удэ, 5,3 в Петровске-Забайкальском и 9,5 по строке Селенгинска, включающей Брянск. Для сравнения с данными ЦЭЗ и ЭЗАВ нужны те же интервалы осреднения, версии нормативов и покрытие постов. Отдельная динамика SO₂ 975,903 → 1387,158 т за 2020–2024 характеризует выбросы от сжигания топлива всего Слюдянского муниципального района. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p167](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-167) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p171](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-171) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p172](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-172) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p141](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-141)
+
+[Станционные и районные расчёты](../../datasets/sprint05_analysis_results.csv) · [Валовые выбросы БЭК](emissions-and-comparability.md).
+
 <!-- HUMAN NOTES -->

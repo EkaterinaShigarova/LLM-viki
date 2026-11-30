@@ -13,10 +13,17 @@ STATUSES = {"RESOLVED", "PARTIALLY_RESOLVED", "UNRESOLVED"}
 
 
 def calculate(expression):
-    operation, left, right = re.fullmatch(
-        r"(rate|share_change_final|scale)\((\d+(?:\.\d+)?),(\d+(?:\.\d+)?)\)", expression
-    ).groups()
-    first, second = Decimal(left), Decimal(right)
+    match = re.fullmatch(r"(rate|share_change_final|scale|difference|sum)\((\d+(?:\.\d+)?(?:,\d+(?:\.\d+)?)+)\)",
+                         expression)
+    if not match:
+        raise ValueError(f"Invalid arithmetic expression: {expression}")
+    operation, operands = match.groups()
+    numbers = [Decimal(value) for value in operands.split(",")]
+    if operation == "sum":
+        return sum(numbers)
+    first, second = numbers
+    if operation == "difference":
+        return second - first
     if operation == "scale":
         return first * second
     denominator = first if operation == "rate" else second

@@ -88,4 +88,12 @@
 
 Для водных и седиментных рядов приоритетны первичные метаданные проб. Для воздушных рядов нужны паспорта постов, определения интервалов осреднения и соответствующие версии нормативов. Для хозяйственных рядов необходимы неизменный состав респондентов, даты смены методики и привязка ведомственных итогов к границам БПТ. [Тематические статьи](../index.md) · [Исследовательский отчёт](../../docs/MULTIYEAR_ENVIRONMENTAL_DYNAMICS_2015_2025.md).
 
+## Что изменилось после повторной сверки
+
+Десятилетний ряд выбросов БЭК в ЭЗАВ составлен по совпадающим отчётным значениям на стыках 2021, 2022 и 2023 годов. Из десяти значений 2015–2024 минимум приходится на 2021, 185,648 тыс. т, максимум на 2024, 244,681 тыс. т. Экспериментальный тест Манна — Кендалла дал τ = 0,289 и номинальное p = 0,291. Три последовательных повышения после 2021 года подтверждены. Для вывода о едином монотонном изменении всего периода этого недостаточно. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p187](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-187) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p200](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-200) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p166](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-166)
+
+Уточнение базы сравнения изменило чтение двух прежних вопросов. Для выбросов БЭК итог 231,400 подтверждён в тыс. т/год в продолжении таблицы. Для вылова 553,1 т в 2023 году ниже его уровня 2014–2016 и на 5,4 т выше 2022 года. Для выводов о запасе рыбы нужны независимые оценки биомассы и учёт усилия. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p200](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-200) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p221](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-221) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p222](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-222) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p225](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-225)
+
+[Отчёт спринта](../../docs/SPRINT_05_SCIENTIFIC_VERIFICATION.md) · [Пространственная сверка воды](water-quality-evidence.md) · [Расчёты выбросов](emissions-and-comparability.md) · [Водохозяйственная статистика](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

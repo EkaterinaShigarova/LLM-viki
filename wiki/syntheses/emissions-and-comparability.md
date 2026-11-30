@@ -89,4 +89,12 @@
 
 [Сводный разбор главы](anthropogenic-pressure-baikal.md).
 
+## Ряд предприятий БЭК за 2015–2024
+
+Доклад 2021 даёт 2015–2021, включая 185,648 тыс. т за 2021. Продолжение таблицы предприятий в докладе 2023 повторяет строку 2021 и даёт 213,922 и 231,400 тыс. т за 2022 и 2023. В докладе 2024 эти две цифры повторены вместе с 244,681 тыс. т за 2024. Кроме общих масс, по всем общим годам сверены твёрдые вещества, SO₂, оксиды азота и прочие. Повторы учтены по одному разу. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p187](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-187) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p200](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-200) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p166](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-166)
+
+Для валовой массы, n = 10, наклон Сена +2,21 тыс. т за год, линейный наклон +2,02 тыс. т за год, коэффициент вариации 8,22 %. После удаления обоих крайних лет наклон Сена +2,00. Точный двусторонний тест Манна — Кендалла даёт номинальное p = 0,291 при допущении обменности рангов. Для SO₂ знак наклона Сена меняется после удаления крайних лет. Оснований для долгосрочного монотонного вывода недостаточно. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p187](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-187) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p200](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-200) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p166](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-166)
+
+[Таблицы и метод расчёта](../../docs/SPRINT_05_SCIENTIFIC_VERIFICATION.md#sprint05-statistics) · [График ряда](../../docs/figures/sprint05/thermal-2015-2024.png) · [Концентрации воздуха](air-pollution.md).
+
 <!-- HUMAN NOTES -->
