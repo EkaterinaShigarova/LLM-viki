@@ -113,4 +113,20 @@
 - [Доклад 2023: подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hydrology.md).
 - [Доклад 2024: подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/hydrology.md).
 
+## Ангаро-Енисейский каскад в докладе за 2023 год
+
+В 2023 году режим Иркутского водохранилища определялся условиями постановления № 379. Доклад связывает работу каскада с уровнем Байкала, стоком, боковым притоком, навигацией, водозабором, безопасностью гидросооружений и осенне-зимним запасом воды. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p194](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-194)
+
+Доклад сообщает о полезном притоке в Байкал 76,51 км³ в 2023 году при норме 61,9 км³ и 57,8 км³ в 2022 году. Для III и IV кварталов приведены 131 % и 305 % нормы. Период расчёта нормы не указан. В таблице 1.3.1.1.2 факт полезного притока записан как 81931 над 2598: без подтверждения формата и определения показателя эти записи не объединены. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p195](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-195) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p196](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-196)
+
+Для Байкала таблица и авторский вывод дают минимум 456,14 и максимум 457,15 м ТО, а на графике верхняя подпись ряда 2023 — 457,14 м ТО. График обозначает средний уровень, таблица — максимум за период наполнения. Без первичного ряда разницу 0,01 м нельзя уверенно объяснить округлением или разной статистикой. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p195](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-195) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p196](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-196) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p197](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-197)
+
+Сброс через Иркутский гидроузел составлял 1450–3400 м³/с. Авторы считают, что уровни Байкала остались в диапазоне 455,54–457,85 м ТО по № 379. На графике дополнительно показаны отметки 456,0 и 457,0 м ТО для средней водности. Утверждение авторов о широком диапазоне не заменяет проверки условий применения отдельных порогов. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p195](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-195) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p196](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-196) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p197](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-197)
+
+Для Усть-Илимского и Богучанского водохранилищ авторы приравняли минимальные и максимальные притоки к сбросам вышележащих гидроузлов. Причина — закрытие водомерных постов на притоках. Эти экстремумы имеют статус принятой оценки. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p196](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-196)
+
+Авторы связывают навигацию 2023 года с запасом воды, накопленным в 2022 году, и описывают принудительную предполоводную сработку для пропуска половодья и паводка. Изменение правил использования Иркутского водохранилища — Байкала сформулировано как рекомендация с учётом гидрологических изменений и исследований СО РАН. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p198](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-198)
+
+[Подробный конспект PDF194–198](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) содержит обе таблицы, подписи рисунка, структуру гидроузлов, выработку и другие открытые вопросы.
+
 <!-- HUMAN NOTES -->

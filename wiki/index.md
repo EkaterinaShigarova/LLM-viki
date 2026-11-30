@@ -42,6 +42,8 @@
 - [Осадки и снежный покров БПТ: региональный режим и масштабы измерений](syntheses/precipitation-snow-regime.md)
 - [Охраняемые территории: наблюдения, посещение и природоохранная работа](syntheses/protected-areas-management.md)
 - [Радиационный мониторинг БПТ: среды, станции и границы выводов](syntheses/radiation-monitoring.md)
+
+- [Каскад ГЭС и регулирование Байкала, 2023](notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) · [Синтез о регулировании](syntheses/water-level-regulation.md).
 - [Притоки Байкала: водный сток и вынос веществ в 2024–2025 годах](syntheses/river-inputs-2025.md)
 - [Авандельта Селенги: донные отложения и грунтовая вода](syntheses/selenga-sediments.md)
 - [Селенгинское мелководье: планктон, микрофлора и донные сообщества](syntheses/selenga-shallows-communities.md)

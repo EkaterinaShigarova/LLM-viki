@@ -2921,6 +2921,46 @@
         "source_authenticity": "mirror_unverified",
         "statement": "Источниковое гидрологическое дополнение: периоды, единицы, территории и ограничения сохранены в статье/конспектах.",
         "review": "Codex source reading; not specialist approval"
+      },
+      {
+        "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+        "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "report_year": 2023,
+        "page": 194,
+        "quote": "Эти   гидроэлектростанции   функционируют Режимы работы гидроузлов",
+        "statement": "Режим Ангарского каскада и цели регулирования"
+      },
+      {
+        "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+        "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "report_year": 2023,
+        "page": 195,
+        "quote": "457,14       УВ макс 457,0 м ТО (ПП РФ № 234, № 97, № 626, № 1667, № 654, № 379 (средняя водность)",
+        "statement": "Годовой полезный приток и подписи уровней"
+      },
+      {
+        "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+        "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "report_year": 2023,
+        "page": 196,
+        "quote": "Иркутское                              4571          4561         456,46         456,75         456,14          457,15         76601         81931                                    68212        водохранилище",
+        "statement": "Таблица режимов и ограничение водомерных наблюдений"
+      },
+      {
+        "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+        "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "report_year": 2023,
+        "page": 197,
+        "quote": "мум 457,15 м ТО, минимум 456,14 м ТО — находились в пределах диапа-",
+        "statement": "Предельные отметки и характеристики водохранилищ"
+      },
+      {
+        "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+        "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "report_year": 2023,
+        "page": 198,
+        "quote": "3. Запасы водных ресурсов, накопленные в 2022 году в водохранилищах",
+        "statement": "Навигация, предполоводная сработка и рекомендация авторов"
       }
     ],
     "syntheses/bcbk-legacy.md": [

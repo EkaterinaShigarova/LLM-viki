@@ -425,6 +425,8 @@
 
 ## Озеро Байкал и Ангара
 
+- [Байкал, Ангара и Енисей — каскад ГЭС](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) · [Синтез о регулировании](../syntheses/water-level-regulation.md).
+
 - [2015: приём судовых вод на Самотлоре и классификационный учёт флота](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/ship-wastewater.md) — доклад 2015.
 - [2022: судовой приём вод, категории и продолжение таблицы](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/ship-water.md) — доклад 2022.
 

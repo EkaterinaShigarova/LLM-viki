@@ -1527,4 +1527,8 @@
 
 [Главный индекс](../index.md)
 
+## Уровни, приток и сброс в Ангарском каскаде
+
+- [Режимы водохранилищ — приток, сброс, уровни, объёмы, выработка](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) · [Синтез о регулировании](../syntheses/water-level-regulation.md).
+
 <!-- HUMAN NOTES -->

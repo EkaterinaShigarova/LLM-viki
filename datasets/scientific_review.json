@@ -5822,7 +5822,7 @@
     "syntheses/water-level-regulation.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "water-level-regulation-01",
         "water-level-regulation-02",
@@ -5839,7 +5839,13 @@
         "hydrology2-20261104-04",
         "hydrology2-20261104-05",
         "hydrology2-20261104-06",
-        "hydrology2-20261104-07"
+        "hydrology2-20261104-07",
+        "cascade2023-regime",
+        "cascade2023-inflow",
+        "cascade2023-levels",
+        "cascade2023-limits",
+        "cascade2023-posts",
+        "cascade2023-conclusions"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -5855,8 +5861,8 @@
         "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
-      "coverage": "Прежние проверенные утверждения сохранены; добавлены выбранные блоки из пяти новых конспектов. Основные разделы 2015–2024 представлены, полная атомизация всех таблиц и независимая проверка методик не заявляются.",
-      "body_sha256": "6ee41a4538be276c49677018391b76560dcfeb050c945d7fd2f4c6aff76cd3ae",
+      "coverage": "Прежние проверенные утверждения сохранены; добавлены выбранные блоки из пяти новых конспектов. Основные разделы 2015–2024 представлены, полная атомизация всех таблиц и независимая проверка методик не заявляются. Дополнительно сверены выбранные утверждения раздела 1.3.1.1 доклада 2023, PDF194–198.",
+      "body_sha256": "948bcceb8fd8bf7cf5597a326f5d474f3ab923c2b721d85b069440277e45f523",
       "open_questions": [
         "Запросить первичный уровенный ряд и уточнение нормы: напечатанные 0,5 м расходятся с арифметическими 0,05 м."
       ],
@@ -13099,6 +13105,329 @@
       "conclusion": "Сохранены исходные значения и формулировки. Не исправлять по предположению.",
       "next_step": "Получить методики, протоколы и редакционное уточнение; независимо изучить радиационный раздел2022.",
       "specialist_required": true
+    },
+    {
+      "id": "cascade2023-table-format",
+      "title": "Формат объёмов PDF196 и сопоставимость с прозой",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "cascade2023-inflow"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 195,
+          "quote": "457,14       УВ макс 457,0 м ТО (ПП РФ № 234, № 97, № 626, № 1667, № 654, № 379 (средняя водность)"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 195,
+          "quote": "456,35"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 195,
+          "quote": "лезный приток в озеро Байкал в первом полуго-  Байкал составил 76,51 км³, что значительно пре-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 195,
+          "quote": "В 2023 году в бассейне Ангарских водохранилищ  от нормы, а в четвертом квартале — 305 % от нор-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 195,
+          "quote": "6300-130%"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "Иркутское                              4571          4561         456,46         456,75         456,14          457,15         76601         81931                                    68212        водохранилище"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "нию Правительства Российской Фе-      дохранилище составил 38,09 км³, что значи-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "2.  По Усть-Илимскому и Богучанскому                                       К 1 мая 2023 года Братское водохранилище         водохранилищам данные по боковому                                           было  сработано  до отметки  397,68 м  БС,          притоку не предоставляются по при-                                                в то время как уровень принудительной предпо-         чине закрытия водомерных постов                                              ловодной сработки (УППС) составляет 400,23 м         на притоках водохранилищ, соот-                                               БС. В дальнейшем началось наполнение водо-          ветственно минимальные и макси-                                               хранилища, и к 15 октября 2023 года уровень         мальные притоки к водохранилищам                                           воды достиг отметки 401,66 м БС, что близко         приняты равными сбросам с вышеле-                                                к нормальному  подпорному  уровню  (НПУ)        жащих водохранилищ.                                                в 401,73 м БС и соответствует среднемноголет-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "37875                                                                                                                       36771                                                                                                                                б ------                                                                                                                 б -------                                                                                                                                     1201                               401,73         392          399,61         400,73         397,68         401,66          1166                                                      101641        Братское вдхр."
+        }
+      ],
+      "conclusion": "Исходные значения сохранены раздельно.",
+      "source_versions": [
+        "Доклад 2023, drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi, PDF195, 196."
+      ],
+      "next_step": "Нужны авторская таблица и единицы верхних строк: 81931/2598 против 76,51 км³, боковой 37875/1201 и суммарный 106150/3366 против названного в прозе общего 38,09 км³. Отдельно проверить формат 4571, 4561 и 3623."
+    },
+    {
+      "id": "cascade2023-level",
+      "title": "Подпись максимума, статистика уровня и условия регулирования",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "cascade2023-levels",
+        "cascade2023-limits"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 195,
+          "quote": "457,14       УВ макс 457,0 м ТО (ПП РФ № 234, № 97, № 626, № 1667, № 654, № 379 (средняя водность)"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 195,
+          "quote": "456,35"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 195,
+          "quote": "лезный приток в озеро Байкал в первом полуго-  Байкал составил 76,51 км³, что значительно пре-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 195,
+          "quote": "В 2023 году в бассейне Ангарских водохранилищ  от нормы, а в четвертом квартале — 305 % от нор-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 195,
+          "quote": "6300-130%"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "Иркутское                              4571          4561         456,46         456,75         456,14          457,15         76601         81931                                    68212        водохранилище"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "нию Правительства Российской Фе-      дохранилище составил 38,09 км³, что значи-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "2.  По Усть-Илимскому и Богучанскому                                       К 1 мая 2023 года Братское водохранилище         водохранилищам данные по боковому                                           было  сработано  до отметки  397,68 м  БС,          притоку не предоставляются по при-                                                в то время как уровень принудительной предпо-         чине закрытия водомерных постов                                              ловодной сработки (УППС) составляет 400,23 м         на притоках водохранилищ, соот-                                               БС. В дальнейшем началось наполнение водо-          ветственно минимальные и макси-                                               хранилища, и к 15 октября 2023 года уровень         мальные притоки к водохранилищам                                           воды достиг отметки 401,66 м БС, что близко         приняты равными сбросам с вышеле-                                                к нормальному  подпорному  уровню  (НПУ)        жащих водохранилищ.                                                в 401,73 м БС и соответствует среднемноголет-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "37875                                                                                                                       36771                                                                                                                                б ------                                                                                                                 б -------                                                                                                                                     1201                               401,73         392          399,61         400,73         397,68         401,66          1166                                                      101641        Братское вдхр."
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "мум 457,15 м ТО, минимум 456,14 м ТО — находились в пределах диапа-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "Установленная мощность (МВт)                                                       -                             662,4                     4500                      3840                     3000"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "Полезный объем между НПУ и УМО, км³                                   31,5                          0,045                         35,45                             2,74                           2,30"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "валось 17 и 19 октября.                        2750-4750 куб. м/с. Повышенные сбросные рас-"
+        }
+      ],
+      "conclusion": "Исходные значения сохранены раздельно.",
+      "source_versions": [
+        "Доклад 2023, drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi, PDF195, 196, 197."
+      ],
+      "next_step": "Сверить первичный ряд и осреднение 457,14/457,15 м ТО, а также применение отметок 456,0–457,0 и 455,54–457,85 при различной водности и подпись «УВ макс 456,0»."
+    },
+    {
+      "id": "cascade2023-energy",
+      "title": "Охват мощностей и выработки",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 194,
+          "quote": "Эти   гидроэлектростанции   функционируют Режимы работы гидроузлов"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 194,
+          "quote": "■    9002 МВт, а годовая выработка электроэнергии        обеспечения судоходных уровней"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 194,
+          "quote": "энергетической    инфраструктуры    России  выработано 73,09 млрд. кВтч электроэнергии,"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 194,
+          "quote": "Иркутской ГЭС составляет 59,89 км³, что увели-        в нижних бьефах;"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "мум 457,15 м ТО, минимум 456,14 м ТО — находились в пределах диапа-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "Установленная мощность (МВт)                                                       -                             662,4                     4500                      3840                     3000"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "Полезный объем между НПУ и УМО, км³                                   31,5                          0,045                         35,45                             2,74                           2,30"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "валось 17 и 19 октября.                        2750-4750 куб. м/с. Повышенные сбросные рас-"
+        }
+      ],
+      "conclusion": "Исходные значения сохранены раздельно.",
+      "source_versions": [
+        "Доклад 2023, drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi, PDF194, 197."
+      ],
+      "next_step": "9002 МВт в прозе против суммы 12002,4 МВт по четырём станциям, сумма без Богучанской — 9002,4 МВт. Проверить состав и округление. 73,09 млрд кВт·ч в 2023 и 74,38 в 2022 относятся к четырём станциям; сумма четырёх среднегодовых значений таблицы — 73,089 млрд кВт·ч, базовый период отсутствует."
+    },
+    {
+      "id": "cascade2023-bratsk",
+      "title": "Период и методика Братских уровней и объёмов",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "Иркутское                              4571          4561         456,46         456,75         456,14          457,15         76601         81931                                    68212        водохранилище"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "нию Правительства Российской Фе-      дохранилище составил 38,09 км³, что значи-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "2.  По Усть-Илимскому и Богучанскому                                       К 1 мая 2023 года Братское водохранилище         водохранилищам данные по боковому                                           было  сработано  до отметки  397,68 м  БС,          притоку не предоставляются по при-                                                в то время как уровень принудительной предпо-         чине закрытия водомерных постов                                              ловодной сработки (УППС) составляет 400,23 м         на притоках водохранилищ, соот-                                               БС. В дальнейшем началось наполнение водо-          ветственно минимальные и макси-                                               хранилища, и к 15 октября 2023 года уровень         мальные притоки к водохранилищам                                           воды достиг отметки 401,66 м БС, что близко         приняты равными сбросам с вышеле-                                                к нормальному  подпорному  уровню  (НПУ)        жащих водохранилищ.                                                в 401,73 м БС и соответствует среднемноголет-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 196,
+          "quote": "37875                                                                                                                       36771                                                                                                                                б ------                                                                                                                 б -------                                                                                                                                     1201                               401,73         392          399,61         400,73         397,68         401,66          1166                                                      101641        Братское вдхр."
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "мум 457,15 м ТО, минимум 456,14 м ТО — находились в пределах диапа-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "Установленная мощность (МВт)                                                       -                             662,4                     4500                      3840                     3000"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "Полезный объем между НПУ и УМО, км³                                   31,5                          0,045                         35,45                             2,74                           2,30"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 197,
+          "quote": "валось 17 и 19 октября.                        2750-4750 куб. м/с. Повышенные сбросные рас-"
+        }
+      ],
+      "conclusion": "Исходные значения сохранены раздельно.",
+      "source_versions": [
+        "Доклад 2023, drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi, PDF196, 197."
+      ],
+      "next_step": "В тексте 397,68 м БС на 1 мая при УППС 400,23 м, в таблице НПУ 401,73 м и полезный объём 47,08 км³, при меньшей максимальной отметке 401,66 — 47,80 км³. Таблица характеристик даёт 35,45 км³ между НПУ и УМО и 394,65 м для навигационной сработки. Требуются определения объёмов и кривые ёмкости."
     }
   ],
   "findings": [
