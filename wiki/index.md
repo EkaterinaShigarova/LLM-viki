@@ -13,6 +13,7 @@
 - [Атмосферный воздух: выбросы теплоэнергетики и границы сравнения](syntheses/air-pollution.md)
 - [Температура воздуха иркутской части БПТ: годовые характеристики и сезонные различия](syntheses/air-temperature-irkutsk-bpt.md)
 - [Исток Ангары: температура, минерализация и границы озёрного мониторинга](syntheses/angara-water-geochemistry.md)
+- [Антропогенная нагрузка на Байкал: сектора, совместимость и ограничения](syntheses/anthropogenic-pressure-baikal.md)
 - [Атмосферные выпадения в бассейне Байкала: станции, состав и годовые нагрузки](syntheses/atmospheric-deposition.md)
 - [Голомянки и глубоководные рыбы: аквариумная адаптация и кислородная гипотеза](syntheses/baikal-golomyanka.md)
 - [Байкальский омуль: экологические группы и естественное воспроизводство](syntheses/baikal-omul.md)
@@ -23,6 +24,7 @@
 - [Донные отложения Байкала: сеть мониторинга, ПАУ и литотипы](syntheses/bottom-sediment-monitoring.md)
 - [Климатические условия и метеорологические экстремумы БПТ: территории, сезоны и проверяемость](syntheses/climate-bpt.md)
 - [Выбросы теплоэнергетики: что подтверждает ретроспективный ряд](syntheses/emissions-and-comparability.md)
+- [Экологическая экспертиза на Байкальской природной территории](syntheses/environmental-impact-review.md)
 - [Экологические проблемы Байкала: связанная картина и пределы знаний](syntheses/environmental-problems.md)
 - [Эпишура и донные беспозвоночные: биологические показатели качества среды](syntheses/epishura-benthos.md)
 - [Рыбы и биоразнообразие: почему одного показателя недостаточно](syntheses/fish-and-biodiversity.md)
@@ -33,6 +35,7 @@
 - [Наземные охотничьи ресурсы иркутской части БПТ: оценки, добыча и методы учёта](syntheses/hunting-resources-irkutsk-bpt.md)
 - [Гидробиологический мониторинг: станции, пробы и пределы сопоставления](syntheses/hydrobiological-monitoring-methods.md)
 - [Земл епользование БПТ: категории, угодья и границы административного учёта](syntheses/land-use-accounting.md)
+- [Многолетняя экологическая динамика Байкала и БПТ, 2015–2025](syntheses/long-term-environmental-dynamics-baikal.md)
 - [Малое море: станции, планктон и донные сообщества](syntheses/malo-more-communities.md)
 - [Коммунальные сточные воды Байкальска: операторы, сброс и контроль качества](syntheses/municipal-wastewater.md)
 - [Северный Байкал: район БАМ и фоновые наблюдения](syntheses/north-baikal-water.md)
@@ -42,8 +45,6 @@
 - [Осадки и снежный покров БПТ: региональный режим и масштабы измерений](syntheses/precipitation-snow-regime.md)
 - [Охраняемые территории: наблюдения, посещение и природоохранная работа](syntheses/protected-areas-management.md)
 - [Радиационный мониторинг БПТ: среды, станции и границы выводов](syntheses/radiation-monitoring.md)
-
-- [Каскад ГЭС и регулирование Байкала, 2023](notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) · [Синтез о регулировании](syntheses/water-level-regulation.md).
 - [Притоки Байкала: водный сток и вынос веществ в 2024–2025 годах](syntheses/river-inputs-2025.md)
 - [Авандельта Селенги: донные отложения и грунтовая вода](syntheses/selenga-sediments.md)
 - [Селенгинское мелководье: планктон, микрофлора и донные сообщества](syntheses/selenga-shallows-communities.md)
@@ -87,6 +88,7 @@
 - [Поиск в сохранённой Wiki](queries/04bc1a01d895.md)
 - [Очередь чтения: живые сообщества Байкала](queries/biology-reading-queue.md)
 
+<!-- CURATED LINKS START -->
 ## Антропогенные токсиканты
 
 [Многолетний отчёт 2015–2025](../docs/BAIKAL_TOXICANTS_REVIEW_2015_2025.md) · [Конспект 4.2.6](notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) · [Многосредовой синтез](syntheses/persistent-organic-pollutants.md).
@@ -106,5 +108,10 @@
 ## Спринт 6. Первоисточники и воспроизводимость
 
 [Научный отчёт](../docs/SPRINT_06_PRIMARY_DATA_AND_REPRODUCIBILITY.md) · [Результаты по восьми вопросам](../datasets/sprint06_case_results.json) · [Поиск ведомственных источников](../datasets/sprint06_primary_source_inventory.csv).
+
+## Спринт 7. Экологическая экспертиза и мониторинг
+
+[Аудит исходного состояния](../docs/SPRINT_07_BASELINE_AUDIT.md) · [Исследование и источники](../docs/SPRINT_07_RESEARCH.md) · [Экологическая экспертиза](syntheses/environmental-impact-review.md).
+<!-- CURATED LINKS END -->
 
 <!-- HUMAN NOTES -->

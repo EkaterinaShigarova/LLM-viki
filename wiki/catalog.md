@@ -34,6 +34,10 @@
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p192](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-192) · доклад 2024.
 [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p221](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-221) · доклад 2016.
 [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p222](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-222) · доклад 2016.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p221](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-221) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p222](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-222) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p225](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-225) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p226](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-226) · доклад 2023.
 
 - [Байкальский омуль: экологические группы и естественное воспроизводство](syntheses/baikal-omul.md)
 
@@ -66,6 +70,9 @@
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p191](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-191) · доклад 2024.
 [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p220](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-220) · доклад 2016.
 [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p221](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-221) · доклад 2016.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p221](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-221) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p222](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-222) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p226](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-226) · доклад 2023.
 
 - [Байкальский осётр: охрана и искусственное воспроизводство](syntheses/baikal-sturgeon.md)
 
@@ -80,6 +87,8 @@
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p190](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-190) · доклад 2024.
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p191](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-191) · доклад 2024.
 [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p221](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-221) · доклад 2016.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p223](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-223) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p224](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-224) · доклад 2023.
 
 - [Голомянки и глубоководные рыбы: аквариумная адаптация и кислородная гипотеза](syntheses/baikal-golomyanka.md)
 
@@ -103,6 +112,8 @@
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p189](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-189) · доклад 2024.
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p190](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-190) · доклад 2024.
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p191](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-191) · доклад 2024.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p223](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-223) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p224](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-224) · доклад 2023.
 
 <a id="plankton"></a>
 ### Планктон, обрастания и дно
@@ -299,6 +310,10 @@
 [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p204](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-204) · доклад 2015.
 [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p205](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-205) · доклад 2015.
 [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p199](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-199) · доклад 2022.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p215](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-215) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p216](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-216) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p217](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-217) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p218](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-218) · доклад 2023.
 
 <a id="biological-monitoring-methods"></a>
 ### Дизайн гидробиологических наблюдений
@@ -409,6 +424,8 @@
 [official-b4e3fcfe0e41e26ea03b:p163](sources/official-b4e3fcfe0e41e26ea03b.md#page-163) · доклад 2025.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p177](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-177) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p178](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-178) · доклад 2023.
+[official-b4e3fcfe0e41e26ea03b:p168](sources/official-b4e3fcfe0e41e26ea03b.md#page-168) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p170](sources/official-b4e3fcfe0e41e26ea03b.md#page-170) · доклад 2025.
 
 <a id="organic"></a>
 ### Органические загрязнители
@@ -422,6 +439,26 @@
 [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p302](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-302) · доклад 2016.
 [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p287](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-287) · доклад 2019.
 [official-b4e3fcfe0e41e26ea03b:p167](sources/official-b4e3fcfe0e41e26ea03b.md#page-167) · доклад 2025.
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p24](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-24) · доклад 2015.
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p26](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-26) · доклад 2015.
+[drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p24](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-24) · доклад 2016.
+[drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p25](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-25) · доклад 2016.
+[drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p21](sources/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr.md#page-21) · доклад 2017.
+[drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p16](sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-16) · доклад 2018.
+[drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p18](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-18) · доклад 2019.
+[drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p17](sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-17) · доклад 2020.
+[drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p19](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-19) · доклад 2021.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p302](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-302) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p303](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-303) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p286](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-286) · доклад 2024.
+[official-b4e3fcfe0e41e26ea03b:p166](sources/official-b4e3fcfe0e41e26ea03b.md#page-166) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p168](sources/official-b4e3fcfe0e41e26ea03b.md#page-168) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p169](sources/official-b4e3fcfe0e41e26ea03b.md#page-169) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p170](sources/official-b4e3fcfe0e41e26ea03b.md#page-170) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p171](sources/official-b4e3fcfe0e41e26ea03b.md#page-171) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p172](sources/official-b4e3fcfe0e41e26ea03b.md#page-172) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p173](sources/official-b4e3fcfe0e41e26ea03b.md#page-173) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p174](sources/official-b4e3fcfe0e41e26ea03b.md#page-174) · доклад 2025.
 
 - [Порты Южного Байкала и нефтяные углеводороды](syntheses/ports-and-petroleum.md)
 
@@ -435,6 +472,9 @@
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p60](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-60) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p61](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-61) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p62](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-62) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p228](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-228) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p229](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-229) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p230](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-230) · доклад 2023.
 
 <a id="sediment-methods"></a>
 ### Донные среды, литотипы и оценочные шкалы
@@ -451,6 +491,12 @@
 [official-b4e3fcfe0e41e26ea03b:p161](sources/official-b4e3fcfe0e41e26ea03b.md#page-161) · доклад 2025.
 [official-b4e3fcfe0e41e26ea03b:p162](sources/official-b4e3fcfe0e41e26ea03b.md#page-162) · доклад 2025.
 [official-b4e3fcfe0e41e26ea03b:p163](sources/official-b4e3fcfe0e41e26ea03b.md#page-163) · доклад 2025.
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p24](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-24) · доклад 2015.
+[drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p24](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-24) · доклад 2016.
+[drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p33](sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-33) · доклад 2018.
+[official-b4e3fcfe0e41e26ea03b:p171](sources/official-b4e3fcfe0e41e26ea03b.md#page-171) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p172](sources/official-b4e3fcfe0e41e26ea03b.md#page-172) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p173](sources/official-b4e3fcfe0e41e26ea03b.md#page-173) · доклад 2025.
 
 
 <a id="places"></a>
@@ -618,6 +664,11 @@
 [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p249](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-249) · доклад 2021.
 [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p250](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-250) · доклад 2021.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p353](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-353) · доклад 2023.
+[official-b4e3fcfe0e41e26ea03b:p172](sources/official-b4e3fcfe0e41e26ea03b.md#page-172) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p173](sources/official-b4e3fcfe0e41e26ea03b.md#page-173) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p174](sources/official-b4e3fcfe0e41e26ea03b.md#page-174) · доклад 2025.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p247](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-247) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p248](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-248) · доклад 2023.
 
 - [Отходы и загрязнение: территория, класс опасности и меры управления](syntheses/waste-and-pollution.md)
 
@@ -627,6 +678,10 @@
 
 [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p252](sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-252) · доклад 2018.
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p327](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-327) · доклад 2024.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p229](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-229) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p238](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-238) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p239](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-239) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p240](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-240) · доклад 2023.
 
 <a id="emissions"></a>
 ### Атмосферные выбросы
@@ -667,6 +722,11 @@
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p169](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-169) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p173](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-173) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p174](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-174) · доклад 2023.
+[drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p143](sources/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr.md#page-143) · доклад 2017.
+[official-b4e3fcfe0e41e26ea03b:p166](sources/official-b4e3fcfe0e41e26ea03b.md#page-166) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p168](sources/official-b4e3fcfe0e41e26ea03b.md#page-168) · доклад 2025.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p250](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-250) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p251](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-251) · доклад 2023.
 
 <a id="visits"></a>
 ### Посещение и инфраструктура
@@ -681,6 +741,11 @@
 [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p287](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-287) · доклад 2022.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p81](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-81) · доклад 2023.
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p202](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-202) · доклад 2024.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p234](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-234) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p235](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-235) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p236](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-236) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p237](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-237) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p238](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-238) · доклад 2023.
 
 <a id="sewage"></a>
 ### Коммунальная очистка
@@ -696,6 +761,11 @@
 [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p249](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-249) · доклад 2021.
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p18](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-18) · доклад 2024.
 [official-b4e3fcfe0e41e26ea03b:p159](sources/official-b4e3fcfe0e41e26ea03b.md#page-159) · доклад 2025.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p202](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-202) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p203](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-203) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p204](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-204) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p205](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-205) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p207](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-207) · доклад 2023.
 
 <a id="shipping"></a>
 ### Судоходство и обращение с судовыми водами
@@ -710,6 +780,8 @@
 [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p230](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-230) · доклад 2015.
 [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p224](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-224) · доклад 2022.
 [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p225](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-225) · доклад 2022.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p229](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-229) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p327](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-327) · доклад 2024.
 
 <a id="atmospheric-inputs"></a>
 ### Атмосферные поступления в бассейн озера
@@ -793,6 +865,9 @@
 [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p57](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-57) · доклад 2015.
 [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p75](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-75) · доклад 2021.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p81](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-81) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p233](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-233) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p234](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-234) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p236](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-236) · доклад 2023.
 
 <a id="land-use"></a>
 ### Землепользование и границы учёта
@@ -870,6 +945,12 @@
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p171](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-171) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p172](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-172) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p173](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-173) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p198](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-198) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p199](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-199) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p200](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-200) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p250](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-250) · доклад 2023.
+[drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p187](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-187) · доклад 2021.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p166](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-166) · доклад 2024.
 
 - [Экологические проблемы Байкала: связанная картина и пределы знаний](syntheses/environmental-problems.md)
 
@@ -934,6 +1015,9 @@
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p186](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-186) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p192](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-192) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p193](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-193) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p244](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-244) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p245](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-245) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p246](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-246) · доклад 2023.
 
 
 <a id="climate"></a>
@@ -1017,8 +1101,6 @@
 
 - [Уровень Байкала: приточность, регулирование и системы высот](syntheses/water-level-regulation.md)
 
-- [Ангаро-Енисейский каскад в разделе о регулировании Байкала](notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) · [Синтез о регулировании](syntheses/water-level-regulation.md).
-
 Обеспеченность: Достаточно для описания по нескольким годам. Основные годовые подразделы 2015–2024 прочитаны; нет полного исходного суточного/ледового/балансового ряда, методики норм и официального разрешения противоречий.
 
 Статус проверки: Содержательная сверка с источниками (автоматизированная). Научная рецензия требуется.
@@ -1058,6 +1140,11 @@
 [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p14](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-14) · доклад 2021.
 [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p15](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-15) · доклад 2021.
 [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p14](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-14) · доклад 2022.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p194](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-194) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p195](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-195) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p196](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-196) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p197](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-197) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p198](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-198) · доклад 2023.
 
 - [Водный баланс: компоненты и полезный приток](syntheses/baikal-water-balance.md)
 
@@ -1149,12 +1236,138 @@
 [official-b4e3fcfe0e41e26ea03b:p159](sources/official-b4e3fcfe0e41e26ea03b.md#page-159) · доклад 2025.
 [official-b4e3fcfe0e41e26ea03b:p160](sources/official-b4e3fcfe0e41e26ea03b.md#page-160) · доклад 2025.
 
+
+<a id="anthropogenic-pressure"></a>
+## Антропогенная нагрузка
+
+<a id="sectoral-pressure"></a>
+### Экономика и природопользование
+
+- [Антропогенная нагрузка на Байкал: сектора, совместимость и ограничения](syntheses/anthropogenic-pressure-baikal.md)
+
+Обеспеченность: Ранее подготовленный обзор с источниками. Синтез одного доклада, отдельные межгодовые сверки; методики и исходные формы неполны.
+
+Статус проверки: Содержательная сверка с источниками (автоматизированная). Научная рецензия требуется.
+
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p198](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-198) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p199](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-199) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p200](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-200) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p201](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-201) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p202](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-202) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p203](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-203) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p204](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-204) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p205](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-205) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p206](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-206) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p207](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-207) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p208](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-208) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p209](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-209) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p210](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-210) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p211](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-211) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p212](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-212) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p213](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-213) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p214](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-214) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p215](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-215) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p216](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-216) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p217](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-217) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p218](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-218) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p219](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-219) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p220](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-220) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p221](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-221) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p222](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-222) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p223](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-223) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p224](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-224) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p225](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-225) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p226](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-226) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p227](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-227) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p228](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-228) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p229](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-229) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p230](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-230) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p231](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-231) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p232](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-232) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p233](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-233) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p234](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-234) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p235](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-235) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p236](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-236) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p237](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-237) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p238](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-238) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p239](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-239) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p240](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-240) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p241](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-241) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p242](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-242) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p243](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-243) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p244](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-244) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p245](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-245) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p246](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-246) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p247](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-247) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p248](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-248) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p249](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-249) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p250](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-250) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p251](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-251) · доклад 2023.
+[drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p187](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-187) · доклад 2021.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p188](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-188) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p209](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-209) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p327](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-327) · доклад 2024.
+
+<a id="multiyear-evidence"></a>
+### Многолетние данные
+
+- [Многолетняя экологическая динамика Байкала и БПТ, 2015–2025](syntheses/long-term-environmental-dynamics-baikal.md)
+
+Обеспеченность: Ранее подготовленный обзор с источниками. Нужны первичные ряды наблюдений, подтверждение единообразия методик и научная рецензия.
+
+Статус проверки: Содержательная сверка с источниками (автоматизированная). Научная рецензия требуется.
+
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p24](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-24) · доклад 2015.
+[drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p24](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-24) · доклад 2016.
+[drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p45](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-45) · доклад 2021.
+[drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p187](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-187) · доклад 2021.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p198](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-198) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p209](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-209) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p221](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-221) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p222](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-222) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p224](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-224) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p228](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-228) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p235](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-235) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p239](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-239) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p240](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-240) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p245](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-245) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p246](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-246) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p302](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-302) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p88](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-88) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p144](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-144) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p188](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-188) · доклад 2024.
+[official-b4e3fcfe0e41e26ea03b:p162](sources/official-b4e3fcfe0e41e26ea03b.md#page-162) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p166](sources/official-b4e3fcfe0e41e26ea03b.md#page-166) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p168](sources/official-b4e3fcfe0e41e26ea03b.md#page-168) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p170](sources/official-b4e3fcfe0e41e26ea03b.md#page-170) · доклад 2025.
+[official-b4e3fcfe0e41e26ea03b:p171](sources/official-b4e3fcfe0e41e26ea03b.md#page-171) · доклад 2025.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p200](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-200) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p166](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-166) · доклад 2024.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p225](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-225) · доклад 2023.
+
+<a id="environmental-review"></a>
+### Экологическая экспертиза
+
+- [Экологическая экспертиза на Байкальской природной территории](syntheses/environmental-impact-review.md)
+
+Обеспеченность: Ранее подготовленный обзор с источниками. Реестры объектов, повторных рассмотрений и региональные исходные формы пока недоступны.
+
+Статус проверки: Содержательная сверка с источниками (автоматизированная). Научная рецензия требуется.
+
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p269](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-269) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p233](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-233) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p232](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-232) · доклад 2024.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p270](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-270) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p271](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-271) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p272](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-272) · доклад 2023.
+
 ## Ограничения
 
 Пробелы в каталогах не означают отсутствие явления или доклада. Найденная страница и опубликованная аналитическая статья имеют разные статусы. Научная экспертиза причинных объяснений и массовая валидация таблиц остаются отдельными задачами.
 
 [Все страницы Wiki](index.md)
 
+<!-- CURATED LINKS START -->
 [Полевые данные по СОЗ в пяти средах](notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) · [Многолетний отчёт](../docs/BAIKAL_TOXICANTS_REVIEW_2015_2025.md).
 
 ## Антропогенная нагрузка: секторный синтез
@@ -1168,5 +1381,6 @@
 ## Научная верификация динамики 2015–2025
 
 [Динамика Байкала и БПТ](syntheses/long-term-environmental-dynamics-baikal.md) · [Реестр выводов](../datasets/sprint05_analysis_results.csv) · [Сверка противоречий](../docs/SPRINT_05_SCIENTIFIC_VERIFICATION.md).
+<!-- CURATED LINKS END -->
 
 <!-- HUMAN NOTES -->

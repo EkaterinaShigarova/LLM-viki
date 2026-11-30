@@ -4520,7 +4520,9 @@
         "soz25-water-quality-evidence-depth",
         "sprint05-water-quality-evidence-01",
         "sprint05-water-quality-evidence-02",
-        "sprint05-water-quality-evidence-03"
+        "sprint05-water-quality-evidence-03",
+        "sprint07-water-01",
+        "sprint07-water-02"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -4532,8 +4534,8 @@
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Прежние выбранные сверки сохранены;новые блоки1.2.7за2023 и сопоставление программ проверены локально. Полная атомизация и научная рецензия не заявляются. Дополнительно сверены выбранные блоки о токсикантах и ограничения сопоставимости.",
-      "body_sha256": "4bbf97336cd3b3d18a01c0e25b8eba5b8609866b452257f91d9492f1938ad31f",
+      "coverage": "Сохранены прежние проверенные блоки и добавлены выбранные утверждения спринта 7.",
+      "body_sha256": "3799fee3c292b404769d2a30f7faf6b189cf4142aeba96f540bfce376a595159",
       "open_questions": [
         "Получить журналы проб и правила агрегации: фенолы 70–5 и 7–7 за 2024 пока не согласованы."
       ],
@@ -4541,7 +4543,7 @@
         "F01",
         "F03"
       ],
-      "review_method": "Agent reads original scientific text, selected plots/tables and source context; not specialist review",
+      "review_method": "Сверка агентом оригинальных страниц, строк таблиц и границ подразделов.",
       "reviewed_evidence": [
         {
           "source_id": "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ",
@@ -4579,6 +4581,24 @@
           "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
           "report_year": 2023,
           "page": 178
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 277
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 278
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 235
         }
       ],
       "navigation_update": "2026-11-04: added links to related port and municipal-water articles; evidence and quantities unchanged.",
@@ -4678,6 +4698,35 @@
             "soz25-water-quality-evidence-depth"
           ],
           "scope": "Добавлены сопоставления и сверки спринта 5."
+        },
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/water-quality-evidence.md",
+            "sha256": "b68a2fa49672f2c73e8c2119d93f5d7a2aa9bd05196efbeb609d12ce56019521",
+            "path": "data/wiki_updates/versions/b68a2fa49672f2c73e8c2119d93f5d7a2aa9bd05196efbeb609d12ce56019521.md",
+            "source_commit": "da174bb298decd6dc9eeafb8da28f39675fcb826"
+          },
+          "previous_body_sha256": "4bbf97336cd3b3d18a01c0e25b8eba5b8609866b452257f91d9492f1938ad31f",
+          "previous_claim_ids": [
+            "water-quality-evidence-01",
+            "water-quality-evidence-02",
+            "water-quality-evidence-03",
+            "water-quality-evidence-04",
+            "water-quality-evidence-05",
+            "water-quality-evidence-06",
+            "water-quality-evidence-07",
+            "water-quality-evidence-knowledge-20261104-1",
+            "water-geochemistry-20261104-14",
+            "water-geochemistry-20261104-15",
+            "sediment-tributary-20261105-15",
+            "snow2023-water-quality-evidence-01",
+            "soz25-water-quality-evidence-depth",
+            "sprint05-water-quality-evidence-01",
+            "sprint05-water-quality-evidence-02",
+            "sprint05-water-quality-evidence-03"
+          ],
+          "scope": "Спринт 7: сопоставление двух выпусков §2.4 и уточнение единиц учёта."
         }
       ]
     },
@@ -5995,7 +6044,10 @@
         "cascade2023-levels",
         "cascade2023-limits",
         "cascade2023-posts",
-        "cascade2023-conclusions"
+        "cascade2023-conclusions",
+        "sprint07-shore-01",
+        "sprint07-shore-02",
+        "sprint07-shore-03"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -6011,13 +6063,13 @@
         "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
-      "coverage": "Прежние проверенные утверждения сохранены; добавлены выбранные блоки из пяти новых конспектов. Основные разделы 2015–2024 представлены, полная атомизация всех таблиц и независимая проверка методик не заявляются. Дополнительно сверены выбранные утверждения раздела 1.3.1.1 доклада 2023, PDF194–198.",
-      "body_sha256": "948bcceb8fd8bf7cf5597a326f5d474f3ab923c2b721d85b069440277e45f523",
+      "coverage": "Сохранены прежние проверенные блоки и добавлены выбранные утверждения спринта 7.",
+      "body_sha256": "c91332cc5dc0c6259b99738132fe755afdf5ffa8458e9c7f0d95ba50356e5f56",
       "open_questions": [
         "Запросить первичный уровенный ряд и уточнение нормы: напечатанные 0,5 м расходятся с арифметическими 0,05 м."
       ],
       "finding_ids": [],
-      "review_method": "Codex reading five additional hydrological sections and 22 page images; selected source checks, not specialist review",
+      "review_method": "Сверка агентом оригинальных страниц, строк таблиц и границ подразделов.",
       "reviewed_evidence": [
         {
           "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
@@ -6033,6 +6085,36 @@
           "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
           "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
           "page": 15
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 274
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 275
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 234
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 236
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 235
         }
       ],
       "review_history": [
@@ -6078,6 +6160,41 @@
           ],
           "review_method": "Codex reading of five existing source sections and 17 page images; selected claim validation, no local inference runtime or specialist approval",
           "coverage": "Сохранены прежние проверенные блоки; добавлены выбранные источниковые/методические утверждения гидрологического синтеза. Это не полная атомизация всех предложений или экспертная проверка методик."
+        },
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/water-level-regulation.md",
+            "sha256": "9431c5b22bcb231b9a92968fea36ef8c351bc89e46224b3514106d50a2ea397b",
+            "path": "data/wiki_updates/versions/9431c5b22bcb231b9a92968fea36ef8c351bc89e46224b3514106d50a2ea397b.md",
+            "source_commit": "da174bb298decd6dc9eeafb8da28f39675fcb826"
+          },
+          "previous_body_sha256": "948bcceb8fd8bf7cf5597a326f5d474f3ab923c2b721d85b069440277e45f523",
+          "previous_claim_ids": [
+            "water-level-regulation-01",
+            "water-level-regulation-02",
+            "water-level-regulation-03",
+            "water-level-regulation-04",
+            "water-level-regulation-05",
+            "hydrology-20261104-09",
+            "hydrology-20261104-10",
+            "hydrology-20261104-11",
+            "hydrology-20261104-12",
+            "hydrology2-20261104-01",
+            "hydrology2-20261104-02",
+            "hydrology2-20261104-03",
+            "hydrology2-20261104-04",
+            "hydrology2-20261104-05",
+            "hydrology2-20261104-06",
+            "hydrology2-20261104-07",
+            "cascade2023-regime",
+            "cascade2023-inflow",
+            "cascade2023-levels",
+            "cascade2023-limits",
+            "cascade2023-posts",
+            "cascade2023-conclusions"
+          ],
+          "scope": "Спринт 7: сопоставление двух выпусков §2.4 и уточнение единиц учёта."
         }
       ]
     },
@@ -9133,6 +9250,69 @@
           "scope": "Добавлены сопоставления и сверки спринта 5."
         }
       ]
+    },
+    "syntheses/environmental-impact-review.md": {
+      "status": "ai_source_checked",
+      "reviewer_type": "ai_agent",
+      "scientific_review_required": true,
+      "human_confirmation": null,
+      "finding_ids": [],
+      "open_questions": [
+        "Получить реестр проектов, повторных обращений и оснований отказов за 2023–2024.",
+        "Получить исходные ведомости лимитов Бурятии и форму учёта численности Забайкальского края, включая единицу заголовка и состав возрастных колонок."
+      ],
+      "source_revisions": {
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
+      },
+      "claim_ids": [
+        "sprint07-gee-01",
+        "sprint07-gee-02",
+        "sprint07-gee-03",
+        "sprint07-gee-04"
+      ],
+      "reviewed_evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 269
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 233
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 232
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 270
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 271
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 272
+        }
+      ],
+      "reviewed_at": "2026-11-30",
+      "body_sha256": "b1e9598bb13bf7a150d197cc2a97ad376b0dba69fc8c636b396692abf2b5f2ec",
+      "review_method": "Сверка агентом оригинальных страниц, строк таблиц и границ подразделов.",
+      "coverage": "Сверка агрегированной статистики и границ интерпретации."
     }
   },
   "issues": [
@@ -14415,6 +14595,194 @@
         "Доклад 2023, PDF 203, 204, 245, 246, 250."
       ],
       "next_step": "ЖКХ, города, БЦБК, Гусиноозёрская ГРЭС и сводки БПТ пересекаются. Отчётные объёмы стоков, массы веществ и передвижные выбросы имеют разные определения. Для объединения нужны идентификаторы респондентов и водоприёмников, категории сброса и правила дедупликации."
+    },
+    {
+      "id": "geea-project-counts",
+      "title": "Объекты и заключения федеральной ГЭЭ",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint07-gee-01",
+        "sprint07-gee-02",
+        "sprint07-gee-03"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 269,
+          "quote": "Таблица 2.3.1"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 233,
+          "quote": "Таблица 2.3.1"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 232,
+          "quote": "2.3. Экологическая экспертиза"
+        }
+      ],
+      "conclusion": "В 2024 году таблица 2.3.1 считает заключения (111 = 27 центрального аппарата + 84 территориальных органов). В таблице 2.3.2 число 111 относится к объектам. Равенство итогов не устанавливает соответствия один к одному. Для оценки реализации природоохранных условий нужны проектные реестры и последующие наблюдения.",
+      "source_versions": [
+        "Доклад 2023: PDF269",
+        "Доклад 2024: PDF233, PDF232"
+      ],
+      "next_step": "Получить реестр проектов, повторных обращений и оснований отказов за 2023–2024."
+    },
+    {
+      "id": "geea-wildlife-forms",
+      "title": "Знаменатели и колонки региональных охотничьих лимитов",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint07-gee-04"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 270,
+          "quote": "Таблица 2.3.2"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 271,
+          "quote": "Таблица 2.3.3"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 272,
+          "quote": "Таблица 2.3.4"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 233,
+          "quote": "ВЫВОДЫ"
+        }
+      ],
+      "conclusion": "Три региональные таблицы доклада 2023 года относятся к планируемым лимитам охотничьего сезона 2023–2024 по субъектам. Возрастные колонки Бурятии не исчерпывают общий лимит, а заголовок численности Забайкальского края содержит два обозначения единицы. В §2.3 за 2024 год описано рассмотрение материалов Бурятии на сезон 2024–2025 без соответствующей видовой таблицы. Из этих сведений нельзя восстановить фактическую добычу в БПТ.",
+      "source_versions": [
+        "Доклад 2023: PDF270, PDF271, PDF272",
+        "Доклад 2024: PDF233"
+      ],
+      "next_step": "Получить исходные ведомости лимитов Бурятии и форму учёта численности Забайкальского края, включая единицу заголовка и состав возрастных колонок."
+    },
+    {
+      "id": "shore-panel-2023-2024",
+      "title": "Сопоставление береговых створов 2023 и 2024 годов",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint07-shore-01",
+        "sprint07-shore-02"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 274,
+          "quote": "39,64 км"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 275,
+          "quote": "3650 м²"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 234,
+          "quote": "Байкальский прибой"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 236,
+          "quote": "1150 м3"
+        }
+      ],
+      "conclusion": "У Байкальского Прибоя на участке № 1 в 2023 указано обрушение 3,9 м, в 2024 пункт перечислен среди тех, где обрушения не отмечены во всех обследованных створах. Это локальное различие опубликованных описаний. Для сравнения одного и того же профиля нужны номера, координаты и даты створов. Для отделения влияния уровня от ветрового воздействия и свойств пород нужны также синхронные ряды.",
+      "source_versions": [
+        "Доклад 2023: PDF274, PDF275",
+        "Доклад 2024: PDF234, PDF236"
+      ],
+      "next_step": "Получить каталог координат створов, даты выездов и формулы усреднения."
+    },
+    {
+      "id": "hydrochem-exceedance-denominators",
+      "title": "Пункты, пробы и нормативы гидрохимических превышений",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint07-water-01",
+        "sprint07-water-02"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 277,
+          "quote": "на 31 пункте"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 278,
+          "quote": "по цветности (8 пунктов), по содержанию меди (3 пункта)"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 235,
+          "quote": "1,0 раз"
+        }
+      ],
+      "conclusion": "В отчёте за 2024 год 4 пробы с превышениями по нефтепродуктам относятся к Хужиру на 10 и 100 м, Порту Байкал на 10 м и Большому Голоустному на 10 м; указана кратность до 1,9. Алюминий в Выдрине включён в перечень превышений с напечатанной кратностью 1,0. Для алюминия нужны результат без округления, выбранный порог и правило округления.",
+      "source_versions": [
+        "Доклад 2023: PDF277, PDF278",
+        "Доклад 2024: PDF235"
+      ],
+      "next_step": "Запросить журналы с идентификаторами проб и пунктов, методами и нормативами по каждому показателю; для алюминия нужны исходное число и правило округления."
+    },
+    {
+      "id": "riparian-cover-buryatia-2024",
+      "title": "Водоохранная зона Бурятии: 17 по группам при 16 участках",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint07-shore-03"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 235,
+          "quote": "ностью 11 участков (1-50%), 6 участков (51-100%)."
+        }
+      ],
+      "conclusion": "В сводке водоохранной зоны Бурятии 2024 года указано 16 участков. Группы покрытия древесно-кустарниковой растительностью 1–50% и 51–100% содержат 11 и 6 участков. При подсчёте 11 + 6 = 17; нужна ведомость участков и связь с возможными сегментами внутри одной площадки.",
+      "source_versions": [
+        "Доклад 2024: PDF235"
+      ],
+      "next_step": "Нужна ведомость участков и правило классификации подучастков по растительности."
     }
   ],
   "findings": [

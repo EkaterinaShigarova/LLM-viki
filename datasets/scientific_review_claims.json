@@ -25665,6 +25665,288 @@
         }
       ],
       "issue_ids": []
+    },
+    {
+      "id": "sprint07-gee-01",
+      "article": "syntheses/environmental-impact-review.md",
+      "article_excerpt": "В таблице 2.3.1 доклада 2023 года указаны 113 объектов федеральной ГЭЭ в БПТ и 19 в ЦЭЗ. Отрицательные заключения учтены для 31 и 6 объектов соответственно. В 2024 году таблица 2.3.2 приводит 111 и 20 объектов, 23 и 9 отрицательных заключений. В строке для всей БПТ 2024 года отдельно отмечены три отказа.",
+      "claim_type": "source_statement",
+      "decision": "confirmed",
+      "observation_period": "2023–2024",
+      "territory": "Байкальская природная территория и субъекты",
+      "reason": "Проверены строки, итоги и вложенность территорий.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 269,
+          "quote": "Таблица 2.3.1"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 233,
+          "quote": "Таблица 2.3.2"
+        }
+      ],
+      "issue_ids": [
+        "geea-project-counts"
+      ]
+    },
+    {
+      "id": "sprint07-gee-02",
+      "article": "syntheses/environmental-impact-review.md",
+      "article_excerpt": "Доля отрицательных заключений от опубликованного числа рассмотренных составила для БПТ 27,43% (31/113) в 2023 и 20,72% (23/111) в 2024, для ЦЭЗ — 31,58% (6/19) и 45,00% (9/20). Это арифметика по опубликованным знаменателям. Без идентификаторов объектов, учёта повторных рассмотрений и правил регистрации отказов можно сравнивать только отчётные срезы.",
+      "claim_type": "calculation",
+      "decision": "qualified",
+      "observation_period": "2023–2024",
+      "territory": "Байкальская природная территория и субъекты",
+      "reason": "Формула 100 × отрицательные / рассмотренные; ЦЭЗ входит в БПТ.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 269,
+          "quote": "Таблица 2.3.1"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 233,
+          "quote": "Таблица 2.3.2"
+        }
+      ],
+      "issue_ids": [
+        "geea-project-counts"
+      ]
+    },
+    {
+      "id": "sprint07-gee-03",
+      "article": "syntheses/environmental-impact-review.md",
+      "article_excerpt": "В 2024 году таблица 2.3.1 считает заключения (111 = 27 центрального аппарата + 84 территориальных органов). В таблице 2.3.2 число 111 относится к объектам. Равенство итогов не устанавливает соответствия один к одному. Для оценки реализации природоохранных условий нужны проектные реестры и последующие наблюдения.",
+      "claim_type": "methodological",
+      "decision": "method_limit",
+      "observation_period": "2023–2024",
+      "territory": "Байкальская природная территория и субъекты",
+      "reason": "На странице соседствуют разные единицы учёта.",
+      "evidence": [
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 232,
+          "quote": "2.3. Экологическая экспертиза"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 233,
+          "quote": "Таблица 2.3.1"
+        }
+      ],
+      "issue_ids": [
+        "geea-project-counts"
+      ]
+    },
+    {
+      "id": "sprint07-gee-04",
+      "article": "syntheses/environmental-impact-review.md",
+      "article_excerpt": "Три региональные таблицы доклада 2023 года относятся к планируемым лимитам охотничьего сезона 2023–2024 по субъектам. Возрастные колонки Бурятии не исчерпывают общий лимит, а заголовок численности Забайкальского края содержит два обозначения единицы. В §2.3 за 2024 год описано рассмотрение материалов Бурятии на сезон 2024–2025 без соответствующей видовой таблицы. Из этих сведений нельзя восстановить фактическую добычу в БПТ.",
+      "claim_type": "methodological",
+      "decision": "method_limit",
+      "observation_period": "2023–2024",
+      "territory": "Байкальская природная территория и субъекты",
+      "reason": "Видовые лимиты проверены по заголовкам, единицам и колонкам.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 270,
+          "quote": "Таблица 2.3.2"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 271,
+          "quote": "Таблица 2.3.3"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 272,
+          "quote": "Таблица 2.3.4"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 233,
+          "quote": "ВЫВОДЫ"
+        }
+      ],
+      "issue_ids": [
+        "geea-wildlife-forms"
+      ]
+    },
+    {
+      "id": "sprint07-water-01",
+      "article": "syntheses/water-quality-evidence.md",
+      "article_excerpt": "Программа «Востсибрегионводхоза» за 2023 год сообщает о 282 пробах воды озера на 31 пункте. Для превышений указаны пункты: цветность — 8, марганец — 3, медь — 3. В том же подразделе за 2024 год проанализированы 284 пробы воды, а превышения по этим показателям выражены в пробах: 40, 19 и 1. Из равенства или различия этих счётчиков нельзя вывести изменение концентраций либо частоты превышений.",
+      "claim_type": "methodological",
+      "decision": "method_limit",
+      "observation_period": "2023–2024",
+      "territory": "Прибрежный Байкал",
+      "reason": "Пункт и проба — разные знаменатели; возможны повторные отборы.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 277,
+          "quote": "на 31 пункте"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 278,
+          "quote": "по цветности (8 пунктов), по содержанию меди (3 пункта)"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 235,
+          "quote": "проанализировано 284"
+        }
+      ],
+      "issue_ids": [
+        "hydrochem-exceedance-denominators"
+      ]
+    },
+    {
+      "id": "sprint07-water-02",
+      "article": "syntheses/water-quality-evidence.md",
+      "article_excerpt": "В отчёте за 2024 год 4 пробы с превышениями по нефтепродуктам относятся к Хужиру на 10 и 100 м, Порту Байкал на 10 м и Большому Голоустному на 10 м; указана кратность до 1,9. Алюминий в Выдрине включён в перечень превышений с напечатанной кратностью 1,0. Для алюминия нужны результат без округления, выбранный порог и правило округления.",
+      "claim_type": "methodological",
+      "decision": "method_limit",
+      "observation_period": "2023–2024",
+      "territory": "Прибрежный Байкал",
+      "reason": "Сохранены формулировка и кратность; рыбохозяйственный норматив и СанПиН перечислены вместе.",
+      "evidence": [
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 235,
+          "quote": "1,0 раз"
+        }
+      ],
+      "issue_ids": [
+        "hydrochem-exceedance-denominators"
+      ]
+    },
+    {
+      "id": "sprint07-shore-01",
+      "article": "syntheses/water-level-regulation.md",
+      "article_excerpt": "В программе «Востсибрегионводхоза» обрушение зарегистрировано на 14 из 23 площадок в 2023 и 19 из 27 в 2024 (доли обследованных площадок 60,87% и 70,37%). В перечне Иркутской области появились пять площадок, в перечне Бурятии отсутствует Истомино. Средние 1,59 м и 3381 м³ опубликованы в 2023 году, 1,177 м и 1150 м³ — в 2024. Различие состава сети и формулировок агрегации ограничивает сравнение; по этим сводкам нельзя оценить изменение скорости обрушения для всего озера.",
+      "claim_type": "methodological",
+      "decision": "method_limit",
+      "observation_period": "2023–2024",
+      "territory": "Прибрежный Байкал",
+      "reason": "Опубликованные списки станций и единицы сравнивались отдельно от средних.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 274,
+          "quote": "39,64 км"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 275,
+          "quote": "1,59 м"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 234,
+          "quote": "44,56 км"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 236,
+          "quote": "1150 м3"
+        }
+      ],
+      "issue_ids": [
+        "shore-panel-2023-2024"
+      ]
+    },
+    {
+      "id": "sprint07-shore-02",
+      "article": "syntheses/water-level-regulation.md",
+      "article_excerpt": "У Байкальского Прибоя на участке № 1 в 2023 указано обрушение 3,9 м, в 2024 пункт перечислен среди тех, где обрушения не отмечены во всех обследованных створах. Это локальное различие опубликованных описаний. Для сравнения одного и того же профиля нужны номера, координаты и даты створов. Для отделения влияния уровня от ветрового воздействия и свойств пород нужны также синхронные ряды.",
+      "claim_type": "source_interpretation",
+      "decision": "qualified",
+      "observation_period": "2023–2024",
+      "territory": "Прибрежный Байкал",
+      "reason": "Одинаковый топоним не идентифицирует один и тот же створ.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 275,
+          "quote": "3650 м²"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 234,
+          "quote": "Байкальский прибой"
+        }
+      ],
+      "issue_ids": [
+        "shore-panel-2023-2024"
+      ]
+    },
+    {
+      "id": "sprint07-shore-03",
+      "article": "syntheses/water-level-regulation.md",
+      "article_excerpt": "В сводке водоохранной зоны Бурятии 2024 года указано 16 участков. Группы покрытия древесно-кустарниковой растительностью 1–50% и 51–100% содержат 11 и 6 участков. При подсчёте 11 + 6 = 17; нужна ведомость участков и связь с возможными сегментами внутри одной площадки.",
+      "claim_type": "calculation",
+      "decision": "source_unresolved",
+      "observation_period": "2023–2024",
+      "territory": "Прибрежный Байкал",
+      "reason": "Опубликованные 16, 11 и 6 сохранены, причины расхождения неизвестны.",
+      "evidence": [
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 235,
+          "quote": "ностью 11 участков (1-50%), 6 участков (51-100%)."
+        }
+      ],
+      "issue_ids": [
+        "riparian-cover-buryatia-2024"
+      ]
     }
   ]
 }

@@ -96,4 +96,14 @@
 
 [Двадцать профилей медиан](../../datasets/sprint05_depth_contrasts.csv) · [Селенга и речной вынос](river-inputs-2025.md) · [Осадки и литотипы](bottom-sediment-monitoring.md).
 
+## Прибрежные пробы программы Росводресурсов
+
+Программа «Востсибрегионводхоза» за 2023 год сообщает о 282 пробах воды озера на 31 пункте. Для превышений указаны пункты: цветность — 8, марганец — 3, медь — 3. В том же подразделе за 2024 год проанализированы 284 пробы воды, а превышения по этим показателям выражены в пробах: 40, 19 и 1. Из равенства или различия этих счётчиков нельзя вывести изменение концентраций либо частоты превышений. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p277](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-277) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p278](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-278) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p235](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-235)
+
+В отчёте за 2024 год 4 пробы с превышениями по нефтепродуктам относятся к Хужиру на 10 и 100 м, Порту Байкал на 10 м и Большому Голоустному на 10 м; указана кратность до 1,9. Алюминий в Выдрине включён в перечень превышений с напечатанной кратностью 1,0. Для алюминия нужны результат без округления, выбранный порог и правило округления. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p235](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-235)
+
+[Конспект 2023](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) · [Конспект 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) · [Опубликованные значения](../../datasets/sprint07_water_resources_monitoring.csv) · [Береговые створы](water-level-regulation.md).
+
+[Отдельная сеть Росгидромета и таблица съёмок у КОС, PDF152](../../docs/SPRINT_07_RESEARCH.md#дополнительный-источник-росгидромета).
+
 <!-- HUMAN NOTES -->

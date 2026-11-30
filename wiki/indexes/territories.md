@@ -13,6 +13,10 @@
 
 - [2023: туристическая инфраструктура и отходы Байкальского заповедника](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/protected-area-tourism.md) — доклад 2023.
 
+## Ангара
+
+- [2023: Ангаро-Енисейский каскад ГЭС — режим водохранилищ и полезный приток](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) — доклад 2023.
+
 ## Ангара и Иркутский гидроузел
 
 - [2015: уровень, водный баланс и весенние ледовые явления](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/hydrology.md) — доклад 2015.
@@ -39,6 +43,17 @@
 - [2018: атмосферная сеть и ЦЭЗ — интервалы, категории и сравнения с 2017](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/air-central-zone.md) — доклад 2018.
 - [2018: воздух БЭЗ — семь АСК-А, городские примеси и неопределённый интервал максимумов](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/air-buffer-zone.md) — доклад 2018.
 - [2018: воздух ЭЗАВ и три общих вывода — пять городов и пределы нормативных сравнений](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/air-influence-zone-conclusions.md) — доклад 2018.
+- [2023: Теплоэнергетика](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/thermal-energy.md) — доклад 2023.
+- [2023: Жилищно-коммунальное хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/municipal-services.md) — доклад 2023.
+- [2023: Сельское хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/agriculture.md) — доклад 2023.
+- [2023: Охотничье хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hunting.md) — доклад 2023.
+- [2023: Рыбное хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/fishery.md) — доклад 2023.
+- [2023: Розлив глубинной байкальской воды](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/deep-water-bottling.md) — доклад 2023.
+- [2023: Транспорт](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/transport.md) — доклад 2023.
+- [2023: Туризм и отдых](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/tourism.md) — доклад 2023.
+- [2023: Экологические правонарушения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-violations.md) — доклад 2023.
+- [2023: Социальное положение населения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/social-context.md) — доклад 2023.
+- [2023: Общая оценка антропогенного воздействия](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md) — доклад 2023.
 
 ## БЭЗ
 
@@ -81,6 +96,7 @@
 - [2023: все шесть выводов атмосферного раздела и их научные границы](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/air-conclusions.md) — доклад 2023.
 - [2023: химия снежного покрова ЦЭЗ, плотности выпадений и вся таблица 2022–2023](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/snow-chemistry.md) — доклад 2023.
 - [2023: опасные гидрометеорологические явления иркутской части БПТ](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/climate-hazards-irkutsk.md) — доклад 2023.
+- [2025: антропогенные токсиканты ЦЭЗ Байкала](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) — доклад 2025.
 
 ## Байкальская природная территория
 
@@ -90,6 +106,10 @@
 - [2019: лесаБПТ — ресурсы, рубки, пожары и воспроизводство](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/forest-resources-fires.md) — доклад 2019.
 - [2015: земли — категории, угодья, собственность и ограничения границ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/land-categories-agricultural.md) — доклад 2015.
 - [2019: земельный учёт муниципалитетов — формы22-1/22-2 и границы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/land-categories-agricultural.md) — доклад 2019.
+- [2023: Экологическая экспертиза](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-review.md) — доклад 2023.
+- [2024: Экологическая экспертиза](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-review.md) — доклад 2024.
+- [2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) — доклад 2023.
+- [2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) — доклад 2024.
 
 ## Байкальский заповедник и охранная зона
 
@@ -201,6 +221,10 @@
 
 - [2024: Джида — два пункта гидрохимического мониторинга](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/dzhida-water-quality.md) — доклад 2024.
 
+## Енисей
+
+- [2023: Ангаро-Енисейский каскад ГЭС — режим водохранилищ и полезный приток](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) — доклад 2023.
+
 ## Забайкальский край
 
 - [2015: региональная статистика автомобилей и границы экологического вывода](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/road-statistics.md) — доклад 2015.
@@ -210,6 +234,19 @@
 - [2019: земельный учёт муниципалитетов — формы22-1/22-2 и границы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/land-categories-agricultural.md) — доклад 2019.
 - [2023: осадки и снежный покров трёх регионов БПТ — периоды, территории и исключения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/precipitation-snow-regime.md) — доклад 2023.
 - [2023: радиационный мониторинг БПТ — сеть, дозовая мощность, аэрозоли и выпадения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/radiation-monitoring.md) — доклад 2023.
+- [2023: Теплоэнергетика](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/thermal-energy.md) — доклад 2023.
+- [2023: Жилищно-коммунальное хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/municipal-services.md) — доклад 2023.
+- [2023: Сельское хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/agriculture.md) — доклад 2023.
+- [2023: Охотничье хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hunting.md) — доклад 2023.
+- [2023: Рыбное хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/fishery.md) — доклад 2023.
+- [2023: Розлив глубинной байкальской воды](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/deep-water-bottling.md) — доклад 2023.
+- [2023: Транспорт](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/transport.md) — доклад 2023.
+- [2023: Туризм и отдых](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/tourism.md) — доклад 2023.
+- [2023: Экологические правонарушения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-violations.md) — доклад 2023.
+- [2023: Социальное положение населения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/social-context.md) — доклад 2023.
+- [2023: Общая оценка антропогенного воздействия](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md) — доклад 2023.
+- [2023: Экологическая экспертиза](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-review.md) — доклад 2023.
+- [2024: Экологическая экспертиза](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-review.md) — доклад 2024.
 
 ## Забайкальский край,частьБПТ
 
@@ -253,6 +290,22 @@
 - [2015: земли — категории, угодья, собственность и ограничения границ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/land-categories-agricultural.md) — доклад 2015.
 - [2019: земельный учёт муниципалитетов — формы22-1/22-2 и границы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/land-categories-agricultural.md) — доклад 2019.
 - [2023: радиационный мониторинг БПТ — сеть, дозовая мощность, аэрозоли и выпадения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/radiation-monitoring.md) — доклад 2023.
+- [2023: Ангаро-Енисейский каскад ГЭС — режим водохранилищ и полезный приток](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) — доклад 2023.
+- [2023: Теплоэнергетика](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/thermal-energy.md) — доклад 2023.
+- [2023: Жилищно-коммунальное хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/municipal-services.md) — доклад 2023.
+- [2023: Сельское хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/agriculture.md) — доклад 2023.
+- [2023: Охотничье хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hunting.md) — доклад 2023.
+- [2023: Рыбное хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/fishery.md) — доклад 2023.
+- [2023: Розлив глубинной байкальской воды](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/deep-water-bottling.md) — доклад 2023.
+- [2023: Транспорт](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/transport.md) — доклад 2023.
+- [2023: Туризм и отдых](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/tourism.md) — доклад 2023.
+- [2023: Экологические правонарушения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-violations.md) — доклад 2023.
+- [2023: Социальное положение населения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/social-context.md) — доклад 2023.
+- [2023: Общая оценка антропогенного воздействия](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md) — доклад 2023.
+- [2023: Экологическая экспертиза](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-review.md) — доклад 2023.
+- [2024: Экологическая экспертиза](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-review.md) — доклад 2024.
+- [2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) — доклад 2023.
+- [2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) — доклад 2024.
 
 ## Иркутская область целиком
 
@@ -336,6 +389,10 @@
 
 - [2023: климат Забайкальской части БПТ и все общие выводы](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/climate-transbaikalia.md) — доклад 2023.
 
+## Красноярский край
+
+- [2023: Ангаро-Енисейский каскад ГЭС — режим водохранилищ и полезный приток](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) — доклад 2023.
+
 ## Кривая
 
 - [2022: Селенгинское мелководье — сообщества, методы и противоречие единиц](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/selenga-shallows-hydrobiology.md) — доклад 2022.
@@ -367,6 +424,7 @@
 - [2020: атмосферный воздух БПТ — полный раздел, сеть, нормативы и сопоставимость с 2018](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/air-monitoring.md) — доклад 2020.
 - [2023: сеть атмосферного мониторинга, нормативы и центральная экологическая зона](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/air-central-zone.md) — доклад 2023.
 - [2023: все шесть выводов атмосферного раздела и их научные границы](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/air-conclusions.md) — доклад 2023.
+- [2025: антропогенные токсиканты ЦЭЗ Байкала](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) — доклад 2025.
 
 ## Малое море
 
@@ -422,10 +480,10 @@
 - [2021: уровенный ход, балансовый фон и весенние ледовые события](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/hydrology.md) — доклад 2021.
 - [2022: уровенный ход, балансовый фон и весенние ледовые события](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hydrology.md) — доклад 2022.
 - [2023: уровенный ход, балансовый фон и весенние ледовые события](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hydrology.md) — доклад 2023.
+- [2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) — доклад 2023.
+- [2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) — доклад 2024.
 
 ## Озеро Байкал и Ангара
-
-- [Байкал, Ангара и Енисей — каскад ГЭС](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) · [Синтез о регулировании](../syntheses/water-level-regulation.md).
 
 - [2015: приём судовых вод на Самотлоре и классификационный учёт флота](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/ship-wastewater.md) — доклад 2015.
 - [2022: судовой приём вод, категории и продолжение таблицы](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/ship-water.md) — доклад 2022.
@@ -518,6 +576,21 @@
 - [2023: осадки и снежный покров трёх регионов БПТ — периоды, территории и исключения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/precipitation-snow-regime.md) — доклад 2023.
 - [2023: климат Бурятии, сезонные температуры и исторические рекорды](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/climate-buryatia.md) — доклад 2023.
 - [2023: радиационный мониторинг БПТ — сеть, дозовая мощность, аэрозоли и выпадения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/radiation-monitoring.md) — доклад 2023.
+- [2023: Теплоэнергетика](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/thermal-energy.md) — доклад 2023.
+- [2023: Жилищно-коммунальное хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/municipal-services.md) — доклад 2023.
+- [2023: Сельское хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/agriculture.md) — доклад 2023.
+- [2023: Охотничье хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hunting.md) — доклад 2023.
+- [2023: Рыбное хозяйство](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/fishery.md) — доклад 2023.
+- [2023: Розлив глубинной байкальской воды](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/deep-water-bottling.md) — доклад 2023.
+- [2023: Транспорт](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/transport.md) — доклад 2023.
+- [2023: Туризм и отдых](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/tourism.md) — доклад 2023.
+- [2023: Экологические правонарушения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-violations.md) — доклад 2023.
+- [2023: Социальное положение населения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/social-context.md) — доклад 2023.
+- [2023: Общая оценка антропогенного воздействия](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md) — доклад 2023.
+- [2023: Экологическая экспертиза](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-review.md) — доклад 2023.
+- [2024: Экологическая экспертиза](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-review.md) — доклад 2024.
+- [2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) — доклад 2023.
+- [2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) — доклад 2024.
 
 ## Россия
 
@@ -713,6 +786,10 @@
 - [2023: атмосферный воздух ЭЗАВ — семь пунктов и разные интервалы показателей](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/air-influence-zone.md) — доклад 2023.
 - [2023: все шесть выводов атмосферного раздела и их научные границы](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/air-conclusions.md) — доклад 2023.
 
+## Усть-Баргузин
+
+- [2025: антропогенные токсиканты ЦЭЗ Байкала](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) — доклад 2025.
+
 ## Утулик — Безымянная
 
 - [2017: КОС Байкальска — схема гидробиологии, бактерии и полная таблица](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/kos-methods-microbiology.md) — доклад 2017.
@@ -786,6 +863,7 @@
 - [2023: все шесть выводов атмосферного раздела и их научные границы](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/air-conclusions.md) — доклад 2023.
 - [2023: химия снежного покрова ЦЭЗ, плотности выпадений и вся таблица 2022–2023](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/snow-chemistry.md) — доклад 2023.
 - [2023: опасные гидрометеорологические явления иркутской части БПТ](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/climate-hazards-irkutsk.md) — доклад 2023.
+- [2025: антропогенные токсиканты ЦЭЗ Байкала](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) — доклад 2025.
 
 ## Черемхово
 
@@ -878,6 +956,11 @@
 - [2021: глубоководные рыбы и гаммариды в аквариумах Байкальского музея](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/deep-fish-aquarium.md) — доклад 2021.
 - [2022: кислородная гипотеза аквариумной адаптации голомянок и геномный контекст](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/golomyanka-oxygen-hypothesis.md) — доклад 2022.
 - [2024: голомянко-бычковый комплекс в питании нерпы](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/golomyanka-seal-diet.md) — доклад 2024.
+- [2023: Ангаро-Енисейский каскад ГЭС — режим водохранилищ и полезный приток](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) — доклад 2023.
+
+## пелагиаль Байкала
+
+- [2025: антропогенные токсиканты ЦЭЗ Байкала](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) — доклад 2025.
 
 [Главный индекс](../index.md)
 

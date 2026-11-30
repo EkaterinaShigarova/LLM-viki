@@ -7224,7 +7224,14 @@
       "themes": [
         "Антропогенная нагрузка",
         "Теплоэнергетика"
-      ]
+      ],
+      "reviewed_section": {
+        "number": "1.3.1.2",
+        "start_page": 198,
+        "end_page": 202,
+        "start_marker": "заголовок «Теплоэнергетика» после итогов каскада ГЭС",
+        "end_marker": "заключительный текст и таблицы до заголовка «Жилищно-коммунальное хозяйство»"
+      }
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/municipal-services.md",
@@ -7979,6 +7986,253 @@
       "themes": [
         "Антропогенная нагрузка",
         "Общая оценка антропогенного воздействия"
+      ]
+    },
+    {
+      "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-review.md",
+      "sha256": "01a3946e260bf007e51bfaad800f0739aa1bbdfcc49251a9480de29f05bb9085",
+      "title": "2023: Экологическая экспертиза",
+      "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+      "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+      "report_year": 2023,
+      "pages": [
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "section": "2.3 Экологическая экспертиза",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "reviewed_section": {
+        "number": "2.3",
+        "start_page": 269,
+        "end_page": 273,
+        "start_marker": "Заголовок §2.3",
+        "end_marker": "выводы над заголовком §2.4"
+      },
+      "evidence": [
+        {
+          "page": 269,
+          "quote": "Таблица 2.3.1"
+        },
+        {
+          "page": 270,
+          "quote": "Таблица 2.3.2"
+        },
+        {
+          "page": 271,
+          "quote": "Таблица 2.3.3"
+        },
+        {
+          "page": 272,
+          "quote": "Таблица 2.3.4"
+        },
+        {
+          "page": 273,
+          "quote": "Выводы:"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-impact-review.md"
+      ],
+      "territories": [
+        "Байкальская природная территория",
+        "Иркутская область",
+        "Республика Бурятия",
+        "Забайкальский край"
+      ],
+      "indicators": [
+        "Государственная экологическая экспертиза",
+        "Охотничьи квоты"
+      ],
+      "themes": [
+        "Государственная экологическая экспертиза",
+        "Охотничьи квоты"
+      ]
+    },
+    {
+      "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-review.md",
+      "sha256": "dbfc9d432d72186047e2ff9feba5273d620273090277eabdc9085dd454541581",
+      "title": "2024: Экологическая экспертиза",
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "report_year": 2024,
+      "pages": [
+        232,
+        233
+      ],
+      "section": "2.3 Экологическая экспертиза",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "reviewed_section": {
+        "number": "2.3",
+        "start_page": 232,
+        "end_page": 233,
+        "start_marker": "заголовок §2.3 под выводами §2.2",
+        "end_marker": "выводы под таблицей 2.3.2"
+      },
+      "evidence": [
+        {
+          "page": 232,
+          "quote": "2.3. Экологическая экспертиза"
+        },
+        {
+          "page": 233,
+          "quote": "Таблица 2.3.2"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-impact-review.md"
+      ],
+      "territories": [
+        "Байкальская природная территория",
+        "Иркутская область",
+        "Республика Бурятия",
+        "Забайкальский край"
+      ],
+      "indicators": [
+        "Государственная экологическая экспертиза",
+        "Охотничьи квоты"
+      ],
+      "themes": [
+        "Государственная экологическая экспертиза",
+        "Охотничьи квоты"
+      ]
+    },
+    {
+      "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md",
+      "sha256": "26934ac4d13dd7e7fbc5a0f981b7aaf7aba7de8e16e76a71ecec10c914d897dd",
+      "title": "2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов",
+      "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+      "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+      "report_year": 2023,
+      "pages": [
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279
+      ],
+      "section": "2.4 Экологический мониторинг",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "reviewed_section": {
+        "number": "2.4",
+        "start_page": 273,
+        "end_page": 279,
+        "start_marker": "заголовок §2.4 под выводами §2.3",
+        "end_marker": "пункты 4–5 выводов над §2.5"
+      },
+      "evidence": [
+        {
+          "page": 273,
+          "quote": "2.4. Экологический мониторинг"
+        },
+        {
+          "page": 274,
+          "quote": "39,64 км"
+        },
+        {
+          "page": 275,
+          "quote": "1,59 м"
+        },
+        {
+          "page": 276,
+          "quote": "4290 м³"
+        },
+        {
+          "page": 277,
+          "quote": "на 31 пункте"
+        },
+        {
+          "page": 278,
+          "quote": "3381 м³"
+        },
+        {
+          "page": 279,
+          "quote": "17 пунктов"
+        }
+      ],
+      "articles": [
+        "syntheses/water-level-regulation.md",
+        "syntheses/water-quality-evidence.md"
+      ],
+      "territories": [
+        "Байкальская природная территория",
+        "Иркутская область",
+        "Республика Бурятия",
+        "Озеро Байкал"
+      ],
+      "indicators": [
+        "Береговые обрушения",
+        "Водоохранная зона",
+        "Гидрохимические превышения"
+      ],
+      "themes": [
+        "Береговые обрушения",
+        "Водоохранная зона",
+        "Гидрохимические превышения"
+      ]
+    },
+    {
+      "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md",
+      "sha256": "c23d1e83d317ba878cadaead9aec821fc06b632feaacf5f5a5790ef4c2a0c0bb",
+      "title": "2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала",
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "report_year": 2024,
+      "pages": [
+        234,
+        235,
+        236
+      ],
+      "section": "2.4 Экологический мониторинг",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "reviewed_section": {
+        "number": "2.4",
+        "start_page": 234,
+        "end_page": 236,
+        "start_marker": "заголовок §2.4",
+        "end_marker": "выводы над заголовком §2.5"
+      },
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "44,56 км"
+        },
+        {
+          "page": 235,
+          "quote": "196,52 км"
+        },
+        {
+          "page": 236,
+          "quote": "1150 м3"
+        }
+      ],
+      "articles": [
+        "syntheses/water-level-regulation.md",
+        "syntheses/water-quality-evidence.md"
+      ],
+      "territories": [
+        "Байкальская природная территория",
+        "Иркутская область",
+        "Республика Бурятия",
+        "Озеро Байкал"
+      ],
+      "indicators": [
+        "Береговые обрушения",
+        "Водоохранная зона",
+        "Гидрохимические превышения"
+      ],
+      "themes": [
+        "Береговые обрушения",
+        "Водоохранная зона",
+        "Гидрохимические превышения"
       ]
     }
   ],

@@ -129,4 +129,14 @@
 
 [Подробный конспект PDF194–198](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md) содержит обе таблицы, подписи рисунка, структуру гидроузлов, выработку и другие открытые вопросы.
 
+## Береговые створы Росводресурсов в 2023–2024 годах
+
+В программе «Востсибрегионводхоза» обрушение зарегистрировано на 14 из 23 площадок в 2023 и 19 из 27 в 2024 (доли обследованных площадок 60,87% и 70,37%). В перечне Иркутской области появились пять площадок, в перечне Бурятии отсутствует Истомино. Средние 1,59 м и 3381 м³ опубликованы в 2023 году, 1,177 м и 1150 м³ — в 2024. Различие состава сети и формулировок агрегации ограничивает сравнение; по этим сводкам нельзя оценить изменение скорости обрушения для всего озера. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p274](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-274) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p275](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-275) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p234](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-234) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p236](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-236)
+
+У Байкальского Прибоя на участке № 1 в 2023 указано обрушение 3,9 м, в 2024 пункт перечислен среди тех, где обрушения не отмечены во всех обследованных створах. Это локальное различие опубликованных описаний. Для сравнения одного и того же профиля нужны номера, координаты и даты створов. Для отделения влияния уровня от ветрового воздействия и свойств пород нужны также синхронные ряды. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p275](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-275) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p234](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-234)
+
+В сводке водоохранной зоны Бурятии 2024 года указано 16 участков. Группы покрытия древесно-кустарниковой растительностью 1–50% и 51–100% содержат 11 и 6 участков. При подсчёте 11 + 6 = 17; нужна ведомость участков и связь с возможными сегментами внутри одной площадки. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p235](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-235)
+
+[Конспект 2023](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) · [Конспект 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) · [Опубликованные значения](../../datasets/sprint07_water_resources_monitoring.csv) · [Гидрохимический учёт](water-quality-evidence.md).
+
 <!-- HUMAN NOTES -->
