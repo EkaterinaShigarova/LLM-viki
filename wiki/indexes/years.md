@@ -12,6 +12,7 @@
 - [2015: байкальский омуль — структура, нерест, скат и запасы](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/baikal-omul.md) — доклад 2015.
 - [2015: земли — категории, угодья, собственность и ограничения границ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/land-categories-agricultural.md) — доклад 2015.
 - [2015: Избранные таблицы надзора и природоохранных программ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/environmental-governance-selected.md) — доклад 2015.
+- [2015: Стеклозавод и Закаменск: ранние этапы восстановления](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/industrial-restoration-records.md) — доклад 2015.
 
 ## 2016
 
@@ -76,6 +77,7 @@
 - [2020: все районные гидробиологические выводы](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/hydrobiology-conclusions.md) — доклад 2020.
 - [2020: атмосферный воздух БПТ — полный раздел, сеть, нормативы и сопоставимость с 2018](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/air-monitoring.md) — доклад 2020.
 - [2020: Избранные таблицы надзора и природоохранных программ](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/environmental-governance-selected.md) — доклад 2020.
+- [2020: Разрешения КОС Иркутска, приёмка работ БЦБК и рекультивация](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/object-acceptance-and-industrial-restoration.md) — доклад 2020.
 
 ## 2021
 
@@ -106,6 +108,7 @@
 - [2022: КОС Байкальска — методы, вся таблица и биологические сообщества](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/kos-hydrobiology.md) — доклад 2022.
 - [2022: общие гидробиологические выводы — сверка с четырьмя районами](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hydrobiology-conclusions.md) — доклад 2022.
 - [2022: Избранные таблицы надзора и природоохранных программ](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/environmental-governance-selected.md) — доклад 2022.
+- [2022: Готовность КОС Забайкалья и реки Закаменска](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/construction-readiness-and-mine-water.md) — доклад 2022.
 
 ## 2023
 
@@ -146,6 +149,7 @@
 - [2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) — доклад 2023.
 - [2023: Экологический надзор](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-supervision.md) — доклад 2023.
 - [2023: Программы и мероприятия по охране Байкала](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-measures.md) — доклад 2023.
+- [2023: Контрольные створы Хилка и Модонкуля и стоки при реконструкции в Улан-Удэ](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/outcomes-baselines.md) — доклад 2023.
 
 ## 2024
 
@@ -173,6 +177,8 @@
 - [2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) — доклад 2024.
 - [2024: Экологический надзор](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-supervision.md) — доклад 2024.
 - [2024: Программы и мероприятия по охране Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-measures.md) — доклад 2024.
+- [2024: Сбросы ЖКХ и контрольные створа: проверка экологической атрибуции](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/outcomes-sector-and-river-verification.md) — доклад 2024.
+- [2024: Статусы ввода КОС, рекультивация и уборка у Листвянки](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/object-milestones-and-follow-up.md) — доклад 2024.
 
 ## 2025
 

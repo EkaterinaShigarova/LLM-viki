@@ -26,6 +26,7 @@
 - [Выбросы теплоэнергетики: что подтверждает ретроспективный ряд](syntheses/emissions-and-comparability.md)
 - [Экологическое управление и государственный надзор на Байкале](syntheses/environmental-governance-baikal.md)
 - [Экологическая экспертиза на Байкальской природной территории](syntheses/environmental-impact-review.md)
+- [Экологические результаты природоохранных мероприятий на Байкале](syntheses/environmental-outcomes-baikal.md)
 - [Экологические проблемы Байкала: связанная картина и пределы знаний](syntheses/environmental-problems.md)
 - [Эпишура и донные беспозвоночные: биологические показатели качества среды](syntheses/epishura-benthos.md)
 - [Рыбы и биоразнообразие: почему одного показателя недостаточно](syntheses/fish-and-biodiversity.md)
@@ -117,6 +118,10 @@
 ## Спринт 8. Экологическое управление и охрана Байкала
 
 [Многолетний синтез](syntheses/environmental-governance-baikal.md) · [Отчёт, данные и график](../docs/SPRINT_08_ENVIRONMENTAL_GOVERNANCE.md).
+
+## Спринт 9. Проверка природоохранных результатов
+
+[Пообъектный синтез](syntheses/environmental-outcomes-baikal.md) · [Отчёт и данные](../docs/SPRINT_09_ENVIRONMENTAL_OUTCOMES.md).
 <!-- CURATED LINKS END -->
 
 <!-- HUMAN NOTES -->

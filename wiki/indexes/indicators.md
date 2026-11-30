@@ -973,6 +973,15 @@
 
 - [2024: Чикой — пункты Бурятии и отдельный краевой блок](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/chikoy-water-quality.md) — доклад 2024.
 
+## Результаты природоохранных работ
+
+- [2015: Стеклозавод и Закаменск: ранние этапы восстановления](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/industrial-restoration-records.md) — доклад 2015.
+- [2020: Разрешения КОС Иркутска, приёмка работ БЦБК и рекультивация](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/object-acceptance-and-industrial-restoration.md) — доклад 2020.
+- [2022: Готовность КОС Забайкалья и реки Закаменска](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/construction-readiness-and-mine-water.md) — доклад 2022.
+- [2023: Контрольные створы Хилка и Модонкуля и стоки при реконструкции в Улан-Удэ](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/outcomes-baselines.md) — доклад 2023.
+- [2024: Сбросы ЖКХ и контрольные створа: проверка экологической атрибуции](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/outcomes-sector-and-river-verification.md) — доклад 2024.
+- [2024: Статусы ввода КОС, рекультивация и уборка у Листвянки](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/object-milestones-and-follow-up.md) — доклад 2024.
+
 ## Ретроспективные значения
 
 - [2019: Северный Байкал — Петерсен, реперы и версии бактериальных средних](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/north-baikal-hydrobiology.md) — доклад 2019.

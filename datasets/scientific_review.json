@@ -5633,7 +5633,8 @@
         "bcbk-legacy-04",
         "bcbk-legacy-05",
         "soz25-bcbk-legacy-soil",
-        "pressure23-bcbk-legacy"
+        "pressure23-bcbk-legacy",
+        "sprint09-bcbk-acceptance"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -5642,15 +5643,16 @@
         "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
-        "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920"
+        "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+        "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54"
       },
-      "coverage": "Существенные фактические/методические смысловые блоки, перечисленные в реестре; повторы не считаются повторно. Дополнительно сверены выбранные блоки о токсикантах и ограничения сопоставимости. Дополнено проверенным блоком главы 1.3 за 2023.",
-      "body_sha256": "1a21749b5543a1dd5b91d57be43d79a3946b1e4a8cb977742bc2912d728a46d2",
+      "coverage": "Сохранены прежние блоки и добавлены проверенные утверждения спринта 9.",
+      "body_sha256": "d578b9d755e163328e29cc73d841b3bbced055112ee4520f9a390f60e99f24a5",
       "open_questions": [
         "Восстановить локальные журналы мониторинга, баланс переноса и подтверждение фактически выполненной рекультивации."
       ],
       "finding_ids": [],
-      "review_method": "LLM-assisted semantic source check plus programmatic provenance validation; not specialist review",
+      "review_method": "Сверка оригинальных страниц и уровней агрегации агентом.",
       "reviewed_evidence": [
         {
           "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
@@ -5676,6 +5678,40 @@
           "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
           "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
           "page": 250
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 271
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 272
+        }
+      ],
+      "review_history": [
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/bcbk-legacy.md",
+            "sha256": "81bca2a027590d13aa6427b55fd876e77f88023d3b8b8515697c0486fdd62449",
+            "path": "data/wiki_updates/versions/81bca2a027590d13aa6427b55fd876e77f88023d3b8b8515697c0486fdd62449.md",
+            "source_commit": "919e4635bcb6a8f8fab61e6ecbb66fbc1040cd46"
+          },
+          "previous_body_sha256": "1a21749b5543a1dd5b91d57be43d79a3946b1e4a8cb977742bc2912d728a46d2",
+          "previous_claim_ids": [
+            "bcbk-legacy-01",
+            "bcbk-legacy-02",
+            "bcbk-legacy-03",
+            "bcbk-legacy-04",
+            "bcbk-legacy-05",
+            "soz25-bcbk-legacy-soil",
+            "pressure23-bcbk-legacy"
+          ],
+          "scope": "Спринт 9, пообъектная сверка."
         }
       ]
     },
@@ -6415,24 +6451,26 @@
         "municipal-wastewater-knowledge-20261104-5",
         "pressure23-municipal-wastewater",
         "sprint08-kos-stage",
-        "sprint08-kos-units"
+        "sprint08-kos-units",
+        "sprint09-kos-corroboration"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Сверены выбранные смысловые блоки по охране Байкала; сохранены ранее проверенные блоки.",
+      "coverage": "Сохранены прежние блоки и добавлены проверенные утверждения спринта 9.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки."
       ],
-      "body_sha256": "e8921f499f56919078ec6bbdbefaf9cabab9590aa4004195a936769a3ddea9f4",
+      "body_sha256": "892f5630ecf625e68c65c7969b7be6edd1b6be601e7949f485ac223ffbfaf6f3",
       "source_revisions": {
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
         "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
-        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54"
       },
-      "review_method": "Чтение оригиналов, сверка табличных строк и методических границ агентом.",
+      "review_method": "Сверка оригинальных страниц и уровней агрегации агентом.",
       "link_migration": "2026-11-04: only corrected relative editorial-report links and migrated fact registry; scientific text/evidence unchanged. Current publication copies label linked articles as articles; no source numbers or interpretations changed.",
       "review_history": [
         {
@@ -6453,6 +6491,27 @@
             "pressure23-municipal-wastewater"
           ],
           "scope": "Добавлена сверка раздела 2.2 докладов 2023–2024."
+        },
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/municipal-wastewater.md",
+            "sha256": "07cf7272bbb67f63b1e8962e389eea8bbc42a311fe13d7f74778dd3d80393699",
+            "path": "data/wiki_updates/versions/07cf7272bbb67f63b1e8962e389eea8bbc42a311fe13d7f74778dd3d80393699.md",
+            "source_commit": "919e4635bcb6a8f8fab61e6ecbb66fbc1040cd46"
+          },
+          "previous_body_sha256": "e8921f499f56919078ec6bbdbefaf9cabab9590aa4004195a936769a3ddea9f4",
+          "previous_claim_ids": [
+            "municipal-wastewater-knowledge-20261104-1",
+            "municipal-wastewater-knowledge-20261104-2",
+            "municipal-wastewater-knowledge-20261104-3",
+            "municipal-wastewater-knowledge-20261104-4",
+            "municipal-wastewater-knowledge-20261104-5",
+            "pressure23-municipal-wastewater",
+            "sprint08-kos-stage",
+            "sprint08-kos-units"
+          ],
+          "scope": "Спринт 9, пообъектная сверка."
         }
       ],
       "reviewed_evidence": [
@@ -6479,6 +6538,18 @@
           "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
           "report_year": 2023,
           "page": 268
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 270
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 173
         }
       ]
     },
@@ -9444,7 +9515,8 @@
         "sprint08-monitor",
         "sprint08-land",
         "sprint08-coverage-gap",
-        "sprint08-regional-composition"
+        "sprint08-regional-composition",
+        "sprint09-oversight-case"
       ],
       "reviewed_evidence": [
         {
@@ -9614,12 +9686,281 @@
           "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
           "report_year": 2020,
           "page": 291
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 235
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 236
         }
       ],
       "reviewed_at": "2026-11-30",
-      "body_sha256": "ec41e180c15ee4b55965a968fe20e93adfe48d67f7919a0743ac4ce5c6ff66e2",
-      "review_method": "Чтение оригиналов, сверка табличных строк и методических границ агентом.",
-      "coverage": "Сверены выбранные смысловые блоки по охране Байкала; сохранены ранее проверенные блоки."
+      "body_sha256": "0c0ed8ea55fba553f2cb868945edd1d896dd2ff687acdc5e941730c28d446916",
+      "review_method": "Сверка оригинальных страниц и уровней агрегации агентом.",
+      "coverage": "Сохранены прежние блоки и добавлены проверенные утверждения спринта 9.",
+      "review_history": [
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/environmental-governance-baikal.md",
+            "sha256": "3b16bd44054120d57d3be07d9c489c581f7bdb0438a503f89ea3c7e718a95c50",
+            "path": "data/wiki_updates/versions/3b16bd44054120d57d3be07d9c489c581f7bdb0438a503f89ea3c7e718a95c50.md",
+            "source_commit": "919e4635bcb6a8f8fab61e6ecbb66fbc1040cd46"
+          },
+          "previous_body_sha256": "ec41e180c15ee4b55965a968fe20e93adfe48d67f7919a0743ac4ce5c6ff66e2",
+          "previous_claim_ids": [
+            "sprint08-regimes",
+            "sprint08-rates",
+            "sprint08-payments",
+            "sprint08-regional",
+            "sprint08-funding",
+            "sprint08-irkkos",
+            "sprint08-stocking",
+            "sprint08-monitor",
+            "sprint08-land",
+            "sprint08-coverage-gap",
+            "sprint08-regional-composition"
+          ],
+          "scope": "Спринт 9, пообъектная сверка."
+        }
+      ]
+    },
+    "syntheses/environmental-outcomes-baikal.md": {
+      "status": "ai_source_checked",
+      "reviewer_type": "ai_agent",
+      "scientific_review_required": true,
+      "human_confirmation": null,
+      "finding_ids": [],
+      "open_questions": [
+        "Каков фактический эффект 10-го этапа для выпуска?",
+        "Как соотносятся 112,19 млн м³ в таблице и 2,06 млн м³ в тексте?",
+        "Введены ли три объекта и началась ли штатная эксплуатация?",
+        "Изменилась ли нагрузка на окружающие воды после приёмки работ?",
+        "Почему площади и сроки рекультивации расходятся в докладах?",
+        "Какое число марганца относится к событию 10.12.2024?",
+        "Каков исход дела А10-4760/2019 и состояние очага?",
+        "Как связаны обнаружение навалов, проверка и исполнение?"
+      ],
+      "source_revisions": {
+        "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+        "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+        "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+        "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023"
+      },
+      "claim_ids": [
+        "sprint09-irkutsk-stages",
+        "sprint09-regional-masses",
+        "sprint09-irkutsk-flows",
+        "sprint09-zabaikal-projects",
+        "sprint09-ulan-ude",
+        "sprint09-bcbk-physical",
+        "sprint09-kholboldzhino",
+        "sprint09-steklozavod",
+        "sprint09-modonkul",
+        "sprint09-manganese",
+        "sprint09-listvyanka"
+      ],
+      "reviewed_evidence": [
+        {
+          "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+          "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+          "report_year": 2016,
+          "page": 195
+        },
+        {
+          "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
+          "sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+          "report_year": 2017,
+          "page": 173
+        },
+        {
+          "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
+          "sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+          "report_year": 2017,
+          "page": 174
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 270
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 256
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 268
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 230
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 173
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 174
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 171
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 257
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 95
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 92
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 231
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 203
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 87
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 170
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 271
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 272
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 260
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 261
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 229
+        },
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 179
+        },
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 269
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 259
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 85
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 91
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 89
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 90
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 235
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 236
+        }
+      ],
+      "body_sha256": "2ef1aec7f92f4c69dd61f17922a5f0f1c4ff8824c0010b499a5e9f8ca051ff78",
+      "reviewed_at": "2026-11-30",
+      "review_method": "Сверка оригинальных страниц и уровней агрегации агентом.",
+      "coverage": "Сохранены прежние блоки и добавлены проверенные утверждения спринта 9."
     }
   },
   "issues": [
@@ -15521,6 +15862,404 @@
         "Доклад 2020: PDF286, PDF291."
       ],
       "next_step": "Сверить первичные формы субъектов и правила включения видов контроля."
+    },
+    {
+      "id": "sprint09-outcome-1",
+      "title": "Каков фактический эффект 10-го этапа для выпуска?",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint09-irkutsk-stages",
+        "sprint09-regional-masses",
+        "sprint09-ulan-ude",
+        "sprint09-kos-corroboration"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+          "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+          "report_year": 2016,
+          "page": 195,
+          "quote": "Сливная станция"
+        },
+        {
+          "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
+          "sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+          "report_year": 2017,
+          "page": 173,
+          "quote": "Илоуплотнители"
+        },
+        {
+          "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
+          "sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+          "report_year": 2017,
+          "page": 174,
+          "quote": "Блок фильтров"
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 270,
+          "quote": "38303000-53-2020"
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 256,
+          "quote": "четвертый, пятый и шестой"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 268,
+          "quote": "220 тыс."
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 230,
+          "quote": "январь 2025"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 173,
+          "quote": "184,267"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 174,
+          "quote": "15,50%"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 203,
+          "quote": "биологической очистки"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 87,
+          "quote": "очистные  сооружения"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 170,
+          "quote": "559,693"
+        }
+      ],
+      "conclusion": "История правобережных КОС Иркутска начинается в доступной выборке с работ по механической очистке и обеззараживанию на этапе 1, обезвоживанию осадка на этапе 2 и фильтрам на этапе 3. Для этапов 4 и 5 доклад приводит разрешения № 38-ru 38303000-52-2020 и № 38-ru 38303000-53-2020 от 17.12.2020. Этап 6 в докладе за 2022 указан реализованным. В отчёте за 2023 сообщено о вводе этапов 7–9; отчёт за 2024 отделяет окончание работ этапа 10 в декабре от указанного ввода в январе 2025. Предоставленные источники не содержат копий разрешений по этапам 7–10 или месячного ряда их эксплуатации.",
+      "source_versions": [
+        "Доклад 2016: PDF195",
+        "Доклад 2017: PDF173",
+        "Доклад 2017: PDF174",
+        "Доклад 2020: PDF270",
+        "Доклад 2022: PDF256",
+        "Доклад 2023: PDF203",
+        "Доклад 2023: PDF268",
+        "Доклад 2024: PDF87",
+        "Доклад 2024: PDF170",
+        "Доклад 2024: PDF173",
+        "Доклад 2024: PDF174",
+        "Доклад 2024: PDF230"
+      ],
+      "next_step": "Акт ввода, месяцы работы и сопоставленные расходы и состав стоков до и после."
+    },
+    {
+      "id": "sprint09-outcome-2",
+      "title": "Как соотносятся 112,19 млн м³ в таблице и 2,06 млн м³ в тексте?",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint09-irkutsk-flows"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 171,
+          "quote": "112,19"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 173,
+          "quote": "1411,048"
+        }
+      ],
+      "conclusion": "В табл. 1.3.2.5 за 2024 год напечатано 112,19 млн м³/год сточных и коллекторно-дренажных вод, а в соседнем тексте для поступивших от предприятий ЖКХ сточных вод указано 2,06 млн м³. Для таблицы сохранены изменения объёмов и мощности по строкам, а отношение отраслевых масс к этому общему объёму не вычислялось. Нужны совпадающие перечни респондентов и виды вод.",
+      "source_versions": [
+        "Доклад 2024: PDF171",
+        "Доклад 2024: PDF173"
+      ],
+      "next_step": "Границы совокупности предприятий и исходная ведомость 2-ТП (водхоз)."
+    },
+    {
+      "id": "sprint09-outcome-3",
+      "title": "Введены ли три объекта и началась ли штатная эксплуатация?",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint09-zabaikal-projects"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 257,
+          "quote": "69,8"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 95,
+          "quote": "77,3"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 92,
+          "quote": "0,78"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 231,
+          "quote": "15.07.2025"
+        }
+      ],
+      "conclusion": "Таблица за 2022 год показывает строительную готовность Хилка 78,89%, Жипхегена 69,8% и Тарбагатая 82,31%, федеральное финансирование соответственно 192,9, 45,6 и 8,3 млн руб. Последние установленные сроки в докладе за 2024 год — планы на июль и ноябрь 2025. Для Хилка доступны контрольные створа до планового ввода: годовой максимум нефтепродуктов выше города составил 0,15 мг/дм³ в 2023 и 0,78 мг/л в 2024 на разные календарные даты. Речные величины не привязаны к работе выпуска. Ни по одному из трёх объектов в доступных документах не найден отдельный акт ввода или эксплуатационные пробы.",
+      "source_versions": [
+        "Доклад 2022: PDF257",
+        "Доклад 2023: PDF95",
+        "Доклад 2024: PDF92",
+        "Доклад 2024: PDF231"
+      ],
+      "next_step": "Три отдельных разрешения, паспорт мощности, лабораторные журналы и точки сброса."
+    },
+    {
+      "id": "sprint09-outcome-4",
+      "title": "Изменилась ли нагрузка на окружающие воды после приёмки работ?",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint09-bcbk-physical",
+        "sprint09-bcbk-acceptance"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 271,
+          "quote": "22.09.2020"
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 272,
+          "quote": "понизился на 53 см"
+        }
+      ],
+      "conclusion": "Доклад за 2020 год фиксирует 30 000 м³ по счётчику для вод карт 4–5, предварительно очищенных и направленных на доочистку, и приёмку работ 22 сентября. По отдельной операции на ЦОС принятой 25 августа 2020 года опубликовано понижение уровня щелокосодержащей жидкости в аварийном накопителе на 53 см. Это измеренная величина на площадке; концентрации и потоки загрязнителей в окружающих водах после операций не приведены.",
+      "source_versions": [
+        "Доклад 2020: PDF271",
+        "Доклад 2020: PDF272"
+      ],
+      "next_step": "Акты, химические пробы до/после и баланс вод от резервуаров до выпуска."
+    },
+    {
+      "id": "sprint09-outcome-5",
+      "title": "Почему площади и сроки рекультивации расходятся в докладах?",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint09-kholboldzhino"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 260,
+          "quote": "143 га"
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 272,
+          "quote": "00013"
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 261,
+          "quote": "102,34 га"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 229,
+          "quote": "143 га"
+        }
+      ],
+      "conclusion": "Доклад за 2020 год сообщает о гидропосеве и высадке на участках разреза и терриконах, с программным снижением площади на 143 га. Доклад за 2022 год указывает 102,34 га завершённой биологической рекультивации, а выпуск за 2024 год относит 143 га к 2021 году. Опубликованные площади и годы сохранены раздельно. Без актов с границами участков невозможно установить, совпадают ли контуры или этапы.",
+      "source_versions": [
+        "Доклад 2020: PDF260",
+        "Доклад 2020: PDF272",
+        "Доклад 2022: PDF261",
+        "Доклад 2024: PDF229"
+      ],
+      "next_step": "Поучастковые акты и границы 143 и 102,34 га, контроль почв и дренажа."
+    },
+    {
+      "id": "sprint09-outcome-6",
+      "title": "Какое число марганца относится к событию 10.12.2024?",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint09-modonkul",
+        "sprint09-manganese"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 179,
+          "quote": "93,5"
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 85,
+          "quote": "составило 595"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 91,
+          "quote": "981"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 89,
+          "quote": "1,865"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 90,
+          "quote": "1866"
+        }
+      ],
+      "conclusion": "В 2015 году в Закаменске сообщено о биологической рекультивации 93,5 га контура 4. Ниже города в Модонкуле максимум марганца составил 595 мкг/дм³ в 2022, 981 в 2023 и 584 в 2024. В 2024 вода ниже города классифицирована как «грязная», выше — «очень грязная»; продолжается влияние шахтных и дренажных вод. Результаты характеризуют реку в двух створах, а экологическое восстановление почв конкретного контура требует собственных измерений.",
+      "source_versions": [
+        "Доклад 2015: PDF179",
+        "Доклад 2022: PDF85",
+        "Доклад 2023: PDF91",
+        "Доклад 2024: PDF89",
+        "Доклад 2024: PDF90"
+      ],
+      "next_step": "Оригинальный лабораторный протокол и правила округления при подготовке доклада."
+    },
+    {
+      "id": "sprint09-outcome-7",
+      "title": "Каков исход дела А10-4760/2019 и состояние очага?",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint09-steklozavod"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 179,
+          "quote": "Откачано 4 тонн"
+        },
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 269,
+          "quote": "7,6"
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 259,
+          "quote": "Не выполнены запланированные мероприятия"
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 272,
+          "quote": "А10-4760/2019"
+        }
+      ],
+      "conclusion": "У Стеклозавода после устройства перехватывающего дренажа доклад за 2015 год фиксирует откачку 4 т нефтепродуктов и напоминает об оценке 20 т предотвращённого поступления в 2014. Доклад за 2020 сообщает о невыполнении запланированных работ и об экспертизе объёма и качества по делу А10-4760/2019. Изъятие массы документировано, ряды качества воды в одних скважинах и решение по делу не получены.",
+      "source_versions": [
+        "Доклад 2015: PDF179",
+        "Доклад 2015: PDF269",
+        "Доклад 2020: PDF259",
+        "Доклад 2020: PDF272"
+      ],
+      "next_step": "Итоговое решение, заключение эксперта, паспорта скважин и повторные результаты."
+    },
+    {
+      "id": "sprint09-outcome-8",
+      "title": "Как связаны обнаружение навалов, проверка и исполнение?",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint09-listvyanka",
+        "sprint09-oversight-case"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 235,
+          "quote": "скопление бытового мусора"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 236,
+          "quote": "05-11341"
+        }
+      ],
+      "conclusion": "В водоохранной зоне Листвянки выявлены навалы бытового мусора. Доклад сообщает о ликвидации навалов по результатам внеплановой проверки и ссылается на письмо от 02.10.2024 № ОК/05-11341. На той же странице указано, что нарушение статьи 65 Водного кодекса не зафиксировано. Номер предписания, результаты повторной пробы и данные о выбытой массе не приведены.",
+      "source_versions": [
+        "Доклад 2024: PDF235",
+        "Доклад 2024: PDF236"
+      ],
+      "next_step": "Карточка проверки, связанные документы и повторное обследование той же площадки."
     }
   ],
   "findings": [

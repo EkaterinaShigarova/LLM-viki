@@ -44,4 +44,10 @@
 
 [Сводный разбор главы](anthropogenic-pressure-baikal.md).
 
+## Измеренный результат работ на накопителях
+
+В 2020 году снижение риска перелива включало две отдельно принятые операции. У карт 4–5 документированы 30 000 м³ по счётчику и дата приёмки 22 сентября. Для аварийного накопителя щелокосодержащей жидкости документированы понижение уровня на 53 см и приёмка 25 августа. Ряды загрязнителей после операций и акты полной ликвидации накопленного вреда в этих фрагментах отсутствуют. [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p271](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-271) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p272](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-272)
+
+[Пообъектный синтез](environmental-outcomes-baikal.md).
+
 <!-- HUMAN NOTES -->

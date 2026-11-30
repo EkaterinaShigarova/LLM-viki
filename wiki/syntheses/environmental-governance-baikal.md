@@ -54,4 +54,10 @@
 
 [Источники, сравнительная таблица и график](../../docs/SPRINT_08_ENVIRONMENTAL_GOVERNANCE.md) · [Реестр сопоставимости](../../datasets/environmental_governance_comparability.csv) · [Открытые вопросы](../questions.md#governance-questions) · [Экологическая экспертиза](environmental-impact-review.md) · [КОС и водоотведение](municipal-wastewater.md) · [Отходы](waste-and-pollution.md).
 
+## Пообъектная проверка у Листвянки
+
+Для Листвянки доклад связывает обнаружение навалов и их ликвидацию с внеплановой проверкой и письмом № ОК/05-11341 от 02.10.2024. Отдельно отмечено отсутствие зафиксированного нарушения статьи 65 Водного кодекса. Это случай с прослеживаемым физическим устранением навалов, но без опубликованного номера предписания и независимых измерений среды после уборки. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p235](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-235) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p236](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-236)
+
+[Пообъектный синтез](environmental-outcomes-baikal.md).
+
 <!-- HUMAN NOTES -->

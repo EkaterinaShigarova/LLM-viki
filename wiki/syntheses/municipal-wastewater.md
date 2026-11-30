@@ -80,4 +80,10 @@
 
 [Многолетнее сопоставление исполнения мероприятий](environmental-governance-baikal.md).
 
+## Поэтапные документы и эксплуатационные показатели
+
+Для правобережных КОС Иркутска доклад за 2020 приводит два разрешения на ввод от 17.12.2020 для этапов 4 и 5. Для этапа 10 в следующем цикле отчётности приведён месяц ввода январь 2025. В этих фрагментах нет концентраций на входе и выходе по одному сезону с сопоставимым расходом. Региональный ряд масс 2023–2024 относится к отрасли и не охватывает период после указанного ввода этапа 10. [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p270](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-270) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p173](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-173) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p230](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-230)
+
+[Пообъектный синтез](environmental-outcomes-baikal.md).
+
 <!-- HUMAN NOTES -->
