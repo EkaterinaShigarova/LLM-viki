@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "fields": [
+    "record_id",
+    "dataset_id",
+    "source_id",
+    "source_sha256",
+    "report_year",
+    "observation_year",
+    "period_start",
+    "period_end",
+    "physical_page",
+    "printed_page",
+    "table_or_figure",
+    "region",
+    "municipality",
+    "station",
+    "sector",
+    "indicator_original",
+    "indicator_canonical",
+    "value_original",
+    "unit_original",
+    "value_normalized",
+    "unit_normalized",
+    "statistic",
+    "data_type",
+    "qualifier",
+    "exact_source_quote",
+    "confidence",
+    "comparability_group",
+    "notes",
+    "method",
+    "observation_period",
+    "scope",
+    "source_link",
+    "evidence_kind",
+    "conversion_factor",
+    "conversion_formula",
+    "conversion_basis"
+  ],
+  "scope": [
+    2015,
+    2025
+  ],
+  "required_nonempty": [
+    "record_id",
+    "dataset_id",
+    "source_id",
+    "source_sha256",
+    "report_year",
+    "physical_page",
+    "region",
+    "indicator_original",
+    "value_original",
+    "unit_original",
+    "data_type",
+    "source_link",
+    "evidence_kind"
+  ],
+  "data_types": {
+    "environmental_measurement": "Измеренные и таблично агрегированные показатели состояния среды",
+    "activity_statistic": "Учёт хозяйственной деятельности, включая лимиты с отдельной статистикой",
+    "social_statistic": "Население, административный либо санитарный учёт",
+    "estimate": "Расчёты, авторские оценки, кратности нормативов и координаты графических приближений"
+  },
+  "notes": {
+    "observation_year": "Только год самого наблюдения. Пустой для интервала.",
+    "printed_page": "Сохраняется при наличии в старом реестре и не вычисляется смещением.",
+    "exact_source_quote": "Только сохранённая цитата или исходная транскрипция. Для source_export_field точный текст PDF в этом поле отсутствует.",
+    "scope": "JSON-контекст аналитической матрицы, глубины, правил учёта и прочих размерностей.",
+    "record_id": "Детерминированный SHA256-токен. Год, значение, контекст и привязка к редакции оригинала являются частью идентичности."
+  }
+}

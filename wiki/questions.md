@@ -627,3 +627,27 @@ PDF168 называет т.189 в перечне, т.185 в описании р�
 ### Вложенность зон, отраслей и источников
 
 ЖКХ, города, БЦБК, Гусиноозёрская ГРЭС и сводки БПТ пересекаются. Отчётные объёмы стоков, массы веществ и передвижные выбросы имеют разные определения. Для объединения нужны идентификаторы респондентов и водоприёмников, категории сброса и правила дедупликации. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p203](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-203) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p204](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-204) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p245](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-245) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p246](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-246) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p250](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-250)
+
+<a id="multiyear-data-questions"></a>
+
+## Согласование многолетних данных 2015–2025
+
+<a id="multiyear-thermal-repeat"></a>
+
+### Повтор значения теплоэнергетики за 2021 год
+
+PDF187 доклада 2021 и таблица 1.3.1.2.1 на PDF198 доклада 2023 дают 185,648 тыс. т для БЭК в ЭЗАВ за один год. Повтор распознан как одна точка ряда. Открытым остаётся вопрос о составе предприятий и неизменности методики расчёта в других публикациях. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p187](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-187) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p198](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-198)
+
+### Годовые средние в створе ниже Кабанска
+
+Таблица 1.2.1.1 даёт минимум, максимум и среднее за каждый год. Для нефтепродуктов среднее 0,027 и 0,047 мг/дм³, при минимуме 0 в обеих колонках. По таблице неизвестны повторность, предел определения, обработка необнаружений и взвешивание по расходу. Нужны протокол и первичные ряды, чтобы оценить статистическую значимость и смысл напечатанного нуля. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p88](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-88)
+
+### Перекрытие станций и литотипов донных отложений
+
+Сумма ПАУ около КОС Байкальска публикуется за несколько лет. В 2015 и 2016 приведены 218,9 и 180 нг/г сухого осадка, в 2025 — 265,2 нг/г. Для объединённого ряда нужны единый состав суммы, совпадающие координаты, сравнимые литотипы, сезоны и повторности. [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p24](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-24) [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p24](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-24) [official-b4e3fcfe0e41e26ea03b:p162](sources/official-b4e3fcfe0e41e26ea03b.md#page-162)
+
+### Сопоставление итогов контроля
+
+Таблица 1.3.9.1 показывает 740, 504 и 231 выявленное нарушение за 2021–2023 годы. Для сравнения частот нужны число проверок и объектов по годам, неизменный набор категорий КоАП и правило включения повторных дел. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p239](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-239)
+
+[Машиночитаемый реестр случаев и их статусов](../datasets/multiyear_conflicts.csv).

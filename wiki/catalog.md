@@ -1161,4 +1161,8 @@
 
 [Сводная статья](syntheses/anthropogenic-pressure-baikal.md) · [Отчёт](../docs/ANTHROPOGENIC_PRESSURES_2023.md).
 
+## Многолетняя динамика Байкала и БПТ
+
+[Динамика воды, воздуха, отложений, биоресурсов и хозяйственной деятельности](syntheses/long-term-environmental-dynamics-baikal.md) · [Реестр наборов](../datasets/multiyear_dataset_registry.json) · [Реестр сопоставимости](../datasets/multiyear_comparability.csv).
+
 <!-- HUMAN NOTES -->

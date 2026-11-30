@@ -8831,6 +8831,38 @@
       },
       "coverage": "Выбранные утверждения PDF198–251 доклада 2023 и три прямые сверки с докладами 2021 и 2024.",
       "body_sha256": "ae7308c827b37a246165e8336f2274de19d53ad2ccbc79493b2c9ab55f3a8ed2"
+    },
+    "syntheses/long-term-environmental-dynamics-baikal.md": {
+      "status": "ai_source_checked",
+      "reviewer_type": "ai_agent",
+      "reviewed_at": "2026-11-30",
+      "claim_ids": [
+        "multiyear-synthesis-01",
+        "multiyear-synthesis-02",
+        "multiyear-synthesis-03",
+        "multiyear-synthesis-04",
+        "multiyear-synthesis-05",
+        "multiyear-synthesis-06",
+        "multiyear-synthesis-07",
+        "multiyear-synthesis-08",
+        "multiyear-synthesis-09",
+        "multiyear-synthesis-10",
+        "multiyear-synthesis-11",
+        "multiyear-synthesis-12",
+        "multiyear-synthesis-13"
+      ],
+      "scientific_review_required": true,
+      "human_confirmation": null,
+      "source_revisions": {
+        "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+        "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+        "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+        "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920"
+      },
+      "coverage": "Выбранные числовые и методические результаты из источниковых наборов 2015–2025; проверены указанные ссылки.",
+      "body_sha256": "acf04796126a2ffed4560e13290ec8c021a403acbdf757ca8fb10cbf3f233fea"
     }
   },
   "issues": [

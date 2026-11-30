@@ -95,4 +95,8 @@
 
 [Сводная статья](syntheses/anthropogenic-pressure-baikal.md) · [Отчёт](../docs/ANTHROPOGENIC_PRESSURES_2023.md).
 
+## Многолетние экологические данные
+
+[Синтез по корпусу 2015–2025](syntheses/long-term-environmental-dynamics-baikal.md) · [Аудит исходных наборов](../docs/MULTIYEAR_DATA_AUDIT.md) · [Отчёт, графики и инструкции сборки](../docs/MULTIYEAR_ENVIRONMENTAL_DYNAMICS_2015_2025.md).
+
 <!-- HUMAN NOTES -->
