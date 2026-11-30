@@ -30,4 +30,10 @@
 - [Лесные пожары](forest-fires.md)
 - [Рыбы и биоразнообразие](fish-and-biodiversity.md)
 
+## Туризм и инфраструктура на БПТ
+
+В разделе 1.3.8 описаны заповедники и национальные парки, формы туризма и прогнозная инфраструктура. Региональные числа туристов нельзя отнести целиком к посещениям ООПТ. В докладе инфраструктурный спрос связывается с возможной нагрузкой на системы очистки. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p233](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-233) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p234](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-234) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p236](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-236)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

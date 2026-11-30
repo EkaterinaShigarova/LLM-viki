@@ -66,4 +66,10 @@
 - [Доклад 2024: phenol-control](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/phenol-control.md)
 - [Доклад 2025: control-review](../notes/official-b4e3fcfe0e41e26ea03b/control-review.md)
 
+## Респонденты и качество питьевой воды в 2023 году
+
+В Бурятии число учтённых объектов ЖКХ увеличилось с 41 до 49, зарегистрированный забор с 36,56 до 42,42 млн м³. По Иркутской области забор уменьшился до 111,20 млн м³, а водоотведение выросло до 110,46 млн м³. Санитарно-химический и микробиологический контроль раздельно считает исследованные и несоответствующие пробы по типу объекта. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p202](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-202) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p203](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-203) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p204](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-204) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p205](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-205) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p207](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-207)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

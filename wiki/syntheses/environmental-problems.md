@@ -88,4 +88,10 @@
 
 Радиационный раздел 2023 различает МАЭД, аэрозольную активность и радиоактивные выпадения. Авторы оценивают обстановку как стабильную и не представлявшую опасности; это не независимая оценка индивидуального риска Wiki. Обнаружение 137Cs в аэрозолях не противоречит отдельному сообщению об отсутствии техногенных нуклидов в квартальных пробах выпадений. [Отдельная статья](radiation-monitoring.md) сохраняет станции, показатели, пороги и открытые методические вопросы. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p191](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-191) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p192](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-192) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p193](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-193)
 
+## Совокупные показатели БПТ за 2023 год
+
+Таблица 1.3.11.1 даёт 1155,70 млн м³ сброса в поверхностные объекты БПТ: 569,14 в Иркутской области, 562,07 в Бурятии, 24,49 в Забайкальском крае. В итог уже входят секторные и территориальные части. Масса отдельных веществ в тоннах характеризует другую величину. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p244](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-244) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p245](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-245) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p246](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-246)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

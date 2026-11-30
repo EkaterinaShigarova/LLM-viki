@@ -1,0 +1,95 @@
+source_id,source_sha256,report_year,physical_page,table,region,indicator,value_as_printed,unit,observation_year,statistic,exact_source_quote
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.1,Иркутская область,Кабарга,2267,особей,2022–2023,добыча,2267
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.1,Иркутская область,Дикий северный олень,100,особей,2022–2023,добыча,100
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.1,Иркутская область,Благородный олень,863,особей,2022–2023,добыча,863
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.1,Иркутская область,Косуля сибирская,4834,особей,2022–2023,добыча,4834
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.1,Иркутская область,Лось,345,особей,2022–2023,добыча,345
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.1,Иркутская область,Рысь,21,особей,2022–2023,добыча,21
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.1,Иркутская область,Соболь,4065,особей,2022–2023,добыча,4065
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.1,Иркутская область,Медведь бурый,153,особей,2022–2023,добыча,153
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.1,Иркутская область,Барсук,72,особей,2022–2023,добыча,72
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Ондатра,184,особей,2022–2023,добыча,184
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Норка,23,особей,2022–2023,добыча,23
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Белка,3521,особей,2022–2023,добыча,3521
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Заяц-беляк,1945,особей,2022–2023,добыча,1945
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Колонок,5,особей,2022–2023,добыча,5
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Лисица,759,особей,2022–2023,добыча,759
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Горностай,0,особей,2022–2023,добыча,0
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Кабан,397,особей,2022–2023,добыча,397
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Росомаха,2,особей,2022–2023,добыча,2
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Волк,231,особей,2022–2023,добыча,231
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Глухарь,1 623,особей,2022–2023,добыча,1 623
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Тетерев,201,особей,2022–2023,добыча,201
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.2,Иркутская область,Рябчик,2362,особей,2022–2023,добыча,2362
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Лось,130,особей,2022,добыча,130
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Лось,108,особей,2023,добыча,108
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Изюбрь,462,особей,2022,добыча,462
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Изюбрь,407,особей,2023,добыча,407
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Косуля сибирская,1543,особей,2022,добыча,1543
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Косуля сибирская,1688,особей,2023,добыча,1688
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Кабан,993,особей,2022,добыча,993
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Кабан,977,особей,2023,добыча,977
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Кабарга,1247,особей,2022,добыча,1247
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Кабарга,927,особей,2023,добыча,927
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Дикий Северный олень,191,особей,2022,добыча,191
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,216,1.3.4.1.4,Республика Бурятия,Дикий Северный олень,201,особей,2023,добыча,201
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Волк,353,особей,2022,добыча,353
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Волк,416,особей,2023,добыча,416
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Медведь,6,особей,2022,добыча,6
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Медведь,59,особей,2023,добыча,59
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Соболь,9311,особей,2022,добыча,9311
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Соболь,7700,особей,2023,добыча,7700
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Белка,15786,особей,2022,добыча,15786
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Белка,13467,особей,2023,добыча,13467
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Лисица,138,особей,2022,добыча,138
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Лисица,179,особей,2023,добыча,179
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Ондатра,6448,особей,2022,добыча,6448
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Ондатра,4519,особей,2023,добыча,4519
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Горностай,68,особей,2022,добыча,68
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Горностай,27,особей,2023,добыча,27
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Колонок,539,особей,2022,добыча,539
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Колонок,236,особей,2023,добыча,236
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Заяц-беляк,3407,особей,2022,добыча,3407
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Заяц-беляк,2730,особей,2023,добыча,2730
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Рысь,149,особей,2022,добыча,149
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Рысь,126,особей,2023,добыча,126
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Росомаха,2,особей,2022,добыча,2
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Росомаха,1,особей,2023,добыча,1
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Рябчик,2312,особей,2022,добыча,2312
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Рябчик,2774,особей,2023,добыча,2774
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Тетерев,214,особей,2022,добыча,214
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Тетерев,678,особей,2023,добыча,678
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Глухарь,413,особей,2022,добыча,413
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Глухарь,130,особей,2023,добыча,130
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Даурская куропатка,4906,особей,2022,добыча,4906
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Даурская куропатка,12174,особей,2023,добыча,12174
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Белая куропатка,390,особей,2022,добыча,390
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Белая куропатка,642,особей,2023,добыча,642
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Сурок,730,особей,2022,добыча,730
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Сурок,632,особей,2023,добыча,632
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Барсук,86,особей,2022,добыча,86
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,217,1.3.4.1.4,Республика Бурятия,Барсук,127,особей,2023,добыча,127
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,218,1.3.4.1.6,Забайкальский край,Изюбрь,191,особей,2022–2023,добыча,191
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,218,1.3.4.1.6,Забайкальский край,Изюбрь,203,особей,2023–2024,добыча,203
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,218,1.3.4.1.6,Забайкальский край,Кабарга,397,особей,2022–2023,добыча,397
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,218,1.3.4.1.6,Забайкальский край,Кабарга,653,особей,2023–2024,добыча,653
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,218,1.3.4.1.6,Забайкальский край,Косуля,642,особей,2022–2023,добыча,642
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,218,1.3.4.1.6,Забайкальский край,Косуля,590,особей,2023–2024,добыча,590
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,218,1.3.4.1.6,Забайкальский край,Лось,62,особей,2022–2023,добыча,62
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,218,1.3.4.1.6,Забайкальский край,Лось,68,особей,2023–2024,добыча,68
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,218,1.3.4.1.6,Забайкальский край,Белка,4476,особей,2022–2023,добыча,4476
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,218,1.3.4.1.6,Забайкальский край,Белка,3438,особей,2023–2024,добыча,3438
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Соболь,1580,особей,2022–2023,добыча,1580
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Соболь,930,особей,2023–2024,добыча,930
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Заяц-беляк,2811,особей,2022–2023,добыча,2811
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Заяц-беляк,1030,особей,2023–2024,добыча,1030
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Колонок,93,особей,2022–2023,добыча,93
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Колонок,57,особей,2023–2024,добыча,57
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Лисица,202,особей,2022–2023,добыча,202
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Лисица,198,особей,2023–2024,добыча,198
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Рысь,13,особей,2022–2023,добыча,13
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Рысь,8,особей,2023–2024,добыча,8
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Медведь,27,особей,2022–2023,добыча,27
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Медведь,5,особей,2023–2024,добыча,5
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Волк,83,особей,2022–2023,добыча,83
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,219,1.3.4.1.6,Забайкальский край,Волк,95,особей,2023–2024,добыча,95

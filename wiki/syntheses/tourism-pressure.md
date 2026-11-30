@@ -30,4 +30,10 @@
 - [Отходы и загрязнение](waste-and-pollution.md)
 - [Уровенный режим](water-level-regulation.md)
 
+## Загрузка, региональный поток и планы ОЭЗ
+
+Туристические таблицы за 2016–2023 отделяют число туристов от фонда размещения, загрузки, занятости и расходов. Для Иркутской области за 2022–2023 в таблице 1700,6 и 1553,3 тыс. человек, а текст говорит о росте. ОЭЗ дают фактические инвестиции и целевые параметры отдельно. Потенциальная нагрузка на КОС требует собственной проверки. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p234](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-234) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p235](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-235) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p236](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-236) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p237](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-237) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p238](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-238)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

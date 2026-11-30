@@ -38,4 +38,10 @@
 
 [Конспект 4.2.6](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) · [Многолетний отчёт](../../docs/BAIKAL_TOXICANTS_REVIEW_2015_2025.md) · [Реестр сопоставимости](../../datasets/soz_cross_year_comparability.csv).
 
+## Прямой сброс и хозяйственно-бытовая система
+
+По району бывшего БЦБК в 2023 указан прямой сброс 2,01 млн м³ и забор из Байкала 1,06 млн м³. Доклад различает прекращённое производство и последующую коммунальную эксплуатацию КОС БМО. В ряду 2018–2023 пропуски и звёздочки относятся к изменениям статистической формы. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p247](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-247) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p248](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-248)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

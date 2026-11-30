@@ -1157,4 +1157,8 @@
 
 [Полевые данные по СОЗ в пяти средах](notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) · [Многолетний отчёт](../docs/BAIKAL_TOXICANTS_REVIEW_2015_2025.md).
 
+## Антропогенная нагрузка: секторный синтез
+
+[Сводная статья](syntheses/anthropogenic-pressure-baikal.md) · [Отчёт](../docs/ANTHROPOGENIC_PRESSURES_2023.md).
+
 <!-- HUMAN NOTES -->

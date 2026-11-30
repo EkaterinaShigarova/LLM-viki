@@ -164,4 +164,8 @@
 
 [Сопоставление по годам и средам](../../docs/BAIKAL_TOXICANTS_REVIEW_2015_2025.md).
 
+## 2023: антропогенная нагрузка
+
+[Сводная статья](../syntheses/anthropogenic-pressure-baikal.md) · [Отчёт](../../docs/ANTHROPOGENIC_PRESSURES_2023.md).
+
 <!-- HUMAN NOTES -->

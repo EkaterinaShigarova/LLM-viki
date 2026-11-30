@@ -1,0 +1,13 @@
+source_id,source_sha256,report_year,physical_page,table,region,indicator,value_as_printed,unit,observation_year,statistic,exact_source_quote
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,221,текст,Байкал,Все виды,1411,т,2023,разрешено,в объеме 1411 т
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,221,текст,Байкал,Все виды,"553,1",т,2023,учтённый вылов,"553,1 т"
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,221,текст,Байкал,Омуль,"90,0",т,2023,официальный вылов,"90,0 т"
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,221,текст,Байкал,Омуль,"34,0",т,2023,для воспроизводства,"34,0 т"
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,221,текст,Байкал,Омуль,"51,0",т,2023,традиционный вылов,"51,0 т"
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,221,текст,Байкал,Омуль,120,т,2023,нижняя граница любительской оценки,выловлено не менее 120 т
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,223,текст,Байкал,Осётр,982,тыс. экз.,2023,выпущено подрощенной молоди,982 тыс. шт.
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,224,текст,Байкал,Все виды,"833,19",млн экз.,2023,выпуск все программы,"833,19 млн штук"
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,224,текст,Байкал,Все виды,"647,32",млн экз.,2023,выпуск госзадание,"647,32 млн штук"
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,224,текст,Байкал,Омуль,"646,51",млн экз.,2023,выпуск госзадание,"646,51 млн штук"
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,224,текст,Байкал,Осётр,"0,81",млн экз.,2023,выпуск госзадание,"0,81 млн штук"
+drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi,da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066,2023,224,текст,Байкал,Омуль,439,млн экз.,2023,икра на инкубации,439 млн шт.

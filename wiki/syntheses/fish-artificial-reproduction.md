@@ -47,4 +47,10 @@
 
 Источниковые конспекты:[2016](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/fish-artificial-reproduction.md),[2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/fish-artificial-reproduction.md). Связи:[рыбы и биоразнообразие](fish-and-biodiversity.md),[омуль](baikal-omul.md),[осётр](baikal-sturgeon.md),[Селенга и притоки](selenga-water-quality.md).
 
+## Государственное задание, компенсация и собственные средства
+
+Доклад за 2023 сообщает 833,19 млн выпущенных особей всех организаций, в том числе 647,32 млн по госзаданию, 65,73 млн компенсационных и 120,14 млн за счёт собственных средств. Икринки на инкубации, личинки, подрощенная молодь и план на 2024 разделяются. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p223](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-223) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p224](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-224)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

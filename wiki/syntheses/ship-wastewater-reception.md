@@ -48,4 +48,10 @@
 - [Доклад 2015: ship-wastewater](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/ship-wastewater.md)
 - [Доклад 2022: ship-water](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/ship-water.md)
 
+## Приём вод «Самотлором» в 2023
+
+Доклад указывает 229,1 т нефтесодержащих и 724,8 т сточных вод, всего 953,9 т. Сторонние суда входят в соответствующие категории отдельно. Приём на судно и конечный сброс в водный объект — разные стадии. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p229](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-229)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

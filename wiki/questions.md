@@ -571,3 +571,59 @@ PDF168 называет т.189 в перечне, т.185 в описании р�
 ### Источники и нормативы: пределы атрибуции
 
 Для токсафенов и ПБДЭ проза ссылается на табл. 4.7, а соответствующие концентрации находятся в 4.9; глобальный перенос и «свежее» поступление ДДТ — объяснения авторов. В 4.12 ОДК металлов даны для нескольких градаций, авторы применяют ориентиры для песчаных и супесчаных почв. Для независимой проверки нужны метод отбора и обработки, привязка почвенных типов к S-точкам, нормативная редакция и данные переноса. [official-b4e3fcfe0e41e26ea03b:p166](sources/official-b4e3fcfe0e41e26ea03b.md#page-166) [official-b4e3fcfe0e41e26ea03b:p167](sources/official-b4e3fcfe0e41e26ea03b.md#page-167) [official-b4e3fcfe0e41e26ea03b:p172](sources/official-b4e3fcfe0e41e26ea03b.md#page-172) [official-b4e3fcfe0e41e26ea03b:p173](sources/official-b4e3fcfe0e41e26ea03b.md#page-173) [official-b4e3fcfe0e41e26ea03b:p174](sources/official-b4e3fcfe0e41e26ea03b.md#page-174)
+
+## Раздел 1.3 доклада 2023: сектора и совокупные нагрузки
+
+<a id="pressure23-thermal"></a>
+
+### Подпись и единица выбросов теплоэнергетики
+
+Заголовок 1.3.1.2.1 говорит о каскаде ГЭС, а колонки описывают выбросы. В прозе 231,400 тонн, в таблицах 231,400 тыс. т. Нужны оригинальная форма БЭК и редакционная сверка. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p198](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-198) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p199](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-199) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p200](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-200)
+
+<a id="pressure23-fleet"></a>
+
+### Знаменатель роста флота
+
+Таблица 1.3.7.1.1 даёт 337 и 401. Вывод сообщает +16 %, расчёт (401 − 337) / 337 × 100 даёт около 19,0 %. Нужна база расчёта; оба сообщения сохранены. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p228](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-228) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p230](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-230)
+
+<a id="pressure23-fish"></a>
+
+### Статистика вылова и авторская формулировка
+
+Таблица 1.3.5.1 даёт 547,7 и 553,1 т, а заключение говорит о снижении общего объёма за счёт омуля и плотвы. Снижение отдельных строк не подтверждает снижение итога. Нужны период сравнения и правила включения видов. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p221](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-221) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p222](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-222) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p225](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-225) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p226](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-226)
+
+<a id="pressure23-tourism"></a>
+
+### Разнонаправленные оценки туристов Иркутской области
+
+Таблица 1.3.8.1 даёт 1700,6 и 1553,3 тыс. чел.; проза говорит о росте на 13 %. При базе 2022 получается (1553,3 − 1700,6) / 1700,6 ≈ −8,66 %. Нужна единая методика, учитывая сноску об изменении статистики. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p234](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-234) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p235](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-235)
+
+<a id="pressure23-mass"></a>
+
+### Процент роста массы загрязнителей
+
+57,11 → 64,63 т, в заключении +11,6 %. Если база 2022 равна 57,11 т, расчёт (64,63 − 57,11) / 57,11 × 100 даёт 13,17 %. Нужны исходные формы и согласованный знаменатель. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p245](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-245) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p251](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-251)
+
+<a id="pressure23-catch-scopes"></a>
+
+### Официальный вылов и любительская оценка
+
+90,0 т омуля и нижняя граница любительского лова 120 т имеют разную основу. 982 тыс. осетров и 0,81 млн осетров по госзаданию имеют разный охват. Требуются ведомости целей изъятия и выпуска, пересечения программ и метод оценки любительского лова. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p221](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-221) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p223](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-223) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p224](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-224)
+
+<a id="pressure23-drinking"></a>
+
+### Знаменатели санитарной оценки
+
+Таблицы 1.3.2.5 и 1.3.2.6 дают разные программы отбора и по две колонки на тип объекта. Количество несоответствий определяется внутри соответствующей выборки. Для сравнения субъектов нужны сопоставимые рамки отбора и полный охват. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p205](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-205) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p206](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-206) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p207](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-207) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p208](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-208)
+
+<a id="pressure23-bottling"></a>
+
+### Забор и выпуск продукции
+
+132,34 тыс. м³ в таблице 1.3.6.1 — фактический забор; 132,34 млн л в прозе — производство. Числа эквивалентны по единицам, но материальный баланс не приведён. Нужны журналы водозабора и розлива. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p227](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-227)
+
+<a id="pressure23-overlap"></a>
+
+### Вложенность зон, отраслей и источников
+
+ЖКХ, города, БЦБК, Гусиноозёрская ГРЭС и сводки БПТ пересекаются. Отчётные объёмы стоков, массы веществ и передвижные выбросы имеют разные определения. Для объединения нужны идентификаторы респондентов и водоприёмников, категории сброса и правила дедупликации. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p203](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-203) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p204](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-204) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p245](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-245) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p246](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-246) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p250](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-250)

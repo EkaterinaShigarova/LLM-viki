@@ -103,4 +103,10 @@
 
 [Конспект 4.2.6](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) · [Многолетний отчёт](../../docs/BAIKAL_TOXICANTS_REVIEW_2015_2025.md) · [Реестр сопоставимости](../../datasets/soz_cross_year_comparability.csv).
 
+## Стационарные источники в отчёте за 2023 год
+
+В отчёте по 2‑ТП приведено 466 457,572 т выбросов стационарных источников БПТ. Авторы относят 56 % к Иркутску и Ангарску. Эти массы не описывают концентрацию на посту или индивидуальную экспозицию. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p250](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-250) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p251](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-251)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

@@ -28,4 +28,10 @@
 - [Экологические проблемы и границы выводов](environmental-problems.md)
 - [Отходы: каталог доказательств](../topics/waste.md)
 
+## Отходы, надзор и отчётность за 2023 год
+
+По статье 8.2 КоАП Росприроднадзор зарегистрировал 56 случаев в Иркутской области. Это отдельная часть 231 выявленного нарушения на БПТ, а не количество мест загрязнения. Авторы указывают изменения охвата контроля. Судовые сточные воды и нефтесодержащие воды, принятые «Самотлором», учитываются отдельно. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p229](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-229) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p238](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-238) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p239](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-239) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p240](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-240)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

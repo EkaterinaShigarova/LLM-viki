@@ -1110,13 +1110,14 @@
     "syntheses/protected-areas-management.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-10-22",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "protected-areas-management-01",
         "protected-areas-management-02",
         "protected-areas-management-03",
         "protected-areas-management-04",
-        "protected-areas-management-05"
+        "protected-areas-management-05",
+        "pressure23-protected-areas-management"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -1125,8 +1126,8 @@
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Существенные смысловые блоки перечислены в реестре; методические ограничения отделены от наблюдаемых фактов. Научная рецензия требуется.",
-      "body_sha256": "1bacdaccba24779382cfdb732af8bf4e37bce2e62aab8403a08e509a2aaea3a6",
+      "coverage": "Существенные смысловые блоки перечислены в реестре; методические ограничения отделены от наблюдаемых фактов. Научная рецензия требуется. Дополнено проверенным блоком главы 1.3 за 2023.",
+      "body_sha256": "cca85df905ddc54833db14cdd688297807e616b7edfbb4b80cff1842f99d0544",
       "open_questions": [
         "Установить уникальность посетителей и неизменность учётных объектов; оценивать состояние природы отдельно от административной активности."
       ],
@@ -1153,12 +1154,13 @@
     "syntheses/tourism-pressure.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-10-22",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "tourism-pressure-01",
         "tourism-pressure-02",
         "tourism-pressure-03",
-        "tourism-pressure-04"
+        "tourism-pressure-04",
+        "pressure23-tourism-pressure"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -1168,8 +1170,8 @@
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
-      "coverage": "Существенные фактические/методические смысловые блоки, перечисленные в реестре; повторы не считаются повторно.",
-      "body_sha256": "d75b93f4fd07b8e35400011ddb36085c59cf326e9d0392e4f1fd47abe0f4d96c",
+      "coverage": "Существенные фактические/методические смысловые блоки, перечисленные в реестре; повторы не считаются повторно. Дополнено проверенным блоком главы 1.3 за 2023.",
+      "body_sha256": "918ef715816ba3e0027acd4985025c4bdbdcd67e2e6079a3ebf0968ea3c3c562",
       "open_questions": [
         "Проверить уникальность туристов, состав объектов, период учёта и реальные эффекты мер; прогнозы отделять от выполненных работ."
       ],
@@ -1201,21 +1203,23 @@
     "syntheses/waste-and-pollution.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-10-22",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "waste-and-pollution-01",
         "waste-and-pollution-02",
         "waste-and-pollution-03",
-        "waste-and-pollution-04"
+        "waste-and-pollution-04",
+        "pressure23-waste-and-pollution"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
       "source_revisions": {
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
-        "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a"
+        "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Существенные смысловые блоки перечислены в реестре; методические ограничения отделены от наблюдаемых фактов. Научная рецензия требуется.",
-      "body_sha256": "c5ee5642b22555c5e9ee97873ee211ef3af8530aaf65a8bef75c10cee1dcd61c",
+      "coverage": "Существенные смысловые блоки перечислены в реестре; методические ограничения отделены от наблюдаемых фактов. Научная рецензия требуется. Дополнено проверенным блоком главы 1.3 за 2023.",
+      "body_sha256": "e9a75aadf9242662df34bf879ef0039d54113076a0e9995ab3ad55a860742975",
       "open_questions": [
         "Сверить исходную форму отходов, границы и состав предприятий; не переносить статистику субъектов на акваторию."
       ],
@@ -2204,7 +2208,7 @@
     "syntheses/environmental-problems.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-10",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "environmental-problems-01",
         "environmental-problems-02",
@@ -2226,7 +2230,8 @@
         "snow2023-environmental-problems-01",
         "climate2023-environmental-problems-01",
         "climate2023-environmental-problems-02",
-        "radiation2023-05"
+        "radiation2023-05",
+        "pressure23-environmental-problems"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -2241,8 +2246,8 @@
         "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Прежние выбранные блоки сохранены;новые климатические блоки2023/сравнение2015/2022 сверены локально. Полная атомизация и научная рецензия не заявляются.",
-      "body_sha256": "57e9204dc6aacfe0d7cfb3f8dccdb99e476418c54df77e7518fa47c5fc156936",
+      "coverage": "Прежние выбранные блоки сохранены;новые климатические блоки2023/сравнение2015/2022 сверены локально. Полная атомизация и научная рецензия не заявляются. Дополнено проверенным блоком главы 1.3 за 2023.",
+      "body_sha256": "2040890d6bc4762970a185a0bf7b7d39c6777557fc6a438ad908bc97a088c6f2",
       "open_questions": [
         "Не строить единый индекс из несопоставимых показателей; проверить официальные экземпляры зеркал и непокрытые годы.",
         "Обзор 2025: проценты олигохетного индекса и доли проб",
@@ -2992,7 +2997,7 @@
     "syntheses/emissions-and-comparability.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-10",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "emissions-and-comparability-01",
         "emissions-and-comparability-02",
@@ -3007,7 +3012,8 @@
         "air2020-emissions-and-comparability-02",
         "air2023-emissions-and-comparability-01",
         "air2023-emissions-and-comparability-02",
-        "air2023-emissions-and-comparability-03"
+        "air2023-emissions-and-comparability-03",
+        "pressure23-emissions-and-comparability"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -3018,8 +3024,8 @@
         "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Прежние выбранные сверки сохранены. Новые блоки 2023 проверены локально; сопоставление 2019/2024 использует зарегистрированные выдержки, без нового локального подтверждения. Полная атомизация/научная рецензия не заявлены.",
-      "body_sha256": "d0237703cdd49d15c7844a101c91121491c7fa1b9bd00e4d661c5afe3f49f44a",
+      "coverage": "Прежние выбранные сверки сохранены. Новые блоки 2023 проверены локально; сопоставление 2019/2024 использует зарегистрированные выдержки, без нового локального подтверждения. Полная атомизация/научная рецензия не заявлены. Дополнено проверенным блоком главы 1.3 за 2023.",
+      "body_sha256": "f716d89d3368ddedd5fc4084c86a68e276507a9f1f6ed6351ca78f7b7e82da79",
       "open_questions": [
         "Независимо установить преемственность источников разных компаний; не объединять ряды по одному названию.",
         "Охват сети и интервалы нормативов атмосферного мониторинга 2024 года",
@@ -4271,7 +4277,7 @@
     "syntheses/fish-and-biodiversity.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "fish-and-biodiversity-01",
         "fish-and-biodiversity-02",
@@ -4283,7 +4289,8 @@
         "night-fishery2024-20261108-12",
         "night-fishery2024-20261108-13",
         "night-fishery2024-20261108-14",
-        "night-reproduction2016-20261108-12"
+        "night-reproduction2016-20261108-12",
+        "pressure23-fish-and-biodiversity"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -4292,10 +4299,11 @@
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
         "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
-        "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139"
+        "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки; не заявлена полная атомизация статьи или экспертная рецензия.",
-      "body_sha256": "11fbc9a60feb23df58416186d7d62b7b9b52153670cafa1607297c7d0438afd3",
+      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки; не заявлена полная атомизация статьи или экспертная рецензия. Дополнено проверенным блоком главы 1.3 за 2023.",
+      "body_sha256": "142c5b7fdbf7f08f92ca1164590cb0941e9a8b7b95ab96aacf6a6cf17eb47321",
       "open_questions": [
         "Длительное содержание 2021 и неспособность адаптации 2022",
         "Неустановленный вид голомянки в транскриптомном анализе",
@@ -4661,7 +4669,8 @@
         "air2023-air-pollution-03",
         "air2023-air-pollution-04",
         "air2023-air-pollution-05",
-        "soz25-air-pollution-stations"
+        "soz25-air-pollution-stations",
+        "pressure23-air-pollution"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -4674,8 +4683,8 @@
         "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
         "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d"
       },
-      "coverage": "Прежние выбранные сверки сохранены. Новые блоки 2023 проверены локально; сопоставление 2019/2024 использует зарегистрированные выдержки, без нового локального подтверждения. Полная атомизация/научная рецензия не заявлены. Дополнительно сверены выбранные блоки о токсикантах и ограничения сопоставимости.",
-      "body_sha256": "a4c1511cd1530d82f71e44e12bb8bb91c0012549d1d670fdcdded52c7d7b1eb3",
+      "coverage": "Прежние выбранные сверки сохранены. Новые блоки 2023 проверены локально; сопоставление 2019/2024 использует зарегистрированные выдержки, без нового локального подтверждения. Полная атомизация/научная рецензия не заявлены. Дополнительно сверены выбранные блоки о токсикантах и ограничения сопоставимости. Дополнено проверенным блоком главы 1.3 за 2023.",
+      "body_sha256": "3574832ecc8177a384f515e19ae4212c04dc6c162205c01ef5ee9e270c17794b",
       "open_questions": [
         "Проверить состав источников предприятий, методы учёта и связь выбросов с измеренными концентрациями.",
         "Охват сети и интервалы нормативов атмосферного мониторинга 2024 года",
@@ -4985,7 +4994,7 @@
     "syntheses/baikal-sturgeon.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "baikal-sturgeon-01",
         "baikal-sturgeon-02",
@@ -4995,17 +5004,19 @@
         "night-fishery2024-20261108-08",
         "night-fishery2024-20261108-09",
         "night-fishery2024-20261108-10",
-        "night-reproduction2016-20261108-10"
+        "night-reproduction2016-20261108-10",
+        "pressure23-baikal-sturgeon"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
       "source_revisions": {
         "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
-        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
+        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки; не заявлена полная атомизация статьи или экспертная рецензия.",
-      "body_sha256": "933c5080a7cd2836ca3c148b61783e22fbc781c3f77017397f1e1b9aec248e32",
+      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки; не заявлена полная атомизация статьи или экспертная рецензия. Дополнено проверенным блоком главы 1.3 за 2023.",
+      "body_sha256": "eb4da686252e1a182e86d1bb04566d5d36a92ff9ec2df21c43e4f7169d52c400",
       "open_questions": [
         "Проследить выживание выпущенной молоди и возврат производителей; реконструкция и выпуск не удостоверяют восстановление популяции.",
         "Разные поздние значения двух таблиц вылова 2024",
@@ -5096,7 +5107,7 @@
     "syntheses/baikal-omul.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "baikal-omul-01",
         "baikal-omul-02",
@@ -5128,7 +5139,8 @@
         "night-fishery2024-20261108-05",
         "night-fishery2024-20261108-06",
         "night-reproduction2016-20261108-11",
-        "night-reproduction2016-20261108-13"
+        "night-reproduction2016-20261108-13",
+        "pressure23-baikal-omul"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -5139,8 +5151,8 @@
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139"
       },
-      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки; не заявлена полная атомизация статьи или экспертная рецензия.",
-      "body_sha256": "3c1575d50806887223e25ca0b99b1e81f2a29abd81c1e61b41576c63c1b4ea54",
+      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки; не заявлена полная атомизация статьи или экспертная рецензия. Дополнено проверенным блоком главы 1.3 за 2023.",
+      "body_sha256": "2bc6a519cddb5a202d4e49ac8c551ef96c6faa43a687bd025a2523bd4de65adf",
       "open_questions": [
         "Исходные 35,6 млн омуля:2020 или 2021",
         "Учтённый вылов омуля 2023:90 или 80 т",
@@ -5394,7 +5406,8 @@
         "bcbk-legacy-03",
         "bcbk-legacy-04",
         "bcbk-legacy-05",
-        "soz25-bcbk-legacy-soil"
+        "soz25-bcbk-legacy-soil",
+        "pressure23-bcbk-legacy"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -5405,8 +5418,8 @@
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
         "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920"
       },
-      "coverage": "Существенные фактические/методические смысловые блоки, перечисленные в реестре; повторы не считаются повторно. Дополнительно сверены выбранные блоки о токсикантах и ограничения сопоставимости.",
-      "body_sha256": "47fd7c672e9774310dfce3f780cc1d65beb1de4e89e42543742b2ff6535836c6",
+      "coverage": "Существенные фактические/методические смысловые блоки, перечисленные в реестре; повторы не считаются повторно. Дополнительно сверены выбранные блоки о токсикантах и ограничения сопоставимости. Дополнено проверенным блоком главы 1.3 за 2023.",
+      "body_sha256": "1a21749b5543a1dd5b91d57be43d79a3946b1e4a8cb977742bc2912d728a46d2",
       "open_questions": [
         "Восстановить локальные журналы мониторинга, баланс переноса и подтверждение фактически выполненной рекультивации."
       ],
@@ -5994,22 +6007,23 @@
     "syntheses/ports-and-petroleum.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-09",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "ports-and-petroleum-knowledge-20261104-1",
         "ports-and-petroleum-knowledge-20261104-2",
         "ports-and-petroleum-knowledge-20261104-3",
-        "night-south_ports_conclusions2023-20261109-01"
+        "night-south_ports_conclusions2023-20261109-01",
+        "pressure23-ports-and-petroleum"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки;не заявлена полная атомизация статьи или экспертная рецензия.",
+      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки;не заявлена полная атомизация статьи или экспертная рецензия. Дополнено проверенным блоком главы 1.3 за 2023.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки.",
         "Култук—Слюдянка2023: август против сентября и отличие портовой станции"
       ],
-      "body_sha256": "b116458b8f667913fe50ae857f74137b998d72308c18c01daff3289d332be19e",
+      "body_sha256": "a9f2f05ba60f80b4182e5fe249780b218adbe3a1a021e761223ad6a967c7eba9",
       "source_revisions": {
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
@@ -6072,27 +6086,29 @@
     "syntheses/municipal-wastewater.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "municipal-wastewater-knowledge-20261104-1",
         "municipal-wastewater-knowledge-20261104-2",
         "municipal-wastewater-knowledge-20261104-3",
         "municipal-wastewater-knowledge-20261104-4",
-        "municipal-wastewater-knowledge-20261104-5"
+        "municipal-wastewater-knowledge-20261104-5",
+        "pressure23-municipal-wastewater"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Выбранные источниковые блоки, связанные с подробными конспектами; не полная атомизация статьи и не научная экспертиза.",
+      "coverage": "Выбранные источниковые блоки, связанные с подробными конспектами; не полная атомизация статьи и не научная экспертиза. Дополнено проверенным блоком главы 1.3 за 2023.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки."
       ],
-      "body_sha256": "423b8191696eeae7989d470a9c827c3c13bf9ff7dc2027e634d26371c88aaebd",
+      "body_sha256": "f9039bfa9952ce27abf588e036c8134b5f4620217d0701ddd676781443905cf4",
       "source_revisions": {
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
-        "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920"
+        "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
       "review_method": "Codex selected source-to-note synthesis and provenance validation; not specialist review",
       "link_migration": "2026-11-04: only corrected relative editorial-report links and migrated fact registry; scientific text/evidence unchanged. Current publication copies label linked articles as articles; no source numbers or interpretations changed."
@@ -6170,48 +6186,52 @@
     "syntheses/ship-wastewater-reception.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "ship-wastewater-reception-knowledge-20261104-1",
         "ship-wastewater-reception-knowledge-20261104-2",
         "ship-wastewater-reception-knowledge-20261104-3",
-        "ship-wastewater-reception-knowledge-20261104-4"
+        "ship-wastewater-reception-knowledge-20261104-4",
+        "pressure23-ship-wastewater-reception"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Выбранные источниковые блоки, связанные с подробными конспектами; не полная атомизация статьи и не научная экспертиза.",
+      "coverage": "Выбранные источниковые блоки, связанные с подробными конспектами; не полная атомизация статьи и не научная экспертиза. Дополнено проверенным блоком главы 1.3 за 2023.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки."
       ],
-      "body_sha256": "f15694cce7948c18737716ede993180a6ff00c463381a033daac464a99280d52",
+      "body_sha256": "4159c1d56164d5ad84c7b5e2d51d528f8b04a6d3d2334f7712bf1bcabc87c8dc",
       "source_revisions": {
         "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
-        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e"
+        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
       "review_method": "Codex selected source-to-note synthesis and provenance validation; not specialist review"
     },
     "syntheses/hunting-resources-irkutsk-bpt.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-11-30",
       "claim_ids": [
         "hunting-resources-irkutsk-bpt-knowledge-20261104-1",
         "hunting-resources-irkutsk-bpt-knowledge-20261104-2",
         "hunting-resources-irkutsk-bpt-knowledge-20261104-3",
-        "hunting-resources-irkutsk-bpt-knowledge-20261104-4"
+        "hunting-resources-irkutsk-bpt-knowledge-20261104-4",
+        "pressure23-hunting-resources-irkutsk-bpt"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Выбранные источниковые блоки, связанные с подробными конспектами; не полная атомизация статьи и не научная экспертиза.",
+      "coverage": "Выбранные источниковые блоки, связанные с подробными конспектами; не полная атомизация статьи и не научная экспертиза. Дополнено проверенным блоком главы 1.3 за 2023.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки."
       ],
-      "body_sha256": "82a27da4219a4bd7e40ed13c026a664f49ee789e0ab666c7ec130b4da2ca9032",
+      "body_sha256": "1c28769c97a497786aa2954c47ddc0af6632a7fba0cddd5e981098db72fcbd69",
       "source_revisions": {
         "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
-        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e"
+        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
       "review_method": "Codex selected source-to-note synthesis and provenance validation; not specialist review"
     },
@@ -8130,13 +8150,14 @@
       "review_history": [],
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-08",
+      "reviewed_at": "2026-11-30",
       "human_confirmation": null,
       "scientific_review_required": true,
-      "body_sha256": "15a4ed997b5a7ebec2e62a52660eed0c10a1d0a9d5e9b7f1dce1213df326def7",
+      "body_sha256": "8a6b69a2edc46ac2c1dd98678c963af477386cad24731cfd73da3f1bddc077dc",
       "source_revisions": {
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
-        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
+        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
       "claim_ids": [
         "night-reproduction2016-20261108-01",
@@ -8147,9 +8168,10 @@
         "night-reproduction2016-20261108-06",
         "night-reproduction2016-20261108-07",
         "night-reproduction2016-20261108-08",
-        "night-reproduction2016-20261108-09"
+        "night-reproduction2016-20261108-09",
+        "pressure23-fish-artificial-reproduction"
       ],
-      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки;не заявлена полная атомизация статьи или экспертная рецензия.",
+      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки;не заявлена полная атомизация статьи или экспертная рецензия. Дополнено проверенным блоком главы 1.3 за 2023.",
       "review_method": "Agent reads original text,tables,figures and cached context;not specialist review",
       "reviewed_evidence": [
         {
@@ -8776,6 +8798,39 @@
         }
       ],
       "coverage": "Четыре выбранных блока раздела2023; один источник, без независимой многолетней проверки."
+    },
+    "syntheses/anthropogenic-pressure-baikal.md": {
+      "status": "ai_source_checked",
+      "reviewer_type": "ai_agent",
+      "reviewed_at": "2026-11-30",
+      "claim_ids": [
+        "pressure23-synthesis-01",
+        "pressure23-synthesis-02",
+        "pressure23-synthesis-03",
+        "pressure23-synthesis-04",
+        "pressure23-synthesis-05",
+        "pressure23-synthesis-06",
+        "pressure23-synthesis-07",
+        "pressure23-synthesis-08",
+        "pressure23-synthesis-09",
+        "pressure23-synthesis-10",
+        "pressure23-synthesis-11",
+        "pressure23-synthesis-12",
+        "pressure23-synthesis-13",
+        "pressure23-synthesis-14",
+        "pressure23-comparison-187",
+        "pressure23-comparison-188",
+        "pressure23-comparison-209"
+      ],
+      "scientific_review_required": true,
+      "human_confirmation": null,
+      "source_revisions": {
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
+      },
+      "coverage": "Выбранные утверждения PDF198–251 доклада 2023 и три прямые сверки с докладами 2021 и 2024.",
+      "body_sha256": "ae7308c827b37a246165e8336f2274de19d53ad2ccbc79493b2c9ab55f3a8ed2"
     }
   },
   "issues": [
@@ -13739,6 +13794,325 @@
         "Обзор 2025, PDF 166, 167, 172, 173, 174"
       ],
       "next_step": "Для токсафенов и ПБДЭ проза ссылается на табл. 4.7, а соответствующие концентрации находятся в 4.9; глобальный перенос и «свежее» поступление ДДТ — объяснения авторов. В 4.12 ОДК металлов даны для нескольких градаций, авторы применяют ориентиры для песчаных и супесчаных почв. Для независимой проверки нужны метод отбора и обработки, привязка почвенных типов к S-точкам, нормативная редакция и данные переноса."
+    },
+    {
+      "id": "pressure23-thermal",
+      "title": "Подпись и единица выбросов теплоэнергетики",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "pressure23-emissions-and-comparability"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 198,
+          "quote": "Правительства Российской Федерации от 27 но-  выбросов на 8,2 % обусловлено увеличением со-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 199,
+          "quote": "по предприятиям ООО «Байкальская энергетическая компания»,"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 200,
+          "quote": "топлива)            Сернистость Sr, %    Зольность Аr, %      Всего             Твердые           Диоксид серы      Оксиды азота       Прочие"
+        }
+      ],
+      "conclusion": "Обе версии источника сохранены.",
+      "source_versions": [
+        "Доклад 2023, PDF 198, 199, 200."
+      ],
+      "next_step": "Заголовок 1.3.1.2.1 говорит о каскаде ГЭС, а колонки описывают выбросы. В прозе 231,400 тонн, в таблицах 231,400 тыс. т. Нужны оригинальная форма БЭК и редакционная сверка."
+    },
+    {
+      "id": "pressure23-fleet",
+      "title": "Знаменатель роста флота",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "pressure23-ports-and-petroleum"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 228,
+          "quote": "■Главное управление МЧС России по Иркутской области,"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 230,
+          "quote": "внутренних  водных  путей»  в виде  Ангаро-  мой обстановки."
+        }
+      ],
+      "conclusion": "Обе версии источника сохранены.",
+      "source_versions": [
+        "Доклад 2023, PDF 228, 230."
+      ],
+      "next_step": "Таблица 1.3.7.1.1 даёт 337 и 401. Вывод сообщает +16 %, расчёт (401 − 337) / 337 × 100 даёт около 19,0 %. Нужна база расчёта; оба сообщения сохранены."
+    },
+    {
+      "id": "pressure23-fish",
+      "title": "Статистика вылова и авторская формулировка",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "pressure23-fish-and-biodiversity"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 221,
+          "quote": "в период его летнего нагула.                ным статистическим данным было добыто всего"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 222,
+          "quote": "дения за интенсивностью водопольного люби-  нению с периодом до 2015–2016 гг., не произо-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 225,
+          "quote": "Росрыболовства по осуществлению федераль-      ■                                                          предъявлено исков за причиненный          ного государственного контроля (надзора) в об-                                                       ущерб водным биологическим ресурсам          ласти рыболовства и сохранения водных биоло-                                                           на сумму 5739,2 тыс. рублей, что меньше          гических ресурсов на 2023 год».                                                            показателя 2022 года на 54 % (в 2022"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 226,
+          "quote": "2021-2023 гг. почти не изменялась, что дополнительно свидетельствует"
+        }
+      ],
+      "conclusion": "Обе версии источника сохранены.",
+      "source_versions": [
+        "Доклад 2023, PDF 221, 222, 225, 226."
+      ],
+      "next_step": "Таблица 1.3.5.1 даёт 547,7 и 553,1 т, а заключение говорит о снижении общего объёма за счёт омуля и плотвы. Снижение отдельных строк не подтверждает снижение итога. Нужны период сравнения и правила включения видов."
+    },
+    {
+      "id": "pressure23-tourism",
+      "title": "Разнонаправленные оценки туристов Иркутской области",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "pressure23-tourism-pressure"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 234,
+          "quote": "ский и Тункинский). Эти территории защищают  туристов, интересующихся историей народов"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 235,
+          "quote": "ния                                 2016       2017      2018      2019      2020      2021      2022      2023      2016       2017      2018      2019      2020      2021      2022      2023"
+        }
+      ],
+      "conclusion": "Обе версии источника сохранены.",
+      "source_versions": [
+        "Доклад 2023, PDF 234, 235."
+      ],
+      "next_step": "Таблица 1.3.8.1 даёт 1700,6 и 1553,3 тыс. чел.; проза говорит о росте на 13 %. При базе 2022 получается (1553,3 − 1700,6) / 1700,6 ≈ −8,66 %. Нужна единая методика, учитывая сноску об изменении статистики."
+    },
+    {
+      "id": "pressure23-mass",
+      "title": "Процент роста массы загрязнителей",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "pressure23-environmental-problems"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 245,
+          "quote": "24,49 млн м³ (в 2022 году — 29,02 млн м³). Общая      ■  нитрат-анион — 42,11 т"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 251,
+          "quote": "бильным в пределах БПТ. По Республике Бурятия в границах БПТ объем"
+        }
+      ],
+      "conclusion": "Обе версии источника сохранены.",
+      "source_versions": [
+        "Доклад 2023, PDF 245, 251."
+      ],
+      "next_step": "57,11 → 64,63 т, в заключении +11,6 %. Если база 2022 равна 57,11 т, расчёт (64,63 − 57,11) / 57,11 × 100 даёт 13,17 %. Нужны исходные формы и согласованный знаменатель."
+    },
+    {
+      "id": "pressure23-catch-scopes",
+      "title": "Официальный вылов и любительская оценка",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "pressure23-baikal-omul",
+        "pressure23-baikal-sturgeon",
+        "pressure23-fish-artificial-reproduction"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 221,
+          "quote": "в период его летнего нагула.                ным статистическим данным было добыто всего"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 223,
+          "quote": "лова к другим видам рыб  сиг, как правило,  осетра составляет 2 млн экземпляров подро-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 224,
+          "quote": "выпущенной в бассейн озера Байкал"
+        }
+      ],
+      "conclusion": "Обе версии источника сохранены.",
+      "source_versions": [
+        "Доклад 2023, PDF 221, 223, 224."
+      ],
+      "next_step": "90,0 т омуля и нижняя граница любительского лова 120 т имеют разную основу. 982 тыс. осетров и 0,81 млн осетров по госзаданию имеют разный охват. Требуются ведомости целей изъятия и выпуска, пересечения программ и метод оценки любительского лова."
+    },
+    {
+      "id": "pressure23-drinking",
+      "title": "Знаменатели санитарной оценки",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "pressure23-municipal-wastewater"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 205,
+          "quote": "ский районы Иркутской области) отчиталось  млн. м³ (9,87 %) меньше чем в прошлом году."
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 206,
+          "quote": "Количество               Количество проб, не отве-   Количество               Количество проб, не отве-   Количество               Количество проб, не отве-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 207,
+          "quote": "водопроводов и распределительной сети по микробиологиче-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 208,
+          "quote": "Количество               Количество проб, не от-    Количество               Количество проб, не от-    Количество               Количество проб, не от-"
+        }
+      ],
+      "conclusion": "Обе версии источника сохранены.",
+      "source_versions": [
+        "Доклад 2023, PDF 205, 206, 207, 208."
+      ],
+      "next_step": "Таблицы 1.3.2.5 и 1.3.2.6 дают разные программы отбора и по две колонки на тип объекта. Количество несоответствий определяется внутри соответствующей выборки. Для сравнения субъектов нужны сопоставимые рамки отбора и полный охват."
+    },
+    {
+      "id": "pressure23-bottling",
+      "title": "Забор и выпуск продукции",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 227,
+          "quote": "Растворенный в водах озера Байкал кислород  выпускается под несколькими торговыми мар-"
+        }
+      ],
+      "conclusion": "Обе версии источника сохранены.",
+      "source_versions": [
+        "Доклад 2023, PDF 227."
+      ],
+      "next_step": "132,34 тыс. м³ в таблице 1.3.6.1 — фактический забор; 132,34 млн л в прозе — производство. Числа эквивалентны по единицам, но материальный баланс не приведён. Нужны журналы водозабора и розлива."
+    },
+    {
+      "id": "pressure23-overlap",
+      "title": "Вложенность зон, отраслей и источников",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "pressure23-emissions-and-comparability",
+        "pressure23-environmental-problems",
+        "pressure23-bcbk-legacy"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 203,
+          "quote": "тиями жилищно-коммунального хозяйства Республики Бурятия"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 204,
+          "quote": "предприятиями ЖКХ Республики Бурятия в границах БПТ в 2022"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 245,
+          "quote": "24,49 млн м³ (в 2022 году — 29,02 млн м³). Общая      ■  нитрат-анион — 42,11 т"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 246,
+          "quote": "показателя                               Субъект Российской Федерации                                                            БПТ"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 250,
+          "quote": "грязняющих веществ  в атмосферный  воздух"
+        }
+      ],
+      "conclusion": "Обе версии источника сохранены.",
+      "source_versions": [
+        "Доклад 2023, PDF 203, 204, 245, 246, 250."
+      ],
+      "next_step": "ЖКХ, города, БЦБК, Гусиноозёрская ГРЭС и сводки БПТ пересекаются. Отчётные объёмы стоков, массы веществ и передвижные выбросы имеют разные определения. Для объединения нужны идентификаторы респондентов и водоприёмников, категории сброса и правила дедупликации."
     }
   ],
   "findings": [

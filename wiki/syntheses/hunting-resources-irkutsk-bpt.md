@@ -44,4 +44,10 @@
 - [Доклад 2015: hunting-resources](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/hunting-resources.md)
 - [Доклад 2022: hunting](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hunting.md)
 
+## Разные сезоны добычи и лимитов в докладе 2023
+
+Для иркутского лося указаны 11 536 особей по учёту и 345 добытых в 2022–2023. Лимит 4 872 особи относится к сезону 2023–2024. В Бурятии таблица содержит по две статистики для 2022 и 2023 года, в Забайкалье добыча выведена по сезонам. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p215](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-215) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p216](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-216) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p217](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-217) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p218](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-218)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

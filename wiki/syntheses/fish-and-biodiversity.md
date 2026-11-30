@@ -50,4 +50,10 @@
 
 Воспроизводственные сообщения 2016/2024 относятся к разным стадиям: заказ молоди, инкубация икры, выпуск личинок, подрощенный осётр. Для 2015 сам источник сообщает, что заказ 5,8 млн молоди не подтверждён актами; в 2016 осётр 1044 тыс.всего включает 1029 тыс.по госзаданию при 3,0 г. В 2024 общий выпуск 417,12 млн объединяет виды/стадии, не эквивалентные по дальнейшей выживаемости. [Специальный обзор воспроизводства](fish-artificial-reproduction.md) сохраняет эти разграничения; данные не превращены в общий индекс биоразнообразия. [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p221](../sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-221) [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p222](../sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-222) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p191](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-191)
 
+## Годовая рыбопромысловая статистика и контроль
+
+Табличный вылов всех видов составил 553,1 т в 2023 против 547,7 т в 2022. Разрешённый объём 1411 т и суммарный учтённый улов относятся к одному сообщению, а мониторинг численности и биомассы омуля — к другому исследовательскому дизайну. По рыбоохране приведены 4752 выявленных нарушения. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p221](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-221) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p222](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-222) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p225](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-225) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p226](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-226)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->

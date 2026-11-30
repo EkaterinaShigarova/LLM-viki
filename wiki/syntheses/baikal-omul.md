@@ -131,4 +131,10 @@
 
 Историческая строка 2015 **5,8 млн молоди /19,9 млнруб.**описывает заказ; тот же источник сообщает невыполнение контракта и отсутствие подтверждающих актов выпуска. Это значение не стало фактическим выпуском и не заменено нулём. Полный [перечень 2009–2015](../../datasets/omul_state_orders_2009_2015.csv) и [синтез воспроизводства](fish-artificial-reproduction.md) отделяют стадии/мощности/исполнение. [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p221](../sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-221)
 
+## Официальный и любительский лов в 2023 году
+
+Для омуля приведено 90,0 т официального вылова, включая 34,0 т для воспроизводства и 51,0 т для традиционного рыболовства. Любительский вылов оценён отдельно как не менее 120 т. Авторы отмечают почти неизменные численность и биомассу северной акватории за 2021–2023, без переноса вывода на всё озеро. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p221](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-221) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p222](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-222) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p226](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-226)
+
+[Сводный разбор главы](anthropogenic-pressure-baikal.md).
+
 <!-- HUMAN NOTES -->
