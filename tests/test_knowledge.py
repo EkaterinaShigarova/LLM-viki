@@ -101,6 +101,45 @@ class DocumentKnowledge(unittest.TestCase):
             docindex=(root/'wiki/notes/local-fixture/index.md').read_text()
             self.assertIn('1.2 Precipitation (PDF1): конспекта пока нет',docindex)
 
+    def test_reviewed_section_includes_its_shared_end_page_only(self):
+        import csv
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            source=self.fixture(root)
+            registry=root/'datasets/knowledge_notes.json'
+            data=read_json(registry)
+            note=data['notes'][0]
+            page=root/'wiki'/note['path']
+            page.write_text(page.read_text()+'[local-fixture:p2](../../sources/local-fixture.md#page-2)\n')
+            note.update(pages=[1,2],sha256=sha256(page),reviewed_section={
+                'number':'1.1','start_page':1,'end_page':2,'start_marker':'title','end_marker':'before 1.2'})
+            note['evidence'].append({'page':2,'quote':'Synthetic source statement.'})
+            atomic_json(registry,data)
+            atomic_json(root/'datasets/corpus_inventory.json',{'sections':[
+                {'source_id':source['id'],'section':number,'title':title,'start_page':start}
+                for number,title,start in [('1.1','1.1 Air',1),('1.2','1.2 Water',2),
+                                           ('23.11.1995','23.11.1995 law',2)]]})
+            knowledge.validate(root,True)
+            knowledge.build(root)
+            with (root/'datasets/coverage_matrix.csv').open() as f:
+                reviewed,adjacent=csv.DictReader(f)
+            self.assertEqual(reviewed['candidate_end_page'],'2')
+            self.assertEqual(reviewed['boundary_status'],'checked_physical_page_boundaries')
+            self.assertEqual(adjacent['coverage'],'not_summarized')
+
+    def test_generated_page_retains_curated_links_and_exact_human_notes(self):
+        from baikal.wiki import CURATED_START,CURATED_END,MARK,write_page
+        with tempfile.TemporaryDirectory() as d:
+            page=Path(d)/'index.md'
+            curated=f"{CURATED_START}\n[Link](report.md)\n{CURATED_END}".encode()
+            notes=b"\r\nKeep trailing spaces.  \r\nNo final newline."
+            page.write_bytes(b"# Old\n\n"+curated+b"\n\n"+MARK.encode()+notes)
+            self.assertTrue(write_page(page,"# New\n"))
+            body,actual=page.read_bytes().split(MARK.encode(),1)
+            self.assertIn(curated,body)
+            self.assertEqual(actual,notes)
+            self.assertFalse(write_page(page,"# New\n"))
+
     def test_national_sections_outside_baikal_do_not_become_content_backlog(self):
         import csv
         with tempfile.TemporaryDirectory() as d:

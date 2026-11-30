@@ -9,6 +9,8 @@ import re
 from pathlib import Path
 from .core import ROOT,read_json,atomic_json,atomic_text,sha256
 
+DATE_AS_HEADING=re.compile(r'\d{1,2}\.\d{1,2}\.\d{4}\Z')
+
 
 def notes(root=ROOT):
     return read_json(root/'datasets/knowledge_notes.json', {'version':1,'notes':[]})['notes']
@@ -16,7 +18,7 @@ def notes(root=ROOT):
 
 def validate(root=ROOT,require_local=False):
     cfg={s['id']:s for s in read_json(root/'config/sources.json',{'sources':[]})['sources']}
-    checked=0;seen=set()
+    checked=0;seen=set();sections=set()
     for n in notes(root):
         if n['path'] in seen:raise ValueError('Duplicate document summary')
         seen.add(n['path']);p=(root/'wiki'/n['path']).resolve()
@@ -25,6 +27,15 @@ def validate(root=ROOT,require_local=False):
         s=cfg[n['source_id']]
         if n['source_sha256']!=s['sha256'] or n['report_year']!=s['report_year']:raise ValueError('Stale source/note')
         if n['coverage']!='selected_subsection_partial' or n['expert_review']:raise ValueError('Unconfirmed full/expert coverage')
+        boundary=n.get('reviewed_section')
+        if boundary:
+            start,end=boundary['start_page'],boundary['end_page']
+            key=(s['id'],boundary['number'],start)
+            if (key in sections or not 1<=start<=end<=s['pages']
+                    or sorted(n['pages'])!=list(range(start,end+1))
+                    or not all(boundary[k].strip() for k in ('start_marker','end_marker'))):
+                raise ValueError('Invalid or duplicate reviewed section boundary')
+            sections.add(key)
         if not n['evidence'] or sorted({r['page'] for r in n['evidence']})!=sorted(n['pages']):raise ValueError('Note coverage lacks evidence')
         text=p.read_text()
         for r in n['evidence']:
@@ -65,7 +76,7 @@ def corpus_inventory(root=ROOT):
             for h in row.get('headings',[]):
                 title=' '.join(h['text'].split())
                 m=re.match(r'^(\d+(?:\.\d+){1,4})\.?\s+([^\d].{5,150})$',title)
-                if not m or re.search(r'\.{3}|таблица|рис\.',title,re.I) or int(p.stem)<5:continue
+                if not m or DATE_AS_HEADING.fullmatch(m[1]) or re.search(r'\.{3}|таблица|рис\.',title,re.I) or int(p.stem)<5:continue
                 key=(m[1],title)
                 if key in detected:continue
                 detected.add(key)
@@ -87,7 +98,7 @@ def build(root=ROOT):
     cov=['# Покрытие исходного корпуса','',
          'Техническое извлечение, конспектирование, тематический синтез и экспертная проверка — разные стадии. '
          'Наличие конспекта отдельных страниц не означает полноты раздела или доклада.','',
-         '| Доклад | Технические страницы | Конспекты разделов | Страницы в конспектах | Пробелы |',
+         '| Доклад | Историческое извлечение / страниц PDF | Конспекты разделов | Страницы в конспектах | Пробелы |',
          '| --- | ---: | ---: | ---: | --- |']
     for s in sorted(cfg,key=lambda s:s.get('report_year') or 0):
         group=[n for n in entries if n['source_id']==s['id']]
@@ -99,7 +110,9 @@ def build(root=ROOT):
         for n in group:lines += [f"- [{n['title']}]({Path(n['path']).name}) — физические PDF-страницы {', '.join(map(str,n['pages']))}."]
         lines += ['', '## Обнаруженные заголовки и открытые пробелы','',
                   'Это машинно найденные заголовки, не гарантированное оглавление. Границы и полноту нужно проверить по документу.','']
-        ss=sorted([x for x in inventory['sections'] if x['source_id']==s['id']],key=lambda x:x['start_page'])
+        ss=sorted([x for x in inventory['sections'] if x['source_id']==s['id']
+                   and not DATE_AS_HEADING.fullmatch(x['section'])],key=lambda x:x['start_page'])
+        reviewed={(r['number'],r['start_page']):n for n in group if (r:=n.get('reviewed_section'))}
         for i,sec in enumerate(ss):
             end=max(sec['start_page'],ss[i+1]['start_page']-1) if i+1<len(ss) else s['pages']
             ranges=s.get('wiki_page_ranges')
@@ -107,17 +120,29 @@ def build(root=ROOT):
             stop=s.get('wiki_stop_before',{}).get(str(sec['start_page']))
             if stop and sec['title'].startswith(stop):in_scope=False
             scope='outside_configured_baikal_scope' if not in_scope else ('configured_baikal_range' if ranges else 'document_scope_unreviewed')
-            linked=[n for n in group if in_scope
+            exact=reviewed.get((sec['section'],sec['start_page'])) if in_scope else None
+            linked=[n for n in group if in_scope and 'reviewed_section' not in n
                     and sec['section'] not in n.get('excluded_sections', [])
                     and any(sec['start_page']<=p<=end for p in n['pages'])]
             articles=sorted({a for n in linked for a in n['articles']})
             gap=('partial_selected_pages_only' if linked else 'not_summarized') if in_scope else 'outside_baikal_scope'
+            boundary_status='unreviewed_navigation_range'
+            if exact:
+                end=exact['reviewed_section']['end_page']
+                linked=[exact]
+                articles=sorted(exact['articles'])
+                gap='reviewed_note_section'
+                boundary_status='checked_physical_page_boundaries'
             rows.append({'source_id':s['id'],'report_year':s['report_year'],'section':sec['section'],'heading':sec['title'],
                          'start_page':sec['start_page'],'candidate_end_page':end,
                          'notes':' | '.join(n['path'] for n in linked),'themes':' | '.join(sorted({t for n in linked for t in n['themes']})),
-                         'articles':' | '.join(articles),'coverage':gap,'boundary_status':'unreviewed_navigation_range','scope_status':scope})
+                         'articles':' | '.join(articles),'coverage':gap,'boundary_status':boundary_status,'scope_status':scope})
             label='; '.join(f"[{n['title']}]({Path(n['path']).name})" for n in linked) or 'конспекта пока нет'
-            if in_scope:
+            if exact:
+                r=exact['reviewed_section']
+                lines.append(f"- {sec['title']} (PDF{sec['start_page']}–{end}): {label}. "
+                             f"Начало: {r['start_marker']}. Конец: {r['end_marker']}.")
+            elif in_scope:
                 lines.append(f"- {sec['title']} (PDF{sec['start_page']}): {label}. Полнота раздела не установлена.")
             else:
                 lines.append(f"- {sec['title']} (PDF{sec['start_page']}): вне заданного Байкальского раздела обзора; не очередь тематического наполнения.")
@@ -127,10 +152,11 @@ def build(root=ROOT):
     output=io.StringIO();fields=['source_id','report_year','section','heading','start_page','candidate_end_page','notes','themes','articles','coverage','boundary_status','scope_status']
     writer=csv.DictWriter(output,fieldnames=fields,lineterminator='\n');writer.writeheader();writer.writerows(rows)
     atomic_text(root/'datasets/coverage_matrix.csv',output.getvalue())
-    cov+=['','[Машиночитаемая матрица](../datasets/coverage_matrix.csv) содержит предполагаемые диапазоны разделов; '
+    cov+=['','[Машиночитаемая матрица](../datasets/coverage_matrix.csv) различает проверенные границы и предполагаемые диапазоны разделов; '
           'пересечение страниц с конспектом — навигационный сигнал, не подтверждение полноты. '
           'Некоторые заголовки не распознаются; за пределами известных диапазонов также остаются пробелы.','',
-          '[Нерешённые вопросы](questions.md) · [Приоритеты](../docs/REMAINING.md)']
+          'Столбец технического извлечения показывает историческое состояние реестра. Локальный кэш может содержать меньше страниц.','',
+          '[Нерешённые вопросы](questions.md) · [Приоритеты](../docs/REMAINING.md) · [История покрытия](../PROGRESS.md)']
     write_page(w/'coverage.md','\n'.join(cov)+'\n')
     for field,title,name in [('report_year','По годам докладов','years'),('territories','По территориям','territories'),('indicators','По показателям и методам','indicators')]:
         groups={}

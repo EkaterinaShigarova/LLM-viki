@@ -51,19 +51,20 @@ ENTITIES = {
     ),
 }
 MARK = "<!-- HUMAN NOTES -->"
+CURATED_START = "<!-- CURATED LINKS START -->"
+CURATED_END = "<!-- CURATED LINKS END -->"
 
 
 def write_page(path, content):
     path = Path(path)
-    old = path.read_text() if path.exists() else ""
-    notes = old.split(MARK, 1)[1] if MARK in old else "\n"
-    new = (
-        "\n".join(
-            line.rstrip()
-            for line in (content.rstrip() + "\n\n" + MARK + notes).splitlines()
-        )
-        + "\n"
-    )
+    old = path.read_bytes().decode("utf-8") if path.exists() else ""
+    previous_body, separator, notes = old.partition(MARK)
+    body = "\n".join(line.rstrip() for line in content.rstrip().splitlines())
+    if CURATED_START in previous_body and CURATED_START not in body:
+        start = previous_body.index(CURATED_START)
+        end = previous_body.index(CURATED_END, start) + len(CURATED_END)
+        body += "\n\n" + previous_body[start:end]
+    new = body + "\n\n" + MARK + (notes if separator else "\n")
     if new != old:
         atomic_text(path, new)
         return True
