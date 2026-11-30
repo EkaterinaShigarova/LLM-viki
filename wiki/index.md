@@ -87,4 +87,8 @@
 - [Поиск в сохранённой Wiki](queries/04bc1a01d895.md)
 - [Очередь чтения: живые сообщества Байкала](queries/biology-reading-queue.md)
 
+## Антропогенные токсиканты
+
+[Многолетний отчёт 2015–2025](../docs/BAIKAL_TOXICANTS_REVIEW_2015_2025.md) · [Конспект 4.2.6](notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) · [Многосредовой синтез](syntheses/persistent-organic-pollutants.md).
+
 <!-- HUMAN NOTES -->

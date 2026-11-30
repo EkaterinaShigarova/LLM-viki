@@ -32,4 +32,10 @@
 - [Устойчивые органические загрязнители](persistent-organic-pollutants.md)
 - [Отходы: границы учёта](waste-and-pollution.md)
 
+## Химический состав почв и границы атрибуции
+
+В 2025 году обследованы 10 почвенных точек Байкальска, включая фон, жилую и промышленную зоны. Сумма ПХБ превысила ОДК в S‑7, S‑19, S‑39 и S‑52; максимум 3879 мкг/кг сухого веса зарегистрирован в микрорайоне «Строитель» (S‑7). Для ПХБ‑52 в S‑39 указано 1,1 ОДК, для ПХБ‑138 и ПХБ‑153 в S‑19 — 1,6 и 1,4 ОДК. Для доказательства привязки всех превышений к конкретному источнику нужны данные о переносе и почвенных свойствах отдельных точек. [official-b4e3fcfe0e41e26ea03b:p172](../sources/official-b4e3fcfe0e41e26ea03b.md#page-172) [official-b4e3fcfe0e41e26ea03b:p173](../sources/official-b4e3fcfe0e41e26ea03b.md#page-173) [official-b4e3fcfe0e41e26ea03b:p174](../sources/official-b4e3fcfe0e41e26ea03b.md#page-174)
+
+[Конспект 4.2.6](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) · [Многолетний отчёт](../../docs/BAIKAL_TOXICANTS_REVIEW_2015_2025.md) · [Реестр сопоставимости](../../datasets/soz_cross_year_comparability.csv).
+
 <!-- HUMAN NOTES -->

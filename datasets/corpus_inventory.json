@@ -3522,11 +3522,14 @@
     },
     {
       "source_id": "official-b4e3fcfe0e41e26ea03b",
-      "section": "2.6",
-      "title": "2.6. Антропогенные токсиканты в окружающей среде центральной экологической зоны",
+      "section": "4.2.6",
+      "title": "4.2.6. Антропогенные токсиканты в окружающей среде центральной экологической зоны Байкальской природной территории",
       "start_page": 166,
-      "heading_status": "detected_unreviewed_boundary",
-      "boundary_completeness": "not_established"
+      "heading_status": "original_heading_visually_checked",
+      "boundary_completeness": "named_section_checked_not_full_shared_pages",
+      "confirmed_last_page": 174,
+      "boundary_note": "PDF166 с заголовка 4.2.6 — PDF174 до заголовка 4.3; соседние разделы исключены.",
+      "provenance": "datasets/soz_2025_review.json"
     },
     {
       "source_id": "official-b4e3fcfe0e41e26ea03b",

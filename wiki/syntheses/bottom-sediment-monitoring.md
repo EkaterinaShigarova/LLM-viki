@@ -52,4 +52,12 @@
 - [Речной вынос](river-inputs-2025.md) · [Селенга и её створы](selenga-water-quality.md).
 - [Устойчивые органические загрязнители](persistent-organic-pollutants.md).
 
+## Разрез КОС: ПХБ, ГХБ и хлорорганические пестициды
+
+Таблица 4.11 для четырёх донных проб у КОС даёт 3,32–11,1 нг/г ∑ПХБ и 0,31–0,79 нг/г ∑ДДТ; в т.231 донные значения отсутствуют. ГХБ 0,06 нг/г у выпуска и <0,03 в трёх других донных пробах. Рисунок 4.33 сводит три среды за 2023–2025 и обозначает т.239; объединять его с таблицей по номеру или расстоянию нельзя. ОДК металлов и S-точки в соседней таблице 4.12 относятся к почвам. [official-b4e3fcfe0e41e26ea03b:p171](../sources/official-b4e3fcfe0e41e26ea03b.md#page-171) [official-b4e3fcfe0e41e26ea03b:p172](../sources/official-b4e3fcfe0e41e26ea03b.md#page-172) [official-b4e3fcfe0e41e26ea03b:p173](../sources/official-b4e3fcfe0e41e26ea03b.md#page-173)
+
+У КОС Байкальска средняя сумма ПАУ в донных отложениях в общем табличном ряду 2015–2016 составила 218,9 и 180 нг/г с.о.; средние бенз(а)пирена — 14,0 и 10,7. В 2018 и 2025 для того же названия района средняя сумма ПАУ — 136,8 и 265,2 нг/г с.о., при различии сроков и неподтверждённом совпадении набора проб. Сопоставление агрегатов 2015–2016 не делает последующие значения однородным трендом. [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p24](../sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-24) [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p24](../sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-24) [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p33](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-33) [official-b4e3fcfe0e41e26ea03b:p162](../sources/official-b4e3fcfe0e41e26ea03b.md#page-162)
+
+[Конспект 4.2.6](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) · [Многолетний отчёт](../../docs/BAIKAL_TOXICANTS_REVIEW_2015_2025.md) · [Реестр сопоставимости](../../datasets/soz_cross_year_comparability.csv).
+
 <!-- HUMAN NOTES -->

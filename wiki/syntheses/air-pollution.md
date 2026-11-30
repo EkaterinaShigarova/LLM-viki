@@ -97,4 +97,10 @@
 
 Три дополнительных расхождения 2023 остаются открытыми: годовой H₂S Петровска-Забайкальского в прозе 1,4 ПДК, в таблице 1,5; максимум H₂S Селенгинска буквально 21,54 в прозе против 21,5 в таблице/событии; максимум разового NO Иркутска к 2022 одновременно «увеличился в 1,4 раза» и «не изменился». Ни округление, ни предполагаемый город, ни предполагаемый знак сноски не использованы для исправления первоисточника. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p169](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-169) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p171](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-171) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p172](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-172) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p174](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-174)
 
+## Высокообъёмный отбор СОЗ и ПАУ на побережье Байкала
+
+Программа Росгидромета с 2023 года охватывает Байкальск, Листвянку и Усть-Баргузин. В 2025 году отобрано по 20 проб большого объёма. Рисунок 4.28 даёт бенз(а)пирен Усть-Баргузина 5,4 / 6,9 / 9,2 нг/м³ за 2023–2025, а таблица 4.9 для 2025 — среднее 7,2. Исторические максимумы среднемесячных ПАУ в пересчёте на бенз(а)пирен за 2017 год выражены в ПДК и имеют иную статистику. [official-b4e3fcfe0e41e26ea03b:p166](../sources/official-b4e3fcfe0e41e26ea03b.md#page-166) [official-b4e3fcfe0e41e26ea03b:p168](../sources/official-b4e3fcfe0e41e26ea03b.md#page-168) [drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p143](../sources/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr.md#page-143)
+
+[Конспект 4.2.6](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) · [Многолетний отчёт](../../docs/BAIKAL_TOXICANTS_REVIEW_2015_2025.md) · [Реестр сопоставимости](../../datasets/soz_cross_year_comparability.csv).
+
 <!-- HUMAN NOTES -->
