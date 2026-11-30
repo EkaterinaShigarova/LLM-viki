@@ -1,0 +1,591 @@
+{
+  "based_on": "datasets/sprint05_conflict_verification.json",
+  "sources": {
+    "R24": {
+      "organization": "Росгидромет",
+      "title": "Обзор состояния и загрязнения окружающей среды в Российской Федерации за 2024 год",
+      "url": "https://www.meteorf.gov.ru/upload/iblock/88f/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%20%D0%B7%D0%B0%202024%20%D0%B3%D0%BE%D0%B4_300625.pdf",
+      "sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "publication_year": 2025,
+      "pages": 222
+    },
+    "D23": {
+      "title": "Государственный доклад о состоянии озера Байкал",
+      "url": "https://drive.google.com/file/d/1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/view",
+      "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+      "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+      "pages": 414
+    },
+    "D24": {
+      "title": "Государственный доклад о состоянии озера Байкал",
+      "url": "https://drive.google.com/file/d/1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/view",
+      "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "pages": 353
+    },
+    "R25": {
+      "title": "Обзор Росгидромета",
+      "url": "https://www.meteorf.gov.ru/upload/iblock/af9/%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%20%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%B0%20%D0%B7%D0%B0%202026%20%D0%B3.-%D0%B8%D1%81%D0%BF%D1%80%D0%B0%D0%B2.pdf",
+      "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+      "source_id": "official-b4e3fcfe0e41e26ea03b",
+      "pages": 227
+    }
+  },
+  "cases": [
+    {
+      "case_id": "tourism-irkt",
+      "status": "UNRESOLVED",
+      "previous_status": "UNRESOLVED",
+      "baseline_versions": [
+        "1700,6 → 1553,3 тыс. чел.",
+        "рост на 13 %"
+      ],
+      "finding": "Таблица для всей Иркутской области арифметически согласована: за 2022 российские 1678 и иностранные 22,6 дают 1700,6; за 2023 1498,3 и 55,0 дают 1553,3 тыс. человек. Если рост ровно 13 %, условная база была бы 1374,60 тыс. человек. Напечатанный процент остаётся без источника; одной подписи недостаточно для отождествления туристов, размещённых лиц и поездок.",
+      "missing": "Точный показатель по статистической форме, два года первичной выгрузки, версия методики и расчёт 13 %.",
+      "evidence": [
+        {
+          "source": "D23",
+          "physical_page": 234,
+          "locus": "1.3.8.1, строки для Иркутской области",
+          "excerpt": "Количество туристов; в т. ч. российских; в т. ч. иностранных. 2022: 1700,6 / 1678 / 22,6; 2023: 1553,3 / 1498,3 / 55,0",
+          "retrieval": "table"
+        },
+        {
+          "source": "D23",
+          "physical_page": 235,
+          "locus": "проза и сноска",
+          "excerpt": "1553,3 тыс. чел., что на 13% больше; Росстата № 466 от 30.07.2018.",
+          "retrieval": "native excerpts"
+        }
+      ],
+      "external_attempts": [
+        "rosstat",
+        "irkstat",
+        "fedstat"
+      ]
+    },
+    {
+      "case_id": "bap-ust",
+      "status": "UNRESOLVED",
+      "previous_status": "UNRESOLVED",
+      "baseline_versions": [
+        "7,2 нг/м³",
+        "9,2 нг/м³"
+      ],
+      "finding": "В 2024 в той же трёхпунктовой сети отбирали по 20 проб большого объёма. Табл. 4.13 для Усть-Баргузина даёт 0,1–16,2 / 6,9 / 5,3 нг/м³; проза называет 6,9 ПДК. Число 6,9 совпадает с точкой 2024 на рис. 4.28 обзора 2025. В 2025 сохраняются 7,2 и 9,2 нг/м³. Численное совпадение за 2024 не подтверждает общую формулу или норматив для 2025.",
+      "missing": "Помесячные и индивидуальные концентрации 2025 с датами и весами, основание ПДК и файл построения 4.28.",
+      "evidence": [
+        {
+          "source": "R24",
+          "physical_page": 165,
+          "locus": "4.13, бенз(а)пирен, АС Усть-Баргузин",
+          "excerpt": "(0,1-16,2) / 6,9 / 5,3",
+          "retrieval": "table"
+        },
+        {
+          "source": "R24",
+          "physical_page": 166,
+          "locus": "проза",
+          "excerpt": "Средняя концентрация бенз(а)пирена в пробах воздуха Усть-Баргузина за 2024 г. составила 6,9 ПДК",
+          "retrieval": "native"
+        },
+        {
+          "source": "R25",
+          "physical_page": 166,
+          "locus": "4.9, бенз(а)пирен, Усть-Баргузин",
+          "excerpt": "(0,046–33,8) / 7,2 / 3,5",
+          "retrieval": "table"
+        },
+        {
+          "source": "R25",
+          "physical_page": 168,
+          "locus": "4.28 и проза",
+          "excerpt": "Усть-Баргузин: 6,9 (2024), 9,2 (2025); линия «ПДКс.г.», в тексте 9,2 ПДКс.м.",
+          "retrieval": "visual"
+        }
+      ],
+      "external_attempts": [
+        "official2024",
+        "official2025",
+        "network",
+        "annuals",
+        "search0",
+        "ggo",
+        "irmeteo"
+      ]
+    },
+    {
+      "case_id": "pcb-fit",
+      "status": "UNRESOLVED",
+      "previous_status": "UNRESOLVED",
+      "baseline_versions": [
+        "R² 0,68",
+        "R² 0,69"
+      ],
+      "finding": "В обзоре 2024 для суммы ПХБ также различается последняя цифра: текст R² 0,78, рис. 4.22 — 0,79. В 2025 текст 0,68, рис. 4.32 — 0,69. На рисунке 2025 различимы пять синих маркеров, а линия изображена прямой. Эти признаки не устанавливают размер регрессионной выборки, включение свободного члена или обработки пропусков. Приближённая оцифровка не применялась.",
+      "missing": "Исходные пары вода/фитопланктон с метками станций, фильтры и методы регрессии.",
+      "evidence": [
+        {
+          "source": "R24",
+          "physical_page": 170,
+          "locus": "текст перед рис. 4.21",
+          "excerpt": "для ГХБ (r2=0.80) и суммы ПХБ (r2=0.78)",
+          "retrieval": "native"
+        },
+        {
+          "source": "R24",
+          "physical_page": 170,
+          "locus": "рис. 4.22",
+          "excerpt": "Синяя серия ∑ПХБ, R² = 0,79",
+          "retrieval": "visual"
+        },
+        {
+          "source": "R25",
+          "physical_page": 170,
+          "locus": "проза",
+          "excerpt": "r2=0.30 и r2=0.68",
+          "retrieval": "native"
+        },
+        {
+          "source": "R25",
+          "physical_page": 171,
+          "locus": "рис. 4.32",
+          "excerpt": "Синяя серия ∑ПХБ, пять видимых маркеров, R² = 0,69",
+          "retrieval": "visual"
+        }
+      ],
+      "external_attempts": [
+        "official2024",
+        "official2025",
+        "lin",
+        "network",
+        "search2",
+        "search3"
+      ]
+    },
+    {
+      "case_id": "hch-range",
+      "status": "UNRESOLVED",
+      "previous_status": "UNRESOLVED",
+      "baseline_versions": [
+        "минимум 142,7",
+        "среднее 121,9"
+      ],
+      "finding": "Табл. 4.14 обзора 2024 за 2021–2024 для т.33 на 250 м: 142,7–192,2, среднее 167,5, медиана 167,5. В сводке 2021–2025 пределы совпадают, но среднее 121,9 ниже минимума, медиана 147,7. Значение 167,5 относится к прежней сводке и не является исправлением 2025. В обзоре 2024 соседняя строка т.129 на 250 м также содержит среднее ниже нижней границы: 111,8 при минимуме 121,7.",
+      "missing": "Отдельные пробы, числа результатов по годам/глубинам, границы обнаружения, порядок работы с ними и алгоритм статистики.",
+      "evidence": [
+        {
+          "source": "R24",
+          "physical_page": 168,
+          "locus": "4.14, ГХЦГ, 250 м, т.33 и т.129",
+          "excerpt": "т.33 (142,7 - 192,2 / 167,5 / 167,5; т.129 (121,7-171,9) / 111,8 / 167,5",
+          "retrieval": "table"
+        },
+        {
+          "source": "R25",
+          "physical_page": 170,
+          "locus": "4.10, ГХЦГ, 250 м, т.33",
+          "excerpt": "(142,7 - 192,2) / 121,9 / 147,7",
+          "retrieval": "table"
+        }
+      ],
+      "external_attempts": [
+        "official2024",
+        "official2025",
+        "search4",
+        "journal",
+        "hydrochem",
+        "lin",
+        "network"
+      ]
+    },
+    {
+      "case_id": "kos-season",
+      "status": "UNRESOLVED",
+      "previous_status": "UNRESOLVED",
+      "baseline_versions": [
+        "сентябрь 2025",
+        "август 2025"
+      ],
+      "finding": "В двух последовательных официальных обзорах одна и та же конструкция: проза датирует отбор августом соответствующего года, подпись таблицы — сентябрём. История повторяется и не определяет месяц 2025. Таблицы разделяют среды ДО и ФП, но не содержат даты по строкам.",
+      "missing": "Журнал экспедиции 2025 и идентификаторы проб с датами раздельно по донным отложениям и фитопланктону.",
+      "evidence": [
+        {
+          "source": "R24",
+          "physical_page": 170,
+          "locus": "абзац КОС",
+          "excerpt": "в августе 2024 г. в пяти станциях",
+          "retrieval": "native"
+        },
+        {
+          "source": "R24",
+          "physical_page": 171,
+          "locus": "подпись табл. 4.15",
+          "excerpt": "по данным экспедиционного обследования в сентябре 2024 г.",
+          "retrieval": "native"
+        },
+        {
+          "source": "R25",
+          "physical_page": 171,
+          "locus": "абзац КОС и подпись 4.11",
+          "excerpt": "в августе 2025 г. на пяти станциях; по данным экспедиционного обследования в сентябре 2025 г.",
+          "retrieval": "native excerpts"
+        }
+      ],
+      "external_attempts": [
+        "official2024",
+        "official2025",
+        "network",
+        "lin",
+        "search1",
+        "search6"
+      ]
+    },
+    {
+      "case_id": "discharge-mass",
+      "status": "PARTIALLY_RESOLVED",
+      "previous_status": "PARTIALLY_RESOLVED",
+      "baseline_versions": [
+        "57,11 → 64,63 т",
+        "+11,6 %"
+      ],
+      "finding": "Опубликованный список на PDF245 включает ХПК, БПК и нагрузки отдельных веществ. Один нитрат и один сульфат за 2023 дают 81,64 т, больше напечатанного итога 64,63 т, поэтому простой итог всех перечисленных строк недопустим. 11,6 % получается при округлении доли прироста в конечной массе. Годовая ведомственная формула и периметр агрегата остаются неизвестны.",
+      "missing": "Ведомственная исходная таблица с категориями веществ, водоприёмниками, периметром и формулой.",
+      "evidence": [
+        {
+          "source": "D23",
+          "physical_page": 245,
+          "locus": "проза",
+          "excerpt": "64,63 т (в 2022 году — 57,11 т); нитрат-анион — 42,11 т; сульфат-анион — 39,53 т",
+          "retrieval": "native excerpts"
+        },
+        {
+          "source": "D23",
+          "physical_page": 251,
+          "locus": "вывод",
+          "excerpt": "выросла на 11,6 % по сравнению с 2022 годом.",
+          "retrieval": "native"
+        }
+      ],
+      "external_attempts": [
+        "bbvu",
+        "rpn",
+        "water"
+      ]
+    },
+    {
+      "case_id": "kos-location",
+      "status": "PARTIALLY_RESOLVED",
+      "previous_status": "PARTIALLY_RESOLVED",
+      "baseline_versions": [
+        "т.231, от сброса",
+        "т.239, от берега"
+      ],
+      "finding": "Обе таблицы называют код 231, 870 м и 4 км на запад. Координаты 0 и 231 между выпусками различаются. При буквальном чтении DMS вычисляется 8,383 км и 13,76° в 2024 против 1,860 км и 15,59° в 2025; оба азимута направлены на северо-восточную четверть, а не на запад. В 2025 у т.6 напечатаны 91 и 78 секунд. Это конфликт публикации, а не основание исправлять её. Метку 239 на рис. 4.33 не связываем с 231.",
+      "missing": "Паспорт станций с системой координат, журнал навигации, геометрия береговой линии и выпуска, история 231/239.",
+      "evidence": [
+        {
+          "source": "R24",
+          "physical_page": 171,
+          "locus": "4.15",
+          "excerpt": "0: 51°30′5.3″, 104°14′33.4″; 231: 51°34′28.9″, 104°16′17.3″, 4 км на З",
+          "retrieval": "visual"
+        },
+        {
+          "source": "R25",
+          "physical_page": 171,
+          "locus": "4.11",
+          "excerpt": "0: 51°30′16″, 104°14′40″; 231: 51°31′14″, 104°15′6″, 4 км на З; 6: 51°30′91″, 104°14′78″",
+          "retrieval": "visual"
+        },
+        {
+          "source": "R25",
+          "physical_page": 172,
+          "locus": "4.33",
+          "excerpt": "т.239; от береговой линии",
+          "retrieval": "visual"
+        }
+      ],
+      "external_attempts": [
+        "official2024",
+        "official2025",
+        "network",
+        "lin",
+        "bbvu"
+      ]
+    },
+    {
+      "case_id": "fleet-rate",
+      "status": "PARTIALLY_RESOLVED",
+      "previous_status": "PARTIALLY_RESOLVED",
+      "baseline_versions": [
+        "337 → 401",
+        "+16 %"
+      ],
+      "finding": "Итоги за 2021 воспроизводятся отдельно по трём рубрикам: 293, 293 и 393. В докладе 2024 напечатано 477 против 401 (+19 %); для этой пары процент согласуется с начальной базой. В докладе 2023 337 → 401 соответствует 18,99 % к 2022 и 15,96 % к конечному итогу. Правило 2024 не устанавливает правило авторов 2023.",
+      "missing": "Территориальная выгрузка РКО по судам за 2021–2023 и правила пересечения рубрик и знаменателя.",
+      "evidence": [
+        {
+          "source": "D23",
+          "physical_page": 228,
+          "locus": "1.3.7.1.1",
+          "excerpt": "2021: 293, 293, 393; 2022–2023: 337, 401",
+          "retrieval": "table"
+        },
+        {
+          "source": "D23",
+          "physical_page": 230,
+          "locus": "вывод",
+          "excerpt": "401 ед., что на 16 %",
+          "retrieval": "native"
+        },
+        {
+          "source": "D24",
+          "physical_page": 327,
+          "locus": "транспорт",
+          "excerpt": "477 ед., что на 19% больше количества судов прошлого года (в 2023 г. — 401 ед.).",
+          "retrieval": "native excerpts"
+        }
+      ],
+      "external_attempts": [
+        "rko"
+      ]
+    }
+  ],
+  "new_verified_records": [
+    {
+      "id": "R24-01",
+      "case": "bap-ust",
+      "page": 165,
+      "period": "2024",
+      "metric": "Проб на станцию",
+      "value": "20",
+      "unit": "проб",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-02",
+      "case": "bap-ust",
+      "page": 165,
+      "period": "2024",
+      "metric": "Бенз(а)пирен Усть-Баргузин min",
+      "value": "0,1",
+      "unit": "нг/м³",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-03",
+      "case": "bap-ust",
+      "page": 165,
+      "period": "2024",
+      "metric": "Бенз(а)пирен Усть-Баргузин max",
+      "value": "16,2",
+      "unit": "нг/м³",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-04",
+      "case": "bap-ust",
+      "page": 165,
+      "period": "2024",
+      "metric": "Бенз(а)пирен Усть-Баргузин mean",
+      "value": "6,9",
+      "unit": "нг/м³",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-05",
+      "case": "bap-ust",
+      "page": 165,
+      "period": "2024",
+      "metric": "Бенз(а)пирен Усть-Баргузин median",
+      "value": "5,3",
+      "unit": "нг/м³",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-06",
+      "case": "pcb-fit",
+      "page": 170,
+      "period": "2024",
+      "metric": "R² ∑ПХБ текст",
+      "value": "0,78",
+      "unit": "1",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-07",
+      "case": "pcb-fit",
+      "page": 170,
+      "period": "2024",
+      "metric": "R² ∑ПХБ график",
+      "value": "0,79",
+      "unit": "1",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-08",
+      "case": "hch-range",
+      "page": 168,
+      "period": "2021–2024",
+      "metric": "∑ГХЦГ т.33 min",
+      "value": "142,7",
+      "unit": "пг/л",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-09",
+      "case": "hch-range",
+      "page": 168,
+      "period": "2021–2024",
+      "metric": "∑ГХЦГ т.33 max",
+      "value": "192,2",
+      "unit": "пг/л",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-10",
+      "case": "hch-range",
+      "page": 168,
+      "period": "2021–2024",
+      "metric": "∑ГХЦГ т.33 mean",
+      "value": "167,5",
+      "unit": "пг/л",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-11",
+      "case": "hch-range",
+      "page": 168,
+      "period": "2021–2024",
+      "metric": "∑ГХЦГ т.33 median",
+      "value": "167,5",
+      "unit": "пг/л",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-12",
+      "case": "hch-range",
+      "page": 168,
+      "period": "2021–2024",
+      "metric": "∑ГХЦГ т.129 min",
+      "value": "121,7",
+      "unit": "пг/л",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-13",
+      "case": "hch-range",
+      "page": 168,
+      "period": "2021–2024",
+      "metric": "∑ГХЦГ т.129 max",
+      "value": "171,9",
+      "unit": "пг/л",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-14",
+      "case": "hch-range",
+      "page": 168,
+      "period": "2021–2024",
+      "metric": "∑ГХЦГ т.129 mean",
+      "value": "111,8",
+      "unit": "пг/л",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-15",
+      "case": "hch-range",
+      "page": 168,
+      "period": "2021–2024",
+      "metric": "∑ГХЦГ т.129 median",
+      "value": "167,5",
+      "unit": "пг/л",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-16",
+      "case": "kos-season",
+      "page": 170,
+      "period": "2024",
+      "metric": "Месяц в тексте",
+      "value": "август",
+      "unit": "месяц",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-17",
+      "case": "kos-season",
+      "page": 171,
+      "period": "2024",
+      "metric": "Месяц в подписи",
+      "value": "сентябрь",
+      "unit": "месяц",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-18",
+      "case": "kos-location",
+      "page": 171,
+      "period": "2024",
+      "metric": "Координаты т.0",
+      "value": "51°30′5.3″ N; 104°14′33.4″ E",
+      "unit": "DMS",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    },
+    {
+      "id": "R24-19",
+      "case": "kos-location",
+      "page": 171,
+      "period": "2024",
+      "metric": "Координаты т.231",
+      "value": "51°34′28.9″ N; 104°16′17.3″ E",
+      "unit": "DMS",
+      "source": "R24",
+      "source_sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+      "evidence_level": "observer_count_or_published_aggregate_or_metadata"
+    }
+  ],
+  "integrated_article": {
+    "article": "syntheses/persistent-organic-pollutants.md",
+    "sha256": "afd300ea21c7038c3b0dbddc61bb7946e59f910b3f5605b4a7b287ce1ab1be28",
+    "path": "data/wiki_updates/versions/afd300ea21c7038c3b0dbddc61bb7946e59f910b3f5605b4a7b287ce1ab1be28.md",
+    "source_commit": "251e2cb91fe563568ed5c6cafabcdbd2c29ad4ab"
+  }
+}

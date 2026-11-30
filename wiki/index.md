@@ -103,4 +103,8 @@
 
 [Сводный научный разбор](syntheses/long-term-environmental-dynamics-baikal.md) · [Результаты проверки 12 случаев](../datasets/sprint05_conflict_verification.json) · [Отчёт и графики](../docs/SPRINT_05_SCIENTIFIC_VERIFICATION.md).
 
+## Спринт 6. Первоисточники и воспроизводимость
+
+[Научный отчёт](../docs/SPRINT_06_PRIMARY_DATA_AND_REPRODUCIBILITY.md) · [Результаты по восьми вопросам](../datasets/sprint06_case_results.json) · [Поиск ведомственных источников](../datasets/sprint06_primary_source_inventory.csv).
+
 <!-- HUMAN NOTES -->

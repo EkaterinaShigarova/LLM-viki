@@ -55,4 +55,12 @@
 
 [Конспект 4.2.6](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) · [Многолетний отчёт](../../docs/BAIKAL_TOXICANTS_REVIEW_2015_2025.md) · [Реестр сопоставимости](../../datasets/soz_cross_year_comparability.csv).
 
+## Первичные пробы и история расхождений
+
+Повторная сверка официального обзора 2024 показывает, что соседние выпуски содержат сходные расхождения текста и рисунка. В 2024 для суммы ПХБ опубликованы R² 0,78 и 0,79, в 2025 — 0,68 и 0,69. В отличие от чисел, прочитанных на графике, исходные пары и точное n регрессии остаются недоступны. Ни одна из опубликованных версий не заменена. [official-b4e3fcfe0e41e26ea03b:p170](../sources/official-b4e3fcfe0e41e26ea03b.md#page-170) [official-b4e3fcfe0e41e26ea03b:p171](../sources/official-b4e3fcfe0e41e26ea03b.md#page-171) [Росгидромет 2024, PDF170](https://www.meteorf.gov.ru/upload/iblock/88f/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%20%D0%B7%D0%B0%202024%20%D0%B3%D0%BE%D0%B4_300625.pdf#page=170).
+
+В 2024–2025 проза и подписи таблиц указывают разные месяцы отбора у КОС. Координаты точки 231 меняются между выпусками, при общей подписи «4 км на З». Проверка опубликованных координат показывает северо-восточное направление от т.0 для обоих выпусков. Станции 231 и 239 требуют отдельной идентификации по каталогу. [official-b4e3fcfe0e41e26ea03b:p171](../sources/official-b4e3fcfe0e41e26ea03b.md#page-171) [official-b4e3fcfe0e41e26ea03b:p172](../sources/official-b4e3fcfe0e41e26ea03b.md#page-172) [Росгидромет 2024, PDF171](https://www.meteorf.gov.ru/upload/iblock/88f/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%20%D0%B7%D0%B0%202024%20%D0%B3%D0%BE%D0%B4_300625.pdf#page=171).
+
+[Проверка восьми случаев, внешний источник и координатные расчёты](../../docs/SPRINT_06_PRIMARY_DATA_AND_REPRODUCIBILITY.md).
+
 <!-- HUMAN NOTES -->

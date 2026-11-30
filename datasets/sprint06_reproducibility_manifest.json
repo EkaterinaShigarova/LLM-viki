@@ -1,0 +1,409 @@
+{
+  "baseline_git_commit": "251e2cb91fe563568ed5c6cafabcdbd2c29ad4ab",
+  "date_irkutsk": "2026-11-30",
+  "versions": {
+    "python": "3.12.14",
+    "matplotlib": "3.10.8",
+    "pymupdf": "1.26.6"
+  },
+  "input_sha256": {
+    "config/sources.json": "298e339a85f31668cd0668012119796f8be331436faafe185a11861e81e7aa51",
+    "datasets/multiyear_conflicts.csv": "857eb7a4ac866537d9a619161a1b8adb40e5e2189520f2fb8f394cb841576bc6",
+    "datasets/sprint05_conflict_verification.json": "68c65b52f71738d9d8696e57109c8c2607da2a97c5ac4876f255cd07d3c3a58f",
+    "datasets/sprint05_source_cells.csv": "74ec66fa480e5d9a91cf31f49c64b217aa14a7318602c9609278c7cc5dfe2d13",
+    "datasets/anthropogenic_pressure_2023_tables.json": "1f0809bb746c437db19b76c6166dc9fabada3c8a01b8a60bb341ec793197f6e7",
+    "datasets/sediment_pau_bp_2025.csv": "0a380eb92915cb9ee1f77fe481847477f20bd658c88513e9b22ca41f44bd3b27",
+    "datasets/soz_2025_water.csv": "ffcb0d69976a48f53baee68520ad80b6ea167640053bb880e3f7874008789ecc",
+    "datasets/observations.csv": "5842e64eed4a5d8b588706359f7f821ae712302a55f9b630a6597cbf210587cb",
+    "datasets/observations.json": "5f97f74152f4446435c852ce9b3dfae659603138111068f862a6d6a830071c83",
+    "datasets/multiyear_environmental_records.csv": "1ca4de04594d1c3c28dca8d41f3346cc5023b04c1f40befd89eceb180d95942f",
+    "datasets/multiyear_activity_statistics.csv": "5956940ff113a315b1edf739a3e569d8922eea998e9ecb9d12c7d302b6385280",
+    "datasets/multiyear_estimates.csv": "3ddba88afc2fcbcd5411e50072293bc6ae4bf1dc9a89d2d6ed11ae97409e53c7"
+  },
+  "original_pdf_sha256": {
+    "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+    "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+    "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+    "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+    "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+    "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+    "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+    "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
+    "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+    "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+    "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920"
+  },
+  "official_external_pdf": {
+    "organization": "Росгидромет",
+    "title": "Обзор состояния и загрязнения окружающей среды в Российской Федерации за 2024 год",
+    "url": "https://www.meteorf.gov.ru/upload/iblock/88f/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%20%D0%B7%D0%B0%202024%20%D0%B3%D0%BE%D0%B4_300625.pdf",
+    "sha256": "800bb2c8c33f6517ebc62d47dec6ecb6cc90005ed95c55c8e2dbf2da56514c19",
+    "publication_year": 2025,
+    "pages": 222
+  },
+  "sprint05_script_sha256": {
+    "scripts/check_sprint05_conflicts.py": "fec9085190b1de09e2081413fbe9f4b8967db32441a6e2039229a267b8f25a9d",
+    "scripts/build_sprint05_analysis.py": "311b9f059578730dce0694968a861429948fc452bfd05cf482ee41c186c0c4e8",
+    "scripts/build_sprint05_figures.py": "f9d7b75b3fbccb9a54d93d2b274468ff460f2acf7f3db9985f67852d3d13800c",
+    "scripts/verify_evidence.py": "aa11c49b0001cfac450e16a14e80f630f2a6b7a3d6bfcecc48a7cb1e219e3d21"
+  },
+  "sprint05_reproduced": {
+    "datasets/sprint05_analysis_points.csv": {
+      "baseline_sha256": "12d291787538688e0a21281ada59a4637b56502bc7f86c4413b1a4b907d61008",
+      "rebuilt_sha256": "12d291787538688e0a21281ada59a4637b56502bc7f86c4413b1a4b907d61008",
+      "byte_identical": true
+    },
+    "datasets/sprint05_analysis_results.csv": {
+      "baseline_sha256": "652c12a7540e25e48771d1e66225530dd7b181d43fa398000bcc4f5195603b8f",
+      "rebuilt_sha256": "652c12a7540e25e48771d1e66225530dd7b181d43fa398000bcc4f5195603b8f",
+      "byte_identical": true
+    },
+    "datasets/sprint05_bounded_cell_checks.csv": {
+      "baseline_sha256": "4d86ada58cac3a4780c3c85619877c73427ceeeccdac23864b6bc35f82f34053",
+      "rebuilt_sha256": "4d86ada58cac3a4780c3c85619877c73427ceeeccdac23864b6bc35f82f34053",
+      "byte_identical": true
+    },
+    "datasets/sprint05_depth_contrasts.csv": {
+      "baseline_sha256": "55c3e66a310ea3173c0f9c9f1c5a3483e104fc9b327f8915375560fb3c391b46",
+      "rebuilt_sha256": "55c3e66a310ea3173c0f9c9f1c5a3483e104fc9b327f8915375560fb3c391b46",
+      "byte_identical": true
+    },
+    "datasets/sprint05_paired_statistics.csv": {
+      "baseline_sha256": "0934294c149bb294fd00a40860b1385bd8a5a9c8b214622316addaedb013cd20",
+      "rebuilt_sha256": "0934294c149bb294fd00a40860b1385bd8a5a9c8b214622316addaedb013cd20",
+      "byte_identical": true
+    },
+    "docs/figures/sprint05/basin-water-accounting.png": {
+      "baseline_sha256": "841c1a2769f36f7f2580e6e845182724b02cf1769e258229b4beff5e4850de53",
+      "rebuilt_sha256": "841c1a2769f36f7f2580e6e845182724b02cf1769e258229b4beff5e4850de53",
+      "byte_identical": true
+    },
+    "docs/figures/sprint05/fleet-2021-discrepancy.png": {
+      "baseline_sha256": "96d60e2b250c4462559b003bbc0d7c68115f4b69a83ffcfcd1ce12cec62f3c6e",
+      "rebuilt_sha256": "96d60e2b250c4462559b003bbc0d7c68115f4b69a83ffcfcd1ce12cec62f3c6e",
+      "byte_identical": true
+    },
+    "docs/figures/sprint05/pcb-depth.png": {
+      "baseline_sha256": "7d8b7bfaf713f8eec68df34649728874f9125e337e9b1e30f6209f51fd7544bb",
+      "rebuilt_sha256": "7d8b7bfaf713f8eec68df34649728874f9125e337e9b1e30f6209f51fd7544bb",
+      "byte_identical": true
+    },
+    "docs/figures/sprint05/sediment-pau-ranges.png": {
+      "baseline_sha256": "e75c174a815ad9df16d4efd5e4a1c7e9afecbc3eeb50f467bafb5763ab65d8b9",
+      "rebuilt_sha256": "e75c174a815ad9df16d4efd5e4a1c7e9afecbc3eeb50f467bafb5763ab65d8b9",
+      "byte_identical": true
+    },
+    "docs/figures/sprint05/thermal-2015-2024.png": {
+      "baseline_sha256": "902bf3de924d555293234036d5a26e21275e992e4f03a87b35cb23d3fdceea86",
+      "rebuilt_sha256": "902bf3de924d555293234036d5a26e21275e992e4f03a87b35cb23d3fdceea86",
+      "byte_identical": true
+    }
+  },
+  "sprint05_comparisons": 109,
+  "sprint05_value_references": 366,
+  "recalculation_rows": 44,
+  "new_records": 19,
+  "archive_audit": {
+    "registered": [
+      {
+        "article": "syntheses/phytoplankton.md",
+        "sha256": "2283dfd2ec0b4d396a3b39e1f1ee032cdcbed936f5a6b9d3723419cb7d877b5d",
+        "path": "data/wiki_updates/versions/2283dfd2ec0b4d396a3b39e1f1ee032cdcbed936f5a6b9d3723419cb7d877b5d.md",
+        "status": "restored_local",
+        "commit": "3712d97137b47f8fd760326753092dcf21eaf58b"
+      },
+      {
+        "article": "syntheses/spirogyra-observations.md",
+        "sha256": "f3fa6bf95d9966482ac91fafda62424d032dbb07ac5c9721e4a30699f8273de6",
+        "path": "data/wiki_updates/versions/f3fa6bf95d9966482ac91fafda62424d032dbb07ac5c9721e4a30699f8273de6.md",
+        "status": "restored_local",
+        "commit": "3712d97137b47f8fd760326753092dcf21eaf58b"
+      },
+      {
+        "article": "syntheses/environmental-problems.md",
+        "sha256": "00e27cde0710933cf686b30f0286037dded2727f87b55a722fec803532ff46f8",
+        "path": "data/wiki_updates/versions/00e27cde0710933cf686b30f0286037dded2727f87b55a722fec803532ff46f8.md",
+        "status": "restored_local",
+        "commit": "0ee30bcf0fa7eef61fc741abf67772dd5ff684c6"
+      },
+      {
+        "article": "syntheses/environmental-problems.md",
+        "sha256": "2829ac3fda1336e7e8127475e2b6e08e2d0882bee8fb0d7c8ee37a773f01f5a6",
+        "path": "data/wiki_updates/versions/2829ac3fda1336e7e8127475e2b6e08e2d0882bee8fb0d7c8ee37a773f01f5a6.md",
+        "status": "restored_local",
+        "commit": "2be22e851dffa8823203d18a07989017bf04e055"
+      },
+      {
+        "article": "syntheses/environmental-problems.md",
+        "sha256": "aac829b536c4ac53b6cc308e4c5c4f4760a791c7c618d43c7b1a4dcd908e8b29",
+        "path": "data/wiki_updates/versions/aac829b536c4ac53b6cc308e4c5c4f4760a791c7c618d43c7b1a4dcd908e8b29.md",
+        "status": "restored_local",
+        "commit": "e066ddb8fbeca1b3d990b3ff453b0233b716a8a5"
+      },
+      {
+        "article": "syntheses/environmental-problems.md",
+        "sha256": "dba644441e2cee267fc3fe0eb43d79631fed188459514660442bb28abfe42535",
+        "path": "data/wiki_updates/versions/dba644441e2cee267fc3fe0eb43d79631fed188459514660442bb28abfe42535.md",
+        "status": "restored_local",
+        "commit": "6d0c9715c887ae56cd044bf77670f0db3e799046"
+      },
+      {
+        "article": "syntheses/environmental-problems.md",
+        "sha256": "b81d1ca2f7dbbf14422eaca79a16c91fca05a54bfa58f9a0e605f9177819461c",
+        "path": "data/wiki_updates/versions/b81d1ca2f7dbbf14422eaca79a16c91fca05a54bfa58f9a0e605f9177819461c.md",
+        "status": "restored_local",
+        "commit": "34efbdb849c48f692998f7880cc84e4c44ac1dfc"
+      },
+      {
+        "article": "syntheses/environmental-problems.md",
+        "sha256": "d66d23faccdb8bc47e11d9aa206dfdd2e2969008dd506a4e579eff4e51854436",
+        "path": "data/wiki_updates/versions/d66d23faccdb8bc47e11d9aa206dfdd2e2969008dd506a4e579eff4e51854436.md",
+        "status": "restored_local",
+        "commit": "ca4d874f1f6d103bb735264ecaaf8fc3ff1ce84b"
+      },
+      {
+        "article": "syntheses/river-inputs-2025.md",
+        "sha256": "4307fad9642b640a4c15b76de087792a97528fe780a3682bd0f1d54d0415e6e4",
+        "path": "data/wiki_updates/versions/4307fad9642b640a4c15b76de087792a97528fe780a3682bd0f1d54d0415e6e4.md",
+        "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4",
+        "status": "local"
+      },
+      {
+        "article": "syntheses/emissions-and-comparability.md",
+        "sha256": "4f6fadb4d5b7a513c03654efb0c0e50cef3ae18f037961af4da3b12f6d02ef0a",
+        "path": "data/wiki_updates/versions/4f6fadb4d5b7a513c03654efb0c0e50cef3ae18f037961af4da3b12f6d02ef0a.md",
+        "status": "restored_local",
+        "commit": "0ee30bcf0fa7eef61fc741abf67772dd5ff684c6"
+      },
+      {
+        "article": "syntheses/emissions-and-comparability.md",
+        "sha256": "7a33f119c2e0e47343dd76a960faaf19e1318f4bf005b8a5b206cb672b38806f",
+        "path": "data/wiki_updates/versions/7a33f119c2e0e47343dd76a960faaf19e1318f4bf005b8a5b206cb672b38806f.md",
+        "status": "restored_local",
+        "commit": "e066ddb8fbeca1b3d990b3ff453b0233b716a8a5"
+      },
+      {
+        "article": "syntheses/emissions-and-comparability.md",
+        "sha256": "545ea2495247205c54acdee610e2e70c0f6287485fc1a1b1c9689a20c496e71d",
+        "path": "data/wiki_updates/versions/545ea2495247205c54acdee610e2e70c0f6287485fc1a1b1c9689a20c496e71d.md",
+        "status": "restored_local",
+        "commit": "6d0c9715c887ae56cd044bf77670f0db3e799046"
+      },
+      {
+        "article": "syntheses/emissions-and-comparability.md",
+        "sha256": "417513931158c7e0dbc4db023458fe04cfda65fc76bc6ebfad8a3cca17b15c9a",
+        "path": "data/wiki_updates/versions/417513931158c7e0dbc4db023458fe04cfda65fc76bc6ebfad8a3cca17b15c9a.md",
+        "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4",
+        "status": "local"
+      },
+      {
+        "article": "syntheses/epishura-benthos.md",
+        "sha256": "2e932b2963727b020f319c4c8df3904a36728a91ff5d708e51f9b568c0a67748",
+        "path": "data/wiki_updates/versions/2e932b2963727b020f319c4c8df3904a36728a91ff5d708e51f9b568c0a67748.md",
+        "status": "restored_local",
+        "commit": "3712d97137b47f8fd760326753092dcf21eaf58b"
+      },
+      {
+        "article": "syntheses/water-quality-evidence.md",
+        "sha256": "6d542db6aa6871677bb019a8b1f33cd7f94341f4b8378ff358bbf617a173a315",
+        "path": "data/wiki_updates/versions/6d542db6aa6871677bb019a8b1f33cd7f94341f4b8378ff358bbf617a173a315.md",
+        "status": "restored_local",
+        "commit": "5b828d813add13b55d4cf553174e875e5f89fd7c"
+      },
+      {
+        "article": "syntheses/water-quality-evidence.md",
+        "sha256": "b27b469043b72330898c58628d8d6b858d921634d91419dccfe6335fa8a963af",
+        "path": "data/wiki_updates/versions/b27b469043b72330898c58628d8d6b858d921634d91419dccfe6335fa8a963af.md",
+        "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4",
+        "status": "local"
+      },
+      {
+        "article": "syntheses/air-pollution.md",
+        "sha256": "eccfc4071211ee8ef0c70d4213bcd737187743c8d7d6be2f3bd9bc72277575d4",
+        "path": "data/wiki_updates/versions/eccfc4071211ee8ef0c70d4213bcd737187743c8d7d6be2f3bd9bc72277575d4.md",
+        "status": "restored_local",
+        "commit": "3712d97137b47f8fd760326753092dcf21eaf58b"
+      },
+      {
+        "article": "syntheses/air-pollution.md",
+        "sha256": "947db073732a3f6fa0d664cdfc403c8234376d1c967b57288e083eadbfdabc4c",
+        "path": "data/wiki_updates/versions/947db073732a3f6fa0d664cdfc403c8234376d1c967b57288e083eadbfdabc4c.md",
+        "status": "restored_local",
+        "commit": "e066ddb8fbeca1b3d990b3ff453b0233b716a8a5"
+      },
+      {
+        "article": "syntheses/air-pollution.md",
+        "sha256": "a1bccce116a5fbb13ca8b82e48637fac4e6f3bc6a7960ae56cdd2be9d35d3fdd",
+        "path": "data/wiki_updates/versions/a1bccce116a5fbb13ca8b82e48637fac4e6f3bc6a7960ae56cdd2be9d35d3fdd.md",
+        "status": "restored_local",
+        "commit": "6d0c9715c887ae56cd044bf77670f0db3e799046"
+      },
+      {
+        "article": "syntheses/air-pollution.md",
+        "sha256": "5b46012a78e85110dc9bde8f13467b7f991b5d49afb2587620e1f6e9de59b571",
+        "path": "data/wiki_updates/versions/5b46012a78e85110dc9bde8f13467b7f991b5d49afb2587620e1f6e9de59b571.md",
+        "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4",
+        "status": "local"
+      },
+      {
+        "article": "syntheses/north-baikal-water.md",
+        "sha256": "e243acf7bf9a603496813b5fd2e87817000226a431f973efed7cf522ae92b947",
+        "path": "data/wiki_updates/versions/e243acf7bf9a603496813b5fd2e87817000226a431f973efed7cf522ae92b947.md",
+        "status": "restored_local",
+        "commit": "0ee30bcf0fa7eef61fc741abf67772dd5ff684c6"
+      },
+      {
+        "article": "syntheses/air-temperature-irkutsk-bpt.md",
+        "sha256": "d7a94b5d303bd11e8e3013f88ede450a80ed24d46d1e4b941aa1a681f394394d",
+        "path": "data/wiki_updates/versions/d7a94b5d303bd11e8e3013f88ede450a80ed24d46d1e4b941aa1a681f394394d.md",
+        "status": "restored_local",
+        "commit": "4575f0a7191ef1c12de39371979cb541f7a2d733"
+      },
+      {
+        "article": "syntheses/ship-wastewater-reception.md",
+        "sha256": "4cec365ed680bba3da035617049f7dee2bb966a45561937dd3020a7db0aaa67c",
+        "path": "data/wiki_updates/versions/4cec365ed680bba3da035617049f7dee2bb966a45561937dd3020a7db0aaa67c.md",
+        "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4",
+        "status": "local"
+      },
+      {
+        "article": "syntheses/baikal-water-balance.md",
+        "sha256": "103c5384c2baa63dab88d70df664d8c5d02eeb86ccd208093b6016f847b80574",
+        "path": "data/wiki_updates/versions/103c5384c2baa63dab88d70df664d8c5d02eeb86ccd208093b6016f847b80574.md",
+        "status": "restored_local",
+        "commit": "9033e60d862b907e19ce053b7b809442f40a0ddb"
+      },
+      {
+        "article": "syntheses/baikal-water-balance.md",
+        "sha256": "de87b3888994040e0d6f7c777c3513e74993881d60c8d8f25cf3363766dbebf0",
+        "path": "data/wiki_updates/versions/de87b3888994040e0d6f7c777c3513e74993881d60c8d8f25cf3363766dbebf0.md",
+        "status": "restored_local",
+        "commit": "ca4d874f1f6d103bb735264ecaaf8fc3ff1ce84b"
+      },
+      {
+        "article": "syntheses/atmospheric-deposition.md",
+        "sha256": "923c7e0a4c4b7131194becbdbfb92656cdd74b83d9ac97d7f11b85ada058de74",
+        "path": "data/wiki_updates/versions/923c7e0a4c4b7131194becbdbfb92656cdd74b83d9ac97d7f11b85ada058de74.md",
+        "status": "restored_local",
+        "commit": "9033e60d862b907e19ce053b7b809442f40a0ddb"
+      },
+      {
+        "article": "syntheses/atmospheric-deposition.md",
+        "sha256": "ce21881f63abbbc856b91ad21c457bd829a68a8bab0fc651dc4380c2fac60e53",
+        "path": "data/wiki_updates/versions/ce21881f63abbbc856b91ad21c457bd829a68a8bab0fc651dc4380c2fac60e53.md",
+        "status": "restored_local",
+        "commit": "6d0c9715c887ae56cd044bf77670f0db3e799046"
+      },
+      {
+        "article": "syntheses/atmospheric-deposition.md",
+        "sha256": "32533c339202bd21ddd549ef7c8e72129aab9b814feea40e2622c8404617bebc",
+        "path": "data/wiki_updates/versions/32533c339202bd21ddd549ef7c8e72129aab9b814feea40e2622c8404617bebc.md",
+        "status": "restored_local",
+        "commit": "34efbdb849c48f692998f7880cc84e4c44ac1dfc"
+      },
+      {
+        "article": "syntheses/bottom-sediment-monitoring.md",
+        "sha256": "15422ca60a1c22f89019ccf9068aaccccaef9db32e3569686e2a40d05c216311",
+        "path": "data/wiki_updates/versions/15422ca60a1c22f89019ccf9068aaccccaef9db32e3569686e2a40d05c216311.md",
+        "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4",
+        "status": "local"
+      },
+      {
+        "article": "syntheses/hydrobiological-monitoring-methods.md",
+        "sha256": "cd5b5b4ca3a8ea901c987fbe04d740a361865d2d8e3c3d985993901b1bb05df5",
+        "path": "data/wiki_updates/versions/cd5b5b4ca3a8ea901c987fbe04d740a361865d2d8e3c3d985993901b1bb05df5.md",
+        "status": "restored_local",
+        "commit": "3712d97137b47f8fd760326753092dcf21eaf58b"
+      },
+      {
+        "article": "syntheses/selenga-shallows-communities.md",
+        "sha256": "de463c8a293eea221e4af5aabb2fbeda2b1b691d37dba0fc1744de9c6985593f",
+        "path": "data/wiki_updates/versions/de463c8a293eea221e4af5aabb2fbeda2b1b691d37dba0fc1744de9c6985593f.md",
+        "status": "restored_local",
+        "commit": "83638d19690e19b776bc2bdd125519282541bc49"
+      },
+      {
+        "article": "syntheses/malo-more-communities.md",
+        "sha256": "7d7b18690b3e47bcc95dbd380d71dd547e74f484388552b1639c319de19424ec",
+        "path": "data/wiki_updates/versions/7d7b18690b3e47bcc95dbd380d71dd547e74f484388552b1639c319de19424ec.md",
+        "status": "restored_local",
+        "commit": "0ee30bcf0fa7eef61fc741abf67772dd5ff684c6"
+      },
+      {
+        "article": "syntheses/precipitation-snow-regime.md",
+        "sha256": "970f0d24b261229bda511f4454c74bd2731bbe5a08aaa5f45f77328aa497d4f7",
+        "path": "data/wiki_updates/versions/970f0d24b261229bda511f4454c74bd2731bbe5a08aaa5f45f77328aa497d4f7.md",
+        "status": "restored_local",
+        "commit": "ca4d874f1f6d103bb735264ecaaf8fc3ff1ce84b"
+      },
+      {
+        "article": "syntheses/anthropogenic-pressure-baikal.md",
+        "sha256": "c2647c0b689c534e7aef6c888a3956472fced5871eb454763806b5cf4ba6c335",
+        "path": "data/wiki_updates/versions/c2647c0b689c534e7aef6c888a3956472fced5871eb454763806b5cf4ba6c335.md",
+        "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4",
+        "status": "local"
+      },
+      {
+        "article": "syntheses/long-term-environmental-dynamics-baikal.md",
+        "sha256": "fdd4feb5e6c40545840ca4f7f2315dc632b6755bf2c18947ae0d212c13c12b30",
+        "path": "data/wiki_updates/versions/fdd4feb5e6c40545840ca4f7f2315dc632b6755bf2c18947ae0d212c13c12b30.md",
+        "source_commit": "933d264388d937e99acb11610cfb0614a6ef83a4",
+        "status": "local"
+      }
+    ],
+    "local_versions": 59,
+    "human_notes": 86,
+    "new_archive": {
+      "article": "syntheses/persistent-organic-pollutants.md",
+      "sha256": "afd300ea21c7038c3b0dbddc61bb7946e59f910b3f5605b4a7b287ce1ab1be28",
+      "path": "data/wiki_updates/versions/afd300ea21c7038c3b0dbddc61bb7946e59f910b3f5605b4a7b287ce1ab1be28.md",
+      "source_commit": "251e2cb91fe563568ed5c6cafabcdbd2c29ad4ab"
+    },
+    "local_versions_after_article_update": 60,
+    "unchanged_note_files": 145
+  },
+  "checks": {
+    "unittest": {
+      "passed": 80,
+      "skipped": 1,
+      "skip_reason": "Tesseract rus model is not installed"
+    },
+    "wiki_lint": {
+      "errors": 0,
+      "warnings": 13
+    },
+    "scientific_data": {
+      "errors": 0,
+      "checked_source_pdf_sha256": 11,
+      "checked_claims": 582
+    },
+    "knowledge": {
+      "errors": 0,
+      "notes": 134
+    },
+    "verify_evidence": {
+      "reviewed_rows": 168,
+      "checked_against_local_pages": 168,
+      "unavailable_pages": 0,
+      "errors": []
+    },
+    "sprint06_local": {
+      "cases": {
+        "UNRESOLVED": 5,
+        "PARTIALLY_RESOLVED": 3
+      },
+      "new_published_records": 19,
+      "catalog_entries": 27,
+      "checked_local_source_files": 4
+    }
+  },
+  "new_file_sha256": {
+    "datasets/sprint06_case_results.json": "cd8327c66fb2d731ee9f74ef1c88ea2b253011a0d4044f3653f39250306bb939",
+    "datasets/sprint06_primary_source_inventory.csv": "6d82a47a465054ba3a801f2cbce1f3099de6149b2b91c293554b848d615e5daa",
+    "datasets/sprint06_recalculations.csv": "4c82b50ec3c46d7c1a3f0b9c25388e32bf12ba164581393725a960af0ca1a9cb",
+    "docs/SPRINT_06_PRIMARY_DATA_AND_REPRODUCIBILITY.md": "aca2b53239b53762dc3bfaf4ef8e717d133c1dc10016536adf190bc8a8c75965",
+    "scripts/audit_sprint06.py": "c8b982cf4c9fc9cdc545473a254fb2e66d47904d79f92014f17d860428b175b4",
+    "scripts/verify_sprint06.py": "68043f2bd4fc361658f68df5f3dc035b759c08fd1275426386ede2be930c60b7",
+    "tests/test_sprint06.py": "83ca0678b24b008f1034789f0532b90bca11bd51c67c941e6e6f9a0d9e5507dd"
+  }
+}

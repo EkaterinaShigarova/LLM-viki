@@ -6094,7 +6094,9 @@
         "soz25-persistent-organic-pollutants-water",
         "soz25-persistent-organic-pollutants-phyto",
         "soz25-persistent-organic-pollutants-sed",
-        "soz25-persistent-organic-pollutants-soil"
+        "soz25-persistent-organic-pollutants-soil",
+        "sprint06-soz-01",
+        "sprint06-soz-02"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -6111,7 +6113,7 @@
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
       "coverage": "Существенные фактические/методические смысловые блоки, перечисленные в реестре; повторы не считаются повторно. Дополнительно сверены выбранные блоки о токсикантах и ограничения сопоставимости.",
-      "body_sha256": "a0b455716d505811dd3fd4d662accbea2f2f643fc0d9f89ea12125684b6bd8e4",
+      "body_sha256": "1fca1c5876145db91eeb032a5cc78e8be4f9c7d0218aa977c9151e62fab55a16",
       "open_questions": [
         "Проверить пределы обнаружения, конгенерный состав и различия сред/горизонтов перед сравнением СОЗ."
       ],
@@ -6132,6 +6134,30 @@
           "source_id": "official-b4e3fcfe0e41e26ea03b",
           "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
           "page": 167
+        }
+      ],
+      "review_history": [
+        {
+          "at": "2026-11-30",
+          "archived_article": {
+            "article": "syntheses/persistent-organic-pollutants.md",
+            "sha256": "afd300ea21c7038c3b0dbddc61bb7946e59f910b3f5605b4a7b287ce1ab1be28",
+            "path": "data/wiki_updates/versions/afd300ea21c7038c3b0dbddc61bb7946e59f910b3f5605b4a7b287ce1ab1be28.md",
+            "source_commit": "251e2cb91fe563568ed5c6cafabcdbd2c29ad4ab"
+          },
+          "previous_body_sha256": "a0b455716d505811dd3fd4d662accbea2f2f643fc0d9f89ea12125684b6bd8e4",
+          "previous_claim_ids": [
+            "persistent-organic-pollutants-01",
+            "persistent-organic-pollutants-02",
+            "persistent-organic-pollutants-03",
+            "persistent-organic-pollutants-04",
+            "soz25-persistent-organic-pollutants-air",
+            "soz25-persistent-organic-pollutants-water",
+            "soz25-persistent-organic-pollutants-phyto",
+            "soz25-persistent-organic-pollutants-sed",
+            "soz25-persistent-organic-pollutants-soil"
+          ],
+          "scope": "Спринт 6. Официальный обзор 2024 и повторная сверка версии 2025."
         }
       ]
     },
