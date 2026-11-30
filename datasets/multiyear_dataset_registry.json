@@ -14,7 +14,7 @@
     "csv_inputs": 88,
     "exact_duplicate_input_rows": 0,
     "indicators": 427,
-    "json_inputs": 49,
+    "json_inputs": 50,
     "location_labels": 147,
     "observation_years": [
       "2015",
@@ -36,7 +36,7 @@
       "estimate": 700,
       "social_statistic": 591
     },
-    "source_files": 137
+    "source_files": 138
   },
   "inputs": {
     "agricultural_land_2015_source.csv": {
@@ -11888,6 +11888,59 @@
         "нг/г с.о.",
         "нг/л",
         "раз"
+      ]
+    },
+    "sprint05_conflict_verification.json": {
+      "bounded_source_page_references": 34,
+      "canonical_records": 0,
+      "columns_or_keys": {
+        "2021": 1,
+        "2023": 6,
+        "2025": 6,
+        "arithmetic": 12,
+        "basis": 1,
+        "case_id": 12,
+        "cases": 1,
+        "evidence": 12,
+        "evidence_mode": 34,
+        "expression": 7,
+        "finding": 12,
+        "locus": 34,
+        "original_versions": 12,
+        "pages_consulted": 12,
+        "physical_page": 34,
+        "previous_status": 12,
+        "quote": 34,
+        "remaining": 12,
+        "report_year": 34,
+        "result": 7,
+        "scope": 12,
+        "source_id": 34,
+        "source_sha256": 34,
+        "status": 12,
+        "title": 12,
+        "unit": 7,
+        "wiki_anchor": 12
+      },
+      "comparison_policy": "Use explicit comparability decisions for a defined series. Inventory membership grants no comparability.",
+      "exact_duplicate_rows_within_file": 0,
+      "indicators_or_row_labels": [],
+      "input_sha256": "87516bc8604c5da48663f187597da6cc3eb695e2ed25e4e8d89950e947131b3f",
+      "invalid_source_page_references": 0,
+      "kind": "research_registry_or_nested_source_export",
+      "locations": [],
+      "nested_objects": 66,
+      "observation_year_labels_found": [],
+      "projection": null,
+      "projection_exclusions": {},
+      "record_kinds": [],
+      "rows": null,
+      "top_level_collections": {
+        "cases": 12
+      },
+      "units": [
+        "%",
+        "пг/л"
       ]
     },
     "table_quality_summary.json": {

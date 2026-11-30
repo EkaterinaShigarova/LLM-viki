@@ -1,0 +1,660 @@
+{
+  "basis": "Physical PDF pages, one-based. Native excerpts use PyMuPDF sorted text. Visual transcriptions separate cells with a pipe.",
+  "cases": [
+    {
+      "case_id": "tourism-irkt",
+      "previous_status": "unresolved",
+      "original_versions": [
+        "1700,6 → 1553,3 тыс. чел.",
+        "рост на 13 %"
+      ],
+      "wiki_anchor": "pressure23-tourism",
+      "status": "UNRESOLVED",
+      "title": "Число туристов в Иркутской области",
+      "scope": "Иркутская область целиком, 2022–2023, тыс. чел.; год, территория и сравнение с 2022 прямо названы.",
+      "pages_consulted": {
+        "2023": [
+          233,
+          234,
+          235,
+          236
+        ]
+      },
+      "finding": "В таблице 1700,6 → 1553,3 означает снижение на 8,66 % от 2022. В прозе сообщено на 13 % больше 2022 года, при том же значении за 2023. Звёздочка об изменении методики относится к отмеченной ячейке Бурятии за 2018 и не объясняет это расхождение.",
+      "remaining": "Нужна первичная таблица учёта туристов и расчёт процента, использованный при подготовке прозы.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 234,
+          "locus": "1.3.8.1, туристы, Иркутская область, 2022 и 2023",
+          "evidence_mode": "visual",
+          "quote": "1700,6 | 1553,3"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 235,
+          "locus": "Иркутская область, проза",
+          "evidence_mode": "native",
+          "quote": "ставило 1553,3 тыс. чел., что на 13% больше ту-  ятельность осуществляет один резидент ОЭЗ —"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 235,
+          "locus": "сноска к 1.3.8.1",
+          "evidence_mode": "native",
+          "quote": "* Произошла смена методики расчета показателей, в применение поступила новая методика, утвержденная приказом"
+        }
+      ],
+      "arithmetic": [
+        {
+          "expression": "rate(1700.6,1553.3)",
+          "result": "-8.66",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "case_id": "discharge-mass",
+      "previous_status": "unresolved",
+      "original_versions": [
+        "57,11 → 64,63 т",
+        "+11,6 %"
+      ],
+      "wiki_anchor": "pressure23-mass",
+      "status": "PARTIALLY_RESOLVED",
+      "title": "Процент изменения массы загрязняющих веществ",
+      "scope": "Сточные воды, вещества, поступившие в озеро Байкал, 2022–2023, т. Водный объём в млн м³ и массы по отдельным веществам имеют другой смысл.",
+      "pages_consulted": {
+        "2023": [
+          244,
+          245,
+          246,
+          250,
+          251
+        ]
+      },
+      "finding": "Абсолютный прирост 7,52 т подтверждается. 11,6 % воспроизводится делением на конечные 64,63 т, но вывод говорит «по сравнению с 2022 годом». По начальной базе выходит 13,17 %. Авторский знаменатель по публикации неизвестен.",
+      "remaining": "Нужна ведомственная калькуляция именно для агрегата 57,11 и 64,63 т, включая категории загрязнителей.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 245,
+          "locus": "1.3.11, проза",
+          "evidence_mode": "native",
+          "quote": "■          в озеро  Байкал,  составила  64,63 т  (в 2022         нитрит-анион — 0,29 т"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 245,
+          "locus": "1.3.11, проза",
+          "evidence_mode": "native",
+          "quote": "на 7,52 т (11,6 %).                                 ■ АСПАВ — 0,08 т (в 2022 году — 0,13 т),"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 251,
+          "locus": "1.3.11, вывод 1",
+          "evidence_mode": "native",
+          "quote": "ших в озеро Байкал выросла на 11,6 % по сравнению с 2022 годом."
+        }
+      ],
+      "arithmetic": [
+        {
+          "expression": "rate(57.11,64.63)",
+          "result": "13.17",
+          "unit": "%"
+        },
+        {
+          "expression": "share_change_final(57.11,64.63)",
+          "result": "11.64",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "case_id": "energy-units",
+      "previous_status": "unresolved",
+      "original_versions": [
+        "231,400 тыс. т",
+        "231,400 тонн"
+      ],
+      "wiki_anchor": "pressure23-thermal",
+      "status": "RESOLVED",
+      "title": "Единица выбросов предприятий БЭК",
+      "scope": "Перечисленные предприятия БЭК в ЭЗАВ БПТ, масса всех веществ за 2023 год.",
+      "pages_consulted": {
+        "2023": [
+          197,
+          198,
+          199,
+          200
+        ]
+      },
+      "finding": "Таблица 1.3.1.2.1 и независимая проверка её итога по продолжению 1.3.1.2.2 дают 231,400 тыс. т. Во второй таблице единица повторена как тыс. т/год. Сумма четырёх групп 46,536 + 153,903 + 30,618 + 0,343 точно воспроизводит итог. Проза с «тонн» сохранена как расхождение печатных единиц.",
+      "remaining": "Табличная размерность установлена. Для исправления прозы официальной публикации нужна редакционная правка издателя.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 198,
+          "locus": "проза, правый столбец",
+          "evidence_mode": "native",
+          "quote": "в условиях северо-западного переноса воздуш-  тории БПТ составил 231,400 тонн загрязняющих"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 198,
+          "locus": "1.3.1.2.1, шапка",
+          "evidence_mode": "visual",
+          "quote": "Выброшено в атмосферу, тыс. тонн"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 200,
+          "locus": "1.3.1.2.2, продолжение, шапка",
+          "evidence_mode": "native",
+          "quote": "Наименование предприятия     Год      Тип топлива         Расход топлива      Характеристика топлива                 Выбросы, тыс. т/год"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 200,
+          "locus": "1.3.1.2.2, Всего, 2023",
+          "evidence_mode": "native",
+          "quote": "2023     уголь             5 557 768           0,95                   17,57               231,400            46,536             153,903             30,618              0,343"
+        }
+      ],
+      "arithmetic": []
+    },
+    {
+      "case_id": "bap-ust",
+      "previous_status": "unresolved",
+      "original_versions": [
+        "7,2 нг/м³",
+        "9,2 нг/м³"
+      ],
+      "wiki_anchor": "soz25-bp",
+      "status": "UNRESOLVED",
+      "title": "Годовое среднее бенз(а)пирена в Усть-Баргузине",
+      "scope": "АС Усть-Баргузин, атмосферный воздух, 2025, нг/м³. Таблица 4.9 — диапазон, среднее и медиана; рисунок — три года.",
+      "pages_consulted": {
+        "2025": [
+          165,
+          166,
+          167,
+          168,
+          169
+        ]
+      },
+      "finding": "В табличной ячейке 7,2 — среднее и 3,5 — медиана при диапазоне 0,046–33,8. На рис. 4.28 цифра над столбцом 2025 — 9,2 нг/м³, а проза указывает 9,2 ПДКс.м. и ссылается на рисунок 4.27, где приведены ПХБ. Метка норматива на графике — ПДКс.г. Разница периодов норматива не объясняет две версии концентрации.",
+      "remaining": "Нужны результаты проб, средние по месяцам, веса агрегации и точное обозначение ПДК.",
+      "evidence": [
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 166,
+          "locus": "4.9, бенз(а)пирен, Усть-Баргузин",
+          "evidence_mode": "visual",
+          "quote": "(0,046–33,8) / 7,2 / 3,5"
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 168,
+          "locus": "рис. 4.28, Усть-Баргузин за 2023–2025",
+          "evidence_mode": "visual",
+          "quote": "5,4 | 6,9 | 9,2"
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 168,
+          "locus": "проза над рис. 4.28",
+          "evidence_mode": "native",
+          "quote": "концентрация бенз(а)пирена составила 9,2 ПДКс.м.."
+        }
+      ],
+      "arithmetic": []
+    },
+    {
+      "case_id": "pcb-fit",
+      "previous_status": "unresolved",
+      "original_versions": [
+        "R² 0,68",
+        "R² 0,69"
+      ],
+      "wiki_anchor": "soz25-phyto-r2",
+      "status": "UNRESOLVED",
+      "title": "Коэффициент детерминации ПХБ",
+      "scope": "Фитопланктон и средние концентрации в слое воды 0–100 м, фоновые станции, 2025.",
+      "pages_consulted": {
+        "2025": [
+          169,
+          170,
+          171,
+          172
+        ]
+      },
+      "finding": "В тексте R² для ГХБ и суммы ПХБ равны 0,30 и 0,68 соответственно. На графике для ГХБ 0,30, для ПХБ 0,69. Совпадение по ГХБ и единицы на осях разграничивают две модели, но не устанавливают точность и метод расчёта ПХБ.",
+      "remaining": "Нужны координаты исходных пар, состав модели, критерии исключения и вывод статистического пакета.",
+      "evidence": [
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 170,
+          "locus": "абзац после рис. 4.31",
+          "evidence_mode": "native",
+          "quote": "фитопланктоне и в воде (средними в слое 0-100 м): r2=0.30 и r2=0.68, соответственно (рис. 4.32)."
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 171,
+          "locus": "рис. 4.32, синяя серия ПХБ",
+          "evidence_mode": "visual",
+          "quote": "R² = 0,69"
+        }
+      ],
+      "arithmetic": []
+    },
+    {
+      "case_id": "pcb-scaling",
+      "previous_status": "resolved_scale",
+      "original_versions": [
+        "191,7 в масштабе ×0,1",
+        "1917 пг/л"
+      ],
+      "wiki_anchor": "soz25-water-plot",
+      "status": "RESOLVED",
+      "title": "Масштаб концентраций ПХБ",
+      "scope": "Медиана, т.33, поверхностный слой 0–100 м, сводка 2021–2025.",
+      "pages_consulted": {
+        "2025": [
+          168,
+          169,
+          170,
+          171
+        ]
+      },
+      "finding": "В заголовке таблицы 4.10 для суммы ПХБ указана шкала пг/дм³ ×0,1. Табличное 191,7 после обратного масштабирования даёт 1917 пг/л, как прямо указано в прозе. Множитель относится именно к этому аналиту и шкале.",
+      "remaining": "Преобразование воспроизводимо. Число проб и годовая разбивка остаются неизвестными.",
+      "evidence": [
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 168,
+          "locus": "вода озера, абзац ПХБ",
+          "evidence_mode": "native",
+          "quote": "1196 пг/л), в южной котловине (т.33) концентрация возросла до величины 1917 пг/л (в 2,5 раза по сравнению с т.129)."
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 170,
+          "locus": "4.10, шапка",
+          "evidence_mode": "native",
+          "quote": "Концентрации (мин-макс)/средн/медиана, пг/дм3 (пг/дм3 х 0,1 для ∑ПХБ )"
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 170,
+          "locus": "4.10, т.33",
+          "evidence_mode": "native",
+          "quote": "∑ПХБ           (7,3-1418) / 281,9 / 191,7             124,2                       147,3"
+        }
+      ],
+      "arithmetic": [
+        {
+          "expression": "scale(191.7,10)",
+          "result": "1917",
+          "unit": "пг/л"
+        }
+      ]
+    },
+    {
+      "case_id": "hch-range",
+      "previous_status": "unresolved",
+      "original_versions": [
+        "минимум 142,7",
+        "среднее 121,9"
+      ],
+      "wiki_anchor": "soz25-water-stat",
+      "status": "UNRESOLVED",
+      "title": "Среднее суммы ГХЦГ ниже напечатанного минимума",
+      "scope": "Таблица 4.10, т.33, 250 м, 2021–2025, пг/дм³. Заявленный порядок — минимум–максимум, среднее, медиана.",
+      "pages_consulted": {
+        "2025": [
+          168,
+          169,
+          170,
+          171
+        ]
+      },
+      "finding": "В оригинале напечатано (142,7–192,2) / 121,9 / 147,7. 121,9 лежит ниже минимума 142,7 и не может быть средним того же набора с неотрицательными весами. Масштаб ПХБ к сумме ГХЦГ не относится. Само расхождение подтверждено, правильное значение не установлено.",
+      "remaining": "Нужны результаты отдельных проб, правила обработки необнаружений и знаменатели статистик.",
+      "evidence": [
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 170,
+          "locus": "4.10, сумма ГХЦГ, 250 м, т.33",
+          "evidence_mode": "visual",
+          "quote": "(142,7 - 192,2) / 121,9 / 147,7"
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 170,
+          "locus": "4.10, шапка",
+          "evidence_mode": "native",
+          "quote": "Концентрации (мин-макс)/средн/медиана, пг/дм3 (пг/дм3 х 0,1 для ∑ПХБ )"
+        }
+      ],
+      "arithmetic": []
+    },
+    {
+      "case_id": "kos-season",
+      "previous_status": "unresolved",
+      "original_versions": [
+        "сентябрь 2025",
+        "август 2025"
+      ],
+      "wiki_anchor": "soz25-kos-date",
+      "status": "UNRESOLVED",
+      "title": "Месяц экспедиции у КОС Байкальска",
+      "scope": "Пять станций около точки сброса в 2025, донные отложения и фитопланктон.",
+      "pages_consulted": {
+        "2025": [
+          170,
+          171,
+          172
+        ]
+      },
+      "finding": "Проза вводит отбор на пяти станциях в августе, подпись непосредственно той же таблицы 4.11 называет сентябрь. Таблица не содержит дат отдельных проб. Рисунок 4.33 объединяет 2023–2025 и не позволяет уточнить месяц.",
+      "remaining": "Нужны экспедиционный журнал и даты по станциям и средам. Август и сентябрь оставлены как напечатано.",
+      "evidence": [
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 171,
+          "locus": "район влияния сточных вод КОС",
+          "evidence_mode": "native",
+          "quote": "Для оценки содержания СОЗ в акватории озера, прилегающей к ОАО «БЦБК», в августе 2025 г. на пяти станциях"
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 171,
+          "locus": "4.11, продолжение подписи",
+          "evidence_mode": "native",
+          "quote": "г. Байкальска по данным экспедиционного обследования в сентябре 2025 г."
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 172,
+          "locus": "рис. 4.33, подпись",
+          "evidence_mode": "native",
+          "quote": "от береговой линии в районе БЦБК по данным наблюдений 2023-2025 гг."
+        }
+      ],
+      "arithmetic": []
+    },
+    {
+      "case_id": "kos-location",
+      "previous_status": "unresolved",
+      "original_versions": [
+        "т.231, от сброса",
+        "т.239, от берега"
+      ],
+      "wiki_anchor": "soz25-distance",
+      "status": "PARTIALLY_RESOLVED",
+      "title": "Геометрия расстояний и код станции у КОС",
+      "scope": "Таблица 4.11 — от точки сброса, одна экспедиция 2025. Рисунок 4.33 — от береговой линии, 2023–2025, три среды.",
+      "pages_consulted": {
+        "2025": [
+          170,
+          171,
+          172,
+          173
+        ]
+      },
+      "finding": "Установлено различие начала отсчёта и периода. Таблица даёт т.231, 4 км к западу от сброса, 870 м. График даёт т.239 и не печатает её координаты или численное расстояние. Равенство двух кодов не установлено.",
+      "remaining": "Нужен станционный каталог и расстояния от обеих линий отсчёта. Для расчёта градиента т.231 и т.239 остаются разными.",
+      "evidence": [
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 171,
+          "locus": "4.11, последний участок транекта",
+          "evidence_mode": "visual",
+          "quote": "231 | 870 | 4 км на З"
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 172,
+          "locus": "рис. 4.33, последняя метка",
+          "evidence_mode": "visual",
+          "quote": "т.239"
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "physical_page": 172,
+          "locus": "рис. 4.33, подпись",
+          "evidence_mode": "native",
+          "quote": "от береговой линии в районе БЦБК по данным наблюдений 2023-2025 гг."
+        }
+      ],
+      "arithmetic": []
+    },
+    {
+      "case_id": "fleet-rate",
+      "previous_status": "unresolved",
+      "original_versions": [
+        "337 → 401",
+        "+16 %"
+      ],
+      "wiki_anchor": "pressure23-fleet",
+      "status": "PARTIALLY_RESOLVED",
+      "title": "Темп роста классификационного учёта судов",
+      "scope": "Суда РКО на озере Байкал, 2022–2023, ед. Малые суда ГИМС в выводах отдельно.",
+      "pages_consulted": {
+        "2023": [
+          227,
+          228,
+          229,
+          230,
+          231
+        ]
+      },
+      "finding": "Все три итога 2022–2023 согласуются как 337 и 401. От предыдущего года получается 18,99 %, а 15,96 % получается с базой 401 и округляется до 16 %. Формула источника не дана. За 2021 блоки по принадлежности и типу дают 293, по характеру плавания 393, что исключает единый недифференцированный ряд.",
+      "remaining": "Нужен исходный расчёт процента и разбивка реестра по судам за 2021. Варианты итогов для 2021 сохранены.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 228,
+          "locus": "1.3.7.1.1, итоги по трём классификациям, 2021–2023",
+          "evidence_mode": "visual",
+          "quote": "293 / 293 / 393 | 337 | 401"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 230,
+          "locus": "вывод 1",
+          "evidence_mode": "native",
+          "quote": "ства, составило 401 ед., что на 16 % больше количества судов прошлого"
+        }
+      ],
+      "arithmetic": [
+        {
+          "expression": "rate(337,401)",
+          "result": "18.99",
+          "unit": "%"
+        },
+        {
+          "expression": "share_change_final(337,401)",
+          "result": "15.96",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "case_id": "fish-total",
+      "previous_status": "unresolved",
+      "original_versions": [
+        "547,7 → 553,1 т",
+        "снижение общего объёма"
+      ],
+      "wiki_anchor": "pressure23-fish",
+      "status": "RESOLVED",
+      "title": "База сравнения снижения учтённого вылова",
+      "scope": "Учтённый вылов рыб на озере Байкал, т. Отдельно отслеживается смена режима промысла 1 октября 2017.",
+      "pages_consulted": {
+        "2023": [
+          220,
+          221,
+          222,
+          223,
+          224,
+          225
+        ]
+      },
+      "finding": "Основной текст PDF221 прямо называет базу снижения 2014–2016 и отдельно уровень 2022. PDF222 даёт 1841,6; 1836,2; 1473,9 т за 2014–2016 и 547,7 → 553,1 т за 2022–2023. При чтении вывода PDF225 вместе с полным разделом снижение относится к раннему периоду. Разность к 2022 положительна, +5,4 т.",
+      "remaining": "Официальный вылов не охватывает все изъятия или биомассу запасов. 2022–2023 и ретроспектива до ограничений имеют разные контексты.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 221,
+          "locus": "1.3.5, основной текст",
+          "evidence_mode": "native",
+          "quote": "Основные рыбопромысловые      чительно ниже, чем в 2014-2016 гг. (таблица"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 222,
+          "locus": "1.3.5.1, всего",
+          "evidence_mode": "native",
+          "quote": "Всего                        1841,6           1836,2            1473,9            979,8             817,0            673,2            673,5            603,7              547,7             553,1"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 225,
+          "locus": "1.3.5, вывод 1",
+          "evidence_mode": "native",
+          "quote": "Снижение общего объема вылова произошло за счет уменьшения уловов"
+        }
+      ],
+      "arithmetic": [
+        {
+          "expression": "rate(547.7,553.1)",
+          "result": "0.99",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "case_id": "thermal-repeat",
+      "previous_status": "resolved_republication",
+      "original_versions": [
+        "185,648 тыс. т, 2021",
+        "185,648 тыс. т, 2021"
+      ],
+      "wiki_anchor": "multiyear-thermal-repeat",
+      "status": "RESOLVED",
+      "title": "Повтор отчётного значения выбросов БЭК за 2021",
+      "scope": "Те же перечисленные объекты БЭК в ЭЗАВ БПТ, годовые массы, тыс. т.",
+      "pages_consulted": {
+        "2021": [
+          186,
+          187,
+          188
+        ],
+        "2023": [
+          197,
+          198,
+          199,
+          200
+        ]
+      },
+      "finding": "В обоих докладах 185,648 тыс. т за 2021 год. Твёрдые 34,876, SO₂ 124,480, оксиды азота 26,045 и прочие 0,247 совпадают в обеих таблицах. Публикации подтверждают одну точку и образуют шов для ретроспективы.",
+      "remaining": "Документы не предоставляют первичную методику инвентаризации каждого предприятия.",
+      "evidence": [
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "source_sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "report_year": 2021,
+          "physical_page": 187,
+          "locus": "1.3.1.2.1, итог, 2021",
+          "evidence_mode": "native",
+          "quote": "границах ЭЗАВ в 2021 году составили 185,648 тыс. т загрязняющих веществ (в 2020 г. –"
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "source_sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "report_year": 2021,
+          "physical_page": 187,
+          "locus": "1.3.1.2.1, компоненты, 2021",
+          "evidence_mode": "visual",
+          "quote": "34,876 | 124,480 | 26,045 | 0,247"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "physical_page": 198,
+          "locus": "1.3.1.2.1, итог и компоненты, 2021",
+          "evidence_mode": "visual",
+          "quote": "185,648 | 34,876 | 124,480 | 26,045 | 0,247"
+        }
+      ],
+      "arithmetic": []
+    }
+  ]
+}
