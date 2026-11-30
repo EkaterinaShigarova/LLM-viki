@@ -96,4 +96,9 @@
 
 [Отчёт спринта](../../docs/SPRINT_05_SCIENTIFIC_VERIFICATION.md) · [Пространственная сверка воды](water-quality-evidence.md) · [Расчёты выбросов](emissions-and-comparability.md) · [Водохозяйственная статистика](anthropogenic-pressure-baikal.md).
 
+
+## Совместные наблюдения разных компонентов
+
+[Интегральный синтез и источниковые рамки](integrated-environmental-state-baikal-2015-2025.md) · [Оценка покрытия](../../docs/SPRINT_10_FINAL_COVERAGE_AUDIT.md).
+
 <!-- HUMAN NOTES -->

@@ -1,0 +1,912 @@
+{
+  "documents": 11,
+  "physical_pages": 3878,
+  "notes": 156,
+  "unique_note_pages": 477,
+  "articles": 49,
+  "domains": 25,
+  "canonical_records": 6413,
+  "selected_claims": 634,
+  "claim_evidence_references": 1662,
+  "unique_claim_pages": 427,
+  "open_issues": 134,
+  "local_archives": 69,
+  "local_checkpoints": 544,
+  "figures": 17,
+  "csv_files": 120,
+  "section_statuses": {
+    "partial": 115,
+    "indexed_only": 240,
+    "complete": 9,
+    "not_applicable": 43
+  },
+  "untouched_pages": 3401,
+  "verified_pdfs": 11,
+  "datasets": {
+    "agricultural_land_2015_source.csv": {
+      "format": "csv",
+      "rows": 270,
+      "sha256": "0f943da3ecb6c21f79b503070813d174eeddbb8d742b5388c9faddd4a13df760"
+    },
+    "agricultural_land_2019_source.csv": {
+      "format": "csv",
+      "rows": 276,
+      "sha256": "8dcc6d642756241572e1053344ebbed39216b190203b8004603f2bdf2cb7011f"
+    },
+    "agriculture_2023_cells.csv": {
+      "format": "csv",
+      "rows": 451,
+      "sha256": "f0cfeb845d6e84b8df91a20f3e7362e0e7eb5cf110e153081cd8a26aba57d251"
+    },
+    "air2018_source_messages.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "b0cdd40e2ac23bd30757645cf08e05f844ada0e5689799b6d2a731ff0dbc0341"
+    },
+    "air2020_source_messages.csv": {
+      "format": "csv",
+      "rows": 203,
+      "sha256": "cff07e498b24ff757148a51f8750881008240bdcf65d7f698c1bc761d4b6d711"
+    },
+    "air2023_bap_monthly_exceedances.csv": {
+      "format": "csv",
+      "rows": 14,
+      "sha256": "031b18013cc8691678970c8b3347cde52b4f41b7dc5e2e8d57a999f1c980f2d9"
+    },
+    "air2023_high_pollution_events.csv": {
+      "format": "csv",
+      "rows": 20,
+      "sha256": "8e4ebbdb391396d79db91e32f5d2fa2a8a3a7a3bb443c33e8067ed1927582b50"
+    },
+    "air2023_source_messages.csv": {
+      "format": "csv",
+      "rows": 267,
+      "sha256": "190323620d48970466e59325d7f2f920061b43cb4e3ae4b1ec9aca69b6f9f193"
+    },
+    "air2023_table_1_2_6_1.csv": {
+      "format": "csv",
+      "rows": 55,
+      "sha256": "1b21f9515cb05d4718d02c026d57fdd307d5e7ca86fb10b2b304319bbdc559a7"
+    },
+    "air2023_table_1_2_6_1.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "8b6dd1befe73359df036c01171f0e6be9b60b7d5e4d3669f711b27024b8436ed"
+    },
+    "air_2018_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "fa3c2899672f7be6b8521ff69a02cbe53000ab6ff839b426494f44df0d288d94"
+    },
+    "air_2020_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "4971eeb4cde9c6152ed208be321cab403fa48239d0d3c5513ddcc1886a5d887a"
+    },
+    "air_2023_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "4c7814781ef667b76387f4bf24f6c53f575aaeb9a0b177d15188f422d1bc3428"
+    },
+    "air_emissions_2020_2024.csv": {
+      "format": "csv",
+      "rows": 360,
+      "sha256": "a55cecd792dbcdcc216e0bfd6767345db083dd8f51aaaf839c6a3d925887890d"
+    },
+    "anthropogenic_emissions_2023_cells.csv": {
+      "format": "csv",
+      "rows": 182,
+      "sha256": "a6181d0176fe8c20c67143d1f09f33d82d78c83d2cef00641171250b31cbcea7"
+    },
+    "anthropogenic_pressure_2023_comparability.csv": {
+      "format": "csv",
+      "rows": 29,
+      "sha256": "f5208b08c0072f6cba6659e96daa0ec4049cafcbe11b483d9a6d0eb51cf65861"
+    },
+    "anthropogenic_pressure_2023_series.csv": {
+      "format": "csv",
+      "rows": 53,
+      "sha256": "55724e9d9537f74487d263a6cb86af558c5b81f143cbd60ba42827bdb58016f8"
+    },
+    "anthropogenic_pressure_2023_tables.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "1f0809bb746c437db19b76c6166dc9fabada3c8a01b8a60bb341ec793197f6e7"
+    },
+    "anthropogenic_wastewater_2023_cells.csv": {
+      "format": "csv",
+      "rows": 781,
+      "sha256": "0ce5138a05353129ba6a5cd5e9d0a72bcf4fadac4172ee309311da9964a288a1"
+    },
+    "article_provenance.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "9e1ac6f60f8add350460cc737c998cda377fb639675de0e15dce9b8eb48421ab"
+    },
+    "baikal_fleet_2023_cells.csv": {
+      "format": "csv",
+      "rows": 257,
+      "sha256": "1667ce8cb37b86a26788ec270b868e0115b71fe0e0be7e4bae5aaa13c76ab63d"
+    },
+    "biology_reading_queue.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "dcdcf5136fcb35077064b8f640c1e680768f5de3bc2cb203d0939941e202d99a"
+    },
+    "cascade_2023_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "e627905e5975092b9c41350bcb5642e6fe7dc74178b1ab0cd9aeb41f0866b05f"
+    },
+    "climate2023_fire_hazard_periods.csv": {
+      "format": "csv",
+      "rows": 9,
+      "sha256": "0782b3e0870f02ec80c1bc2710761263a88ffb51880e1a74de079cf2d67b80c3"
+    },
+    "climate2023_hazardous_events.csv": {
+      "format": "csv",
+      "rows": 22,
+      "sha256": "a338a597d177d9819aebb119c9d50afcf6d513381df7bfc4ca94c78a116244dc"
+    },
+    "climate2023_temperature_messages.csv": {
+      "format": "csv",
+      "rows": 265,
+      "sha256": "ac1c77c47144c02f0eef32ab0297c0f35348553be43ffac50e9b146199290f64"
+    },
+    "climate2023_temperature_records.csv": {
+      "format": "csv",
+      "rows": 8,
+      "sha256": "c536657d01c47fe768de5a2c07d6759d254aa6b47541acc715caeb55f284bc26"
+    },
+    "climate_2023_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "c7174103d5cc61ef4be43cf1fcac6954cd84a7dae6b95acbf703bb7e4edfddd6"
+    },
+    "corpus_inventory.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "5b8c4c33c8c497fd552296bf256634954a5581a2a4ca53246a2b67c74aa97ef1"
+    },
+    "coverage_matrix.csv": {
+      "format": "csv",
+      "rows": 407,
+      "sha256": "bb4bb537e836aff0de32dc874f6385698077b59f5b82291f98f44ffb1d94567a"
+    },
+    "cross_topic_claims.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "fdfde56083465f765c951248329f88ae7d1a0ae343fdb47badfc9418c17ad6ef"
+    },
+    "deep_water_bottling_2023_cells.csv": {
+      "format": "csv",
+      "rows": 43,
+      "sha256": "d87463ac8226c5128f8378408f17d28f75fa1333f770370072ef3d1d3ed31a9a"
+    },
+    "drinking_water_quality_2023.csv": {
+      "format": "csv",
+      "rows": 476,
+      "sha256": "93a6f488ec0290c8f6d3e880cdf6098f3ded27724913c28079af10e1fce42f13"
+    },
+    "drinking_water_quality_2023_cells.csv": {
+      "format": "csv",
+      "rows": 606,
+      "sha256": "ab471968cd35a6f1f085ede7940116dfec208ffa1c7464b9656c411c8ee6036f"
+    },
+    "editorial_candidates.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "46be41be0408a4b94cd6e0a8bdcdfe63f2e3f23a8137b9eb2091435d43a3c884"
+    },
+    "editorial_draft_provenance.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "02f097bcebf78ab53c09fc4609207d79cc13f00f49f7a81968e185c01b81d84d"
+    },
+    "editorial_scientific_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "55ca8c79f21470af3d16d3912ccef13a427a39485c420e4a7aa25893e621ed91"
+    },
+    "encyclopedia_evidence.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "b402ab41a9b978d9e9359c4cd63dfc1ec3ba9d228672b4af7c9d7c0bb4d24fdb"
+    },
+    "environmental_enforcement_2015_2025.csv": {
+      "format": "csv",
+      "rows": 657,
+      "sha256": "0d12a0bf03de13cd677dcbcb15ab941be1c79f9338e2c88a02bc203c26fa848e"
+    },
+    "environmental_governance_comparability.csv": {
+      "format": "csv",
+      "rows": 23,
+      "sha256": "222cb08014cc7c15d30b735add719f5504e51a152825967e1f0d5359dccb5332"
+    },
+    "environmental_governance_reported_rates.csv": {
+      "format": "csv",
+      "rows": 30,
+      "sha256": "11dfaf018a7f4ce91c7ac35c074b48cfef7c2e0c7e8c9a92fdadbb7a9094f307"
+    },
+    "environmental_governance_source_rows.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "fa3c794e6e58e07c6f6551ec46845dbdadb8b02a6cb037f4497bba095ea1e461"
+    },
+    "environmental_measures_2015_2025.csv": {
+      "format": "csv",
+      "rows": 65,
+      "sha256": "95bf6799d86efa1f9e737d1dce72aa943f83f50cee99c58bad508ccacc57076c"
+    },
+    "environmental_program_funding_2015_2025.csv": {
+      "format": "csv",
+      "rows": 40,
+      "sha256": "e50fcc054066a7d49888506e8590432874926fc785ea9354a7771a4882c052b3"
+    },
+    "environmental_supervision_2015_2025.csv": {
+      "format": "csv",
+      "rows": 166,
+      "sha256": "0ab9c2c1b3af643e8bb0eec942e54e7e9b66f153f4d7473437d69b7b85d04a62"
+    },
+    "environmental_violations_2015_2025.csv": {
+      "format": "csv",
+      "rows": 150,
+      "sha256": "483d5d421c5fbc8c5e9dcf1a5a906a394088687d14ca7e1363b86eb0dbe62b90"
+    },
+    "environmental_violations_2023.csv": {
+      "format": "csv",
+      "rows": 44,
+      "sha256": "3eda7e5430774bc7005721a567a6cdac937c6eeab9b55369cc845d9a062f48a4"
+    },
+    "environmental_violations_2023_cells.csv": {
+      "format": "csv",
+      "rows": 76,
+      "sha256": "6de39701bb32b576accad3f24511644106434e5884648f42dca62955ce7f59fe"
+    },
+    "fishery_2023.csv": {
+      "format": "csv",
+      "rows": 12,
+      "sha256": "e071780bcee7ab291550ca578d77c48374f0aaa5d4c8552f342e4c6a4b489e76"
+    },
+    "fishery_2023_cells.csv": {
+      "format": "csv",
+      "rows": 170,
+      "sha256": "362e5d698943add162942c699e39aace79e988186f050edb70f30ded73174ffc"
+    },
+    "fishery_catch_2024_source_tables.csv": {
+      "format": "csv",
+      "rows": 280,
+      "sha256": "4ae63f47d043f2d97277a1dbcd2b00539e41cb4a90f1a95d2c393c225098d4aa"
+    },
+    "forest_fire_harvest_2013_2019.csv": {
+      "format": "csv",
+      "rows": 1340,
+      "sha256": "3d092291bfb5b5b4e3d12a9b373efdf1ba1486162845540b2c775d623d3e5543"
+    },
+    "forest_land_categories_2018_2019.csv": {
+      "format": "csv",
+      "rows": 294,
+      "sha256": "129a06144e811d760e12224826ba4812c37354052a2472465e4706d679616f78"
+    },
+    "forest_resources_2024_source_tables.csv": {
+      "format": "csv",
+      "rows": 204,
+      "sha256": "f0dc466a15468fc45cc9a00ba985776f6c0696653d05b8c554b10411690b8574"
+    },
+    "golomyanka_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "0e55a41f52e5f83724e070b9a70d3257ca6b42d2b0af6eb9ee8ef3b2982b2767"
+    },
+    "hunting_harvest_2023.csv": {
+      "format": "csv",
+      "rows": 94,
+      "sha256": "18d7fd45049a83a5261104c8f75ab798a986ab1bc9d8007c123648d0328bce00"
+    },
+    "hunting_population_2023.csv": {
+      "format": "csv",
+      "rows": 94,
+      "sha256": "c91d8969486a179183cda9922d8ca368a3b93def9d77bf07858c35e18c849dd0"
+    },
+    "hunting_resources_2023_cells.csv": {
+      "format": "csv",
+      "rows": 364,
+      "sha256": "bac9f45a56d80f744eba1286716999aaaad8f85f5f087f5fa2119aa55173601d"
+    },
+    "hydrobiology_2021_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "53f3419e2399d3cb11603456f38f04f90a8eaf5d34aba6eeee8052b2984d445b"
+    },
+    "hydrology_levels_2024.csv": {
+      "format": "csv",
+      "rows": 25,
+      "sha256": "2fc4911dc85e7f95aeb9f0857476335e7defffa478abd81a81e64dc0c9fee4bb"
+    },
+    "hydrology_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "69ad4ea2254a27a417f5c23a8e1da6df69b92f7040650ede953e6397c266eb81"
+    },
+    "hydrology_review_part2.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "6e9e63a63a68129e7d7a295dec5fa389a8e7148b8d7207506e9a883fe93fafd3"
+    },
+    "hydrology_review_part3.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "c6487cb4c014c6ef8a4a2b199ef62dad46953aabf6e19c6fce6de6c1c685603c"
+    },
+    "indicator_dictionary.csv": {
+      "format": "csv",
+      "rows": 427,
+      "sha256": "119efe65bbf8660865cb3ba3b8f5fae261919945089a7c82689115e45bdc7bb9"
+    },
+    "knowledge_notes.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "a5886bd87a98dd381a088be901adaa9acfe15b90551206ada55af1c3617cd783"
+    },
+    "kos_hydrobiology_2016_2017.csv": {
+      "format": "csv",
+      "rows": 96,
+      "sha256": "696661b8cab8b8fbc0ba00896dbaec8eaaa79611a1018bde3a2b978d97068042"
+    },
+    "kos_hydrobiology_2017_2018.csv": {
+      "format": "csv",
+      "rows": 96,
+      "sha256": "6971a98bbb680c8f381c9019b2986c449f722a739227932cf89fe00b0d6ac9cf"
+    },
+    "kos_hydrobiology_2018_2019.csv": {
+      "format": "csv",
+      "rows": 96,
+      "sha256": "d285149e530dd625b2b098eec2433271525444aeefdf1abe3a8d6437c6aebb7e"
+    },
+    "kos_hydrobiology_2019_2020.csv": {
+      "format": "csv",
+      "rows": 96,
+      "sha256": "1086843f9f36af0740e17db468899646a1e809d6be88e73a6ecf6ffedb27aeef"
+    },
+    "kos_hydrobiology_2020_2021.csv": {
+      "format": "csv",
+      "rows": 96,
+      "sha256": "ba07896f1ae3c26276f7a513cad83fa9f2aecb5df0539d0791845c4e8f23d3c5"
+    },
+    "kos_hydrobiology_2021_2022.csv": {
+      "format": "csv",
+      "rows": 96,
+      "sha256": "14fc4695bbf376133533245316e252903dec22d7c209547a5a49bdeb25cb1e96"
+    },
+    "kos_hydrobiology_2022_2023.csv": {
+      "format": "csv",
+      "rows": 104,
+      "sha256": "32a494dfd38d3a8f443917a0b7128b480470b3ebdb598e7a8d53956ee553967f"
+    },
+    "kultuk_slyudyanka_hydrobiology_2023.csv": {
+      "format": "csv",
+      "rows": 8,
+      "sha256": "5a4b6e2bc6c400e1f8a37275d6f2949fa6fe24be0e1add7d7460275548ffcccf"
+    },
+    "land_categories_2014_2015.csv": {
+      "format": "csv",
+      "rows": 56,
+      "sha256": "4c5e37797e57e1b5ee0e4a2ed77bd01bf7fbe32d3d312b7227d23a30419b9db1"
+    },
+    "land_categories_2018_2019.csv": {
+      "format": "csv",
+      "rows": 56,
+      "sha256": "e1086aa23bf8211a5cf66ddb8f12391d5249821acf00b883997a95ec9772b038"
+    },
+    "malo_more_hydrobiology_2020_2021.csv": {
+      "format": "csv",
+      "rows": 16,
+      "sha256": "cb3ba86ce3b614c0e58672d401ff39c38a1486e38056428bd4ecfc22ba5ccc94"
+    },
+    "malo_more_hydrobiology_2022_2023.csv": {
+      "format": "csv",
+      "rows": 32,
+      "sha256": "64aa54679c553813685057dfcd0225193491d7c621dc3e525ccca7205ae3c439"
+    },
+    "multiyear_activity_statistics.csv": {
+      "format": "csv",
+      "rows": 3177,
+      "sha256": "5956940ff113a315b1edf739a3e569d8922eea998e9ecb9d12c7d302b6385280"
+    },
+    "multiyear_comparability.csv": {
+      "format": "csv",
+      "rows": 451,
+      "sha256": "3f3aeccdfe777f9eae00320de7ad9db17a143df4928fa7bf6ef1dd91d547bf55"
+    },
+    "multiyear_conflicts.csv": {
+      "format": "csv",
+      "rows": 12,
+      "sha256": "857eb7a4ac866537d9a619161a1b8adb40e5e2189520f2fb8f394cb841576bc6"
+    },
+    "multiyear_environmental_records.csv": {
+      "format": "csv",
+      "rows": 1945,
+      "sha256": "1ca4de04594d1c3c28dca8d41f3346cc5023b04c1f40befd89eceb180d95942f"
+    },
+    "multiyear_estimates.csv": {
+      "format": "csv",
+      "rows": 700,
+      "sha256": "3ddba88afc2fcbcd5411e50072293bc6ae4bf1dc9a89d2d6ed11ae97409e53c7"
+    },
+    "multiyear_social_statistics.csv": {
+      "format": "csv",
+      "rows": 591,
+      "sha256": "76246d1a67aafd00f039334b00ed05856bc7b5214d9b967776d61a314e23d9e3"
+    },
+    "municipal_wastewater_2023_cells.csv": {
+      "format": "csv",
+      "rows": 101,
+      "sha256": "ae8accf1e6d3ce802625d1dacfad1715fe8867311107ac43737339fef765bed5"
+    },
+    "municipal_water_use_2023_cells.csv": {
+      "format": "csv",
+      "rows": 131,
+      "sha256": "ec36390e52f6db6399455f99c8c8ee4c4db59925c1eb09ee8423227eea950085"
+    },
+    "night_hydrobiology_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "4fb08d557bbfeb93f27c5cbe8cd07f3b18cf26e2c6e1e11ec46d2f385e2e3259"
+    },
+    "north_baikal_hydrobiology_2016_2017.csv": {
+      "format": "csv",
+      "rows": 112,
+      "sha256": "a2a752be81809f9342d39b4d3fdefd3eb8fdef772cd75d5d096bacffa56156fe"
+    },
+    "north_baikal_hydrobiology_2021_2022.csv": {
+      "format": "csv",
+      "rows": 112,
+      "sha256": "4ec376c6ff40117dc9dcd20d88c5475767eb614bf3e8ed63399e358b790709c4"
+    },
+    "north_hydrobiology_2017_2018.csv": {
+      "format": "csv",
+      "rows": 112,
+      "sha256": "ff7fd618db4718ab9469ad7614c673bcf8789a9e14bf4dc9da63c2cd35850712"
+    },
+    "north_hydrobiology_2018_2019.csv": {
+      "format": "csv",
+      "rows": 112,
+      "sha256": "2dc77f70061ad6895429ddfec1e027abf9e1ff7b8d399ec3d6b90cf4f7673cd9"
+    },
+    "north_hydrobiology_2019_2020.csv": {
+      "format": "csv",
+      "rows": 112,
+      "sha256": "66c4038d34335cbb09f4be37daa2f6545282c42315eed890b8b8854df5320d98"
+    },
+    "north_hydrobiology_2020_2021.csv": {
+      "format": "csv",
+      "rows": 96,
+      "sha256": "fcd9cf29431dcfe142e63547c7b0bf6ed7d37ed8191fee0746eaa987746f17db"
+    },
+    "north_hydrobiology_2022_2023.csv": {
+      "format": "csv",
+      "rows": 112,
+      "sha256": "396183e839dacdbfac3a06e5f69aec35fa1bc83cfce09888807565cafe97658a"
+    },
+    "observations.csv": {
+      "format": "csv",
+      "rows": 168,
+      "sha256": "5842e64eed4a5d8b588706359f7f821ae712302a55f9b630a6597cbf210587cb"
+    },
+    "observations.json": {
+      "format": "json",
+      "rows": 168,
+      "sha256": "5f97f74152f4446435c852ce9b3dfae659603138111068f862a6d6a830071c83"
+    },
+    "omul_catch_limits.csv": {
+      "format": "csv",
+      "rows": 59,
+      "sha256": "40233cdc0e7b35842b1c1aa645b0eec3297d554d4828a84c516ecb64e24dfebd"
+    },
+    "omul_larval_drift_periods.csv": {
+      "format": "csv",
+      "rows": 37,
+      "sha256": "160dde4d4147c92f1a1870cea7909845543dccf2f6ab35adbbba90007a77d3cf"
+    },
+    "omul_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "da4f7d7d02aabc606b9683dfb01bea6aa51242f2c90b0c5001f3da0e585a2056"
+    },
+    "omul_state_orders_2009_2015.csv": {
+      "format": "csv",
+      "rows": 7,
+      "sha256": "b0ef4681eb825fb265dfcc058549c515171aa12350345ce8f87b9b7cc866185f"
+    },
+    "precipitation_snow2023_author_changes.csv": {
+      "format": "csv",
+      "rows": 52,
+      "sha256": "1956f5847bb23bf4e88cbb5043a0eaa5a4b7a7b5902f970bf1c085578ec32732"
+    },
+    "precipitation_snow2023_chemistry_messages.csv": {
+      "format": "csv",
+      "rows": 55,
+      "sha256": "4c84826140e67e14f2c618f913607bddbc5f84fac343c2a7f819024200d1de9c"
+    },
+    "precipitation_snow2023_table_1_2_7_1.csv": {
+      "format": "csv",
+      "rows": 32,
+      "sha256": "be0d15e42d5e39b7b88ffe1ab71f8d9b848805e786e132a1717affefcaad00ae"
+    },
+    "precipitation_snow2023_table_1_2_7_1.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "6debb0e3c035bb4dbb7cc3f43c3b1984d695f063b05bef706ded66f092d5750d"
+    },
+    "precipitation_snow2023_weather_messages.csv": {
+      "format": "csv",
+      "rows": 162,
+      "sha256": "e5d1fb0eceffe24b74c20877a6514d4fb5131dbd81610e2e45c3317db06e2ae4"
+    },
+    "precipitation_snow_2023_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "18bcf105074a4abce11fb75bf682a3230f4e113cb0392ff6e4ae8caabd99636d"
+    },
+    "processing_summary.json": {
+      "format": "json",
+      "rows": 11,
+      "sha256": "5e2f992730e39902bc99e19fda9f583ca6dbc744fdc622d239022006a5964b48"
+    },
+    "radiation2023_messages.csv": {
+      "format": "csv",
+      "rows": 61,
+      "sha256": "46ae3120526e915381d1ea8c25158bc6f163b809159b22db3eb83830e34887b3"
+    },
+    "radiation_2023_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "6d442ad38c5ca37629e06357244a0e0276405ce4e641ca03a53064412250fd11"
+    },
+    "rail_transport_2023_cells.csv": {
+      "format": "csv",
+      "rows": 112,
+      "sha256": "234fee955f099414853d65857a5743a0a0d0bcb8bcf6f91fdbc7007b2b1d6967"
+    },
+    "record_lineage.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "3d758f407db10024eb1a3556a438722938f79afb406d32c25812e32b51c596ef"
+    },
+    "region_dictionary.csv": {
+      "format": "csv",
+      "rows": 147,
+      "sha256": "2f85a5ad36cb902da3b00d2b1c8a97dd591031bb4b19d40cd6832e201237e03c"
+    },
+    "reorientation_audit.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "5244490010e1f5447a53bce38e2487f8ffe9868266b0c37baea367e853e36a99"
+    },
+    "research_queue.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "01cee48044042c530acc6acdc4742b1858c686928812a0e43590109f5ed61f9a"
+    },
+    "research_topic_plans.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "a06788afddcd55c2112100c6f8fd0418387834bd0869f824634829d95fb4baa8"
+    },
+    "road_transport_2023_cells.csv": {
+      "format": "csv",
+      "rows": 70,
+      "sha256": "67ed381283584283febfcf2168918e376895c837a84bdc32580024ab2cadd764"
+    },
+    "scientific_archive.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "23130c330cb9168b4d44c1244074101128c736408d10a115e3aea39a72b0d218"
+    },
+    "scientific_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "adf3b0dd7d62db439819848fffe6fbc0d84ed8a2acfd7585139ed0b4430ea23a"
+    },
+    "scientific_review_claims.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "0625ffd4330cd035e618e39f42f145f33a9f1f5ee7d83fa158cf2dca1d56d138"
+    },
+    "sediment_pau_bp_2025.csv": {
+      "format": "csv",
+      "rows": 8,
+      "sha256": "0a380eb92915cb9ee1f77fe481847477f20bd658c88513e9b22ca41f44bd3b27"
+    },
+    "sediment_tributary_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "249d8f45859bb9a324ffb0897e653c090e061d2385de720f53c8b9ea4ad8b09f"
+    },
+    "selenga_claim_registry.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "15938639127aa0e374e83eef0689f6d4bed19c5e51cf53ac81b330e20515f33d"
+    },
+    "selenga_claim_registry_v2.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "564315226251219117964752341051523e68dedf31dd7a3ad1e5214456ab0903"
+    },
+    "selenga_coverage_audit.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "e4cb231ea346b522447090fdad0204e4d2f5c4ac3272baa9fd69b6ae9ea32f49"
+    },
+    "selenga_editorial_packet.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "6c232292152ac084e652951c39dda9f71904aa39970a0b8d44028dc738b2f96f"
+    },
+    "selenga_hydrobiology_2016_2017.csv": {
+      "format": "csv",
+      "rows": 16,
+      "sha256": "cd20307b7e10ff433fceb5a73befeb4a970e6525614a9072469c45cc931b18d0"
+    },
+    "selenga_hydrobiology_2017_2018.csv": {
+      "format": "csv",
+      "rows": 16,
+      "sha256": "543a71ce16218fcef8466199c23667ea7727aa21b106d36e41915fc2a16a785b"
+    },
+    "selenga_hydrobiology_2018_2019.csv": {
+      "format": "csv",
+      "rows": 16,
+      "sha256": "26c080721691b6c2e26945e60b7bb46947c8eaf0a8ab15bc31b90979ebdc275b"
+    },
+    "selenga_hydrobiology_2019_2020.csv": {
+      "format": "csv",
+      "rows": 16,
+      "sha256": "afc1399d9545934bd6ec133d3ad9585751b8bbb91f28f9a7ca8e4d785b737551"
+    },
+    "selenga_hydrobiology_2020_2021.csv": {
+      "format": "csv",
+      "rows": 16,
+      "sha256": "2304fe60868906639b7fea0ab018688d46470e641d202a6efd084482bda4e5a3"
+    },
+    "selenga_hydrobiology_2021_2022.csv": {
+      "format": "csv",
+      "rows": 16,
+      "sha256": "60b3ca9c0a730a6146b13f7cc3d81752609bbebf0cbfbb41b9d7c37ae7af53b4"
+    },
+    "selenga_hydrobiology_2022_2023.csv": {
+      "format": "csv",
+      "rows": 16,
+      "sha256": "3db7df4cb5242bfa50e9ecc8345ac119a05940585bdc8334ed98cc5ac55d69f5"
+    },
+    "selenga_kabansk_2023_2024.csv": {
+      "format": "csv",
+      "rows": 19,
+      "sha256": "dbe9b47f4798f5cd01299a0e8af355bee8f1520871873437d860d071a1c06e0d"
+    },
+    "selenga_scope_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "40eee3af2b681430c451654bfd7aac657c79cabe0eda1b3c254aec7704e5394a"
+    },
+    "selenga_term_vocabulary.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "2ed855d1f42a7cf753563cb8fb28e4842e3541590598363d4d22f347c0bec3d2"
+    },
+    "selenga_tributary_maxima_2024.csv": {
+      "format": "csv",
+      "rows": 84,
+      "sha256": "e0e568fd0c5d5b6a037d05afaa4eb86de7d85a47bc54dfdb3275aa0c8aa1a445"
+    },
+    "small_sea_hydrobiology_2021_2022.csv": {
+      "format": "csv",
+      "rows": 32,
+      "sha256": "c43c9ef9f59ca2e96c1a6749b9c8531ea6f6d80af101df2b22faa0d19219f6ee"
+    },
+    "social_context_2023_cells.csv": {
+      "format": "csv",
+      "rows": 623,
+      "sha256": "373c5d5cc9ad5ec963f170c45267eb1879ddcff631d9b42c90997faf4a9d312f"
+    },
+    "source_facts.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "a936fa7cc60758c1dd1982ec98473fedaaa7d41cb86370ce460649dc054268bd"
+    },
+    "soz_2025_air.csv": {
+      "format": "csv",
+      "rows": 215,
+      "sha256": "1a0dc9720ab2d9dcfc223f550cc0ee4f03ab3f1cd8c8ac6172562658a7bbb077"
+    },
+    "soz_2025_graph_series.csv": {
+      "format": "csv",
+      "rows": 144,
+      "sha256": "49f4f2a2b1e77329a9063f85d832aa6194879d5e795f59ed70d4f794cb00ccea"
+    },
+    "soz_2025_phytoplankton.csv": {
+      "format": "csv",
+      "rows": 36,
+      "sha256": "729452fabf62e801f06d8ab62087ad529a4dcfb12101bc4f4424fc98c67dbf6a"
+    },
+    "soz_2025_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "6f5855b1dcb2c4503062293a5425c67ed237f668a15e5c4156d1bb6b08553155"
+    },
+    "soz_2025_sediments.csv": {
+      "format": "csv",
+      "rows": 20,
+      "sha256": "d6f7b1cb5ee20d267b18d0596ef8a3a2d1d778b26f525773214cc731891c275f"
+    },
+    "soz_2025_soil.csv": {
+      "format": "csv",
+      "rows": 204,
+      "sha256": "17884093374aa023db34652ba92d2dd2411f91d2affb95b962127ecd53a07b55"
+    },
+    "soz_2025_water.csv": {
+      "format": "csv",
+      "rows": 240,
+      "sha256": "ffcb0d69976a48f53baee68520ad80b6ea167640053bb880e3f7874008789ecc"
+    },
+    "soz_cross_year_comparability.csv": {
+      "format": "csv",
+      "rows": 23,
+      "sha256": "daa3276b3e77c8ec777a9242bebd8a99700a8fd9ea326a3ecdb009237d93c30a"
+    },
+    "soz_historical_values.csv": {
+      "format": "csv",
+      "rows": 129,
+      "sha256": "eb10214019c8537284fc2fe427ab82772229344343281944720b6909f569248d"
+    },
+    "sprint05_analysis_points.csv": {
+      "format": "csv",
+      "rows": 366,
+      "sha256": "12d291787538688e0a21281ada59a4637b56502bc7f86c4413b1a4b907d61008"
+    },
+    "sprint05_analysis_results.csv": {
+      "format": "csv",
+      "rows": 109,
+      "sha256": "652c12a7540e25e48771d1e66225530dd7b181d43fa398000bcc4f5195603b8f"
+    },
+    "sprint05_article_archives.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "5b9a9aa7a15a54255bfe92f076cc74a73e3c26a67d64f88986d8976e74e1f11d"
+    },
+    "sprint05_bounded_cell_checks.csv": {
+      "format": "csv",
+      "rows": 1,
+      "sha256": "4d86ada58cac3a4780c3c85619877c73427ceeeccdac23864b6bc35f82f34053"
+    },
+    "sprint05_conflict_verification.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "68c65b52f71738d9d8696e57109c8c2607da2a97c5ac4876f255cd07d3c3a58f"
+    },
+    "sprint05_depth_contrasts.csv": {
+      "format": "csv",
+      "rows": 20,
+      "sha256": "55c3e66a310ea3173c0f9c9f1c5a3483e104fc9b327f8915375560fb3c391b46"
+    },
+    "sprint05_paired_statistics.csv": {
+      "format": "csv",
+      "rows": 1,
+      "sha256": "0934294c149bb294fd00a40860b1385bd8a5a9c8b214622316addaedb013cd20"
+    },
+    "sprint05_source_cells.csv": {
+      "format": "csv",
+      "rows": 78,
+      "sha256": "74ec66fa480e5d9a91cf31f49c64b217aa14a7318602c9609278c7cc5dfe2d13"
+    },
+    "sprint06_case_results.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "cd8327c66fb2d731ee9f74ef1c88ea2b253011a0d4044f3653f39250306bb939"
+    },
+    "sprint06_primary_source_inventory.csv": {
+      "format": "csv",
+      "rows": 27,
+      "sha256": "6d82a47a465054ba3a801f2cbce1f3099de6149b2b91c293554b848d615e5daa"
+    },
+    "sprint06_recalculations.csv": {
+      "format": "csv",
+      "rows": 44,
+      "sha256": "4c82b50ec3c46d7c1a3f0b9c25388e32bf12ba164581393725a960af0ca1a9cb"
+    },
+    "sprint06_reproducibility_manifest.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "f5a1b0a435e2c3d5d7ee4d9bb2d738db3b88e4081dbc20e29261724ef3e4c6fa"
+    },
+    "sprint07_environmental_review.csv": {
+      "format": "csv",
+      "rows": 39,
+      "sha256": "f20f5039a3018141717cfd79fbd9786c92174597af613808bd00cf1c2059d482"
+    },
+    "sprint07_rosgidromet_kos_surveys.csv": {
+      "format": "csv",
+      "rows": 12,
+      "sha256": "c5ff8e7f699b2ec1aa56d2db151edc1dbf6eac4d47b42e162dfc7b1f1148bcb6"
+    },
+    "sprint07_water_resources_monitoring.csv": {
+      "format": "csv",
+      "rows": 52,
+      "sha256": "3fb13a0c67bc1cabd943d8782f1f27ca4f65881f287dac5c0b0348cbec9e595e"
+    },
+    "sprint09_comparability.csv": {
+      "format": "csv",
+      "rows": 15,
+      "sha256": "720255395303d548e33d4c21abf06dc1a0239ee7ebe58dea6412d8381a9c0f6f"
+    },
+    "sprint09_environmental_outcomes.csv": {
+      "format": "csv",
+      "rows": 59,
+      "sha256": "04789ea064f1226c49b199eb4761b751555787e1063956656a4d682778d3fab5"
+    },
+    "sprint09_object_timeline.csv": {
+      "format": "csv",
+      "rows": 46,
+      "sha256": "c37acc37dd6afa1a95f54abaeccf590e3dc30c33e337ec8b17290e5d8e62e647"
+    },
+    "sprint09_open_questions.csv": {
+      "format": "csv",
+      "rows": 8,
+      "sha256": "e58ee93865a25c949c140f10bc56b5f50176b7e99515604deed08ff7d9d6eba3"
+    },
+    "sprint09_sector_changes.csv": {
+      "format": "csv",
+      "rows": 19,
+      "sha256": "5e76e1fae06b0a1a89874ee22c055156f80915f5895b158279569e8ff72eec09"
+    },
+    "sprint09_source_inventory.csv": {
+      "format": "csv",
+      "rows": 28,
+      "sha256": "7be15291488b4fe36a1f930365fe5918f823be894afcdef9bf8c431ea080e528"
+    },
+    "sprint09_source_rows.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "8193dcbf936f098eccab6ab02e39517861a492553b9058cbb01d06f9748f5418"
+    },
+    "table_quality_summary.json": {
+      "format": "json",
+      "rows": 11,
+      "sha256": "dc7cdf4b5bb7c5fe23e0088c49426623e40b1181826dcb357f6ffec232045abe"
+    },
+    "table_review_2025_4_7.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "b08737c5ea158644a308acf1c9961cbc1bdb8a6ea07a2e42d07e5c9e7ba42b76"
+    },
+    "thermal_energy_2023_cells.csv": {
+      "format": "csv",
+      "rows": 559,
+      "sha256": "f090e00a5c59907e8825dcec5e48084cf19b025e551df6fd3e0808b212b1e1d2"
+    },
+    "tourism_2023_cells.csv": {
+      "format": "csv",
+      "rows": 342,
+      "sha256": "46b940a449bc5f13b7f85af2df02c0f4c0790a10f0df4a7ffc7523b6e5593789"
+    },
+    "typed_evidence_2015.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "a5f8cde78ed687654ba666ebdda1a426b10b5128696b67a168e82f1f8ba88c89"
+    },
+    "unit_conversion_registry.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "cfbe0e55d15091b90c20f735d467780959e883b98fda20e4e3e5522fedd19e4c"
+    },
+    "water_geochemistry_review.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "647e1b808315d8e935742d186d86a8e4fbb7273b6b9a66462553eb34e48e1b47"
+    },
+    "wiki_evidence.json": {
+      "format": "json",
+      "rows": null,
+      "sha256": "c5946415cccbb02d1fddeff9af67802ddcb2b3fb12396e76dc85c4036d8ad7e7"
+    }
+  }
+}

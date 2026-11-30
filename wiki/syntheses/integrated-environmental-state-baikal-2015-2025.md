@@ -1,0 +1,91 @@
+# Экологическое состояние Байкала и БПТ в 2015–2025 годах
+
+Синтез использует накопленные источниковые материалы и проверяет допустимость их совместного анализа. Методы, территории и статистические характеристики сохраняются.
+
+## Общая характеристика мониторинга
+
+Разные компоненты наблюдаются по отдельным программам. Совпадение названия территории и года позволяет искать совместные наблюдения, но для анализа связи нужны общие даты, станции, горизонты и методы. Проверенная выдержка о методах даёт рамку применимости, а полнота мониторинга всего озера требует отдельного паспорта сети. [drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p30](../sources/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr.md#page-30) [drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p32](../sources/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr.md#page-32) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p51](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-51) [official-b4e3fcfe0e41e26ea03b:p164](../sources/official-b4e3fcfe0e41e26ea03b.md#page-164)
+
+[Подробная тематическая статья](hydrobiological-monitoring-methods.md).
+
+## Гидрология и водный баланс
+
+Баланс связывает приход и расход воды; концентрации отражают состав проб. Для связывания баланса с выносом нужен расход в том же створе и периоде. Годовая характеристика всего озера не задаёт сезонную экспозицию биоты на конкретном мелководье. [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p10](../sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-10) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p12](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-12)
+
+[Подробная тематическая статья](baikal-water-balance.md).
+
+## Качество воды и нагрузка
+
+Мониторинг воды различает фоновый участок и полигон воздействия. Сводка коммунальных масс имеет другой охват, чем концентрации в контрольном створе. Связать две группы можно через объект сброса, расход и синхронные пробы. Без этих ключей региональное изменение не устанавливает эффект конкретного предприятия. [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p17](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-17)
+
+[Подробная тематическая статья](water-quality-evidence.md).
+
+## Атмосфера и выбросы
+
+Выбросы предприятий и концентрации в городском воздухе характеризуют разные звенья переноса. Сравнение их годовых направлений допустимо как постановка вопроса. Проверка механизма требует состава источников, ветрового режима, отопительного сезона и неизменной сети городских постов. [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p168](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-168) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p166](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-166)
+
+[Подробная тематическая статья](air-pollution.md).
+
+## Донные отложения и химические загрязнители
+
+Для ПХБ территориальная неоднородность и сезонность ограничивают объединение котловин. Пробы воды, фитопланктона и донных отложений следует связывать по станции и времени, сохраняя единицы каждой среды. Накопление в осадке и концентрация в водной пробе не образуют общий числовой ряд. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p287](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-287)
+
+[Подробная тематическая статья](persistent-organic-pollutants.md).
+
+## Гидробиология
+
+Биологический индикатор отражает условия среды и структуру сообщества. Интерпретация совместно с химией требует экспозиции в том же местообитании. Временное совпадение роста численности и снижения загрязнителя остаётся гипотезой без сопоставленных проб и учёта сезонной сукцессии. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p49](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-49) [drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p32](../sources/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr.md#page-32)
+
+[Подробная тематическая статья](epishura-benthos.md).
+
+## Рыбные ресурсы и животный мир
+
+Нагул в озере и нерест в реках связывают рыбные ресурсы с разными пространственными процессами. Сведения о речном стоке следует сопоставлять с конкретным стадом и сезоном нереста. Выпуск молоди, численность, биомасса и промысловое изъятие сохраняются как отдельные величины. [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p42](../sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-42)
+
+[Подробная тематическая статья](baikal-omul.md).
+
+## Нерпа и границы экосистемного вывода
+
+Учёт приплода связан с ледовым периодом и дизайном маршрутного обследования. Сопоставлять его с гидрологией можно при наличии совпадающего календаря и пространственных условий учёта. Изменение приплода не переносится на популяцию целиком без модели выживаемости и возрастной структуры. [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p53](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-53)
+
+[Подробная тематическая статья](baikal-seal.md).
+
+## Климат и метеорологические условия
+
+Региональные температурные аномалии и осадки задают контекст для гидрологии и переноса. Для общего показателя БПТ нужны пространственные веса и согласованные нормы. Отдельный рекорд или аномалия года не устанавливает многолетний климатический тренд. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p182](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-182) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p183](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-183) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p186](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-186) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p187](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-187) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p188](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-188) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p189](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-189) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p190](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-190) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p191](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-191)
+
+[Подробная тематическая статья](climate-bpt.md).
+
+## Антропогенная нагрузка
+
+Посетители, размещённые лица и инфраструктура описывают хозяйственную активность. Экологическая проверка требует локальной нагрузки на водоснабжение, очистку, почвы и отходы в те же сроки. Региональную туристическую статистику нельзя напрямую соотнести с единичной пробой на берегу. [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p280](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-280)
+
+[Подробная тематическая статья](tourism-pressure.md).
+
+## Управление и природоохранные меры
+
+Приёмка операции и измеримый результат на площадке позволяют проследить часть цепочки управления. Следующее звено — изменение окружающей среды — требует повторных замеров вне объекта. Это объясняет, почему проверенные акты и цифры работ ещё оставляют открытым вопрос общей экологической результативности. [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p271](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-271) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p272](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-272)
+
+[Подробная тематическая статья](environmental-outcomes-baikal.md).
+
+## Радиация и самостоятельные программы
+
+Сеть радиационного контроля имеет свой набор пунктов и измеряемых величин. Она дополняет химическое и биологическое наблюдение. Отсутствие превышений в одном контуре не определяет качество воды по органическим загрязнителям или состояние биоценозов. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p191](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-191) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p192](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-192) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p193](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-193)
+
+[Подробная тематическая статья](radiation-monitoring.md).
+
+## Противоречия и неопределённости
+
+Денежные назначения и поступления могут относиться к разным когортам дел. По той же причине совпадение отчётного года у экологического эффекта и мероприятия не гарантирует связи объектов. Для сквозного анализа нужны постоянные идентификаторы проб, участков, проектов и контрольных дел. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p277](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-277) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p274](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-274) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p237](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-237)
+
+[Подробная тематическая статья](environmental-governance-baikal.md).
+
+## Выводы и дальнейшая проверка
+
+Локальные сети недропользователей и государственная опорная сеть дают разные рамки наблюдений. Наиболее обоснованное расширение синтеза — связать их паспорта с поверхностными створами и границами мероприятий. В текущем корпусе междисциплинарные ограничения документируются точнее, чем единый индекс состояния озера. [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p91](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-91)
+
+[Подробная тематическая статья](groundwater-geological-monitoring.md).
+
+[Аудит покрытия](../../docs/SPRINT_10_FINAL_COVERAGE_AUDIT.md) · [Расчёт и ограничения уровенного ряда](../../docs/SPRINT_10_INTEGRATED_SCIENTIFIC_SYNTHESIS.md) · [Критерии завершения](../../docs/LLM_VIKI_COMPLETION_CRITERIA.md).
+
+<!-- HUMAN NOTES -->

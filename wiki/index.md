@@ -36,6 +36,7 @@
 - [Подземные воды и геологические процессы: как устроена сеть мониторинга](syntheses/groundwater-geological-monitoring.md)
 - [Наземные охотничьи ресурсы иркутской части БПТ: оценки, добыча и методы учёта](syntheses/hunting-resources-irkutsk-bpt.md)
 - [Гидробиологический мониторинг: станции, пробы и пределы сопоставления](syntheses/hydrobiological-monitoring-methods.md)
+- [Экологическое состояние Байкала и БПТ в 2015–2025 годах](syntheses/integrated-environmental-state-baikal-2015-2025.md)
 - [Земл епользование БПТ: категории, угодья и границы административного учёта](syntheses/land-use-accounting.md)
 - [Многолетняя экологическая динамика Байкала и БПТ, 2015–2025](syntheses/long-term-environmental-dynamics-baikal.md)
 - [Малое море: станции, планктон и донные сообщества](syntheses/malo-more-communities.md)
@@ -122,6 +123,10 @@
 ## Спринт 9. Проверка природоохранных результатов
 
 [Пообъектный синтез](syntheses/environmental-outcomes-baikal.md) · [Отчёт и данные](../docs/SPRINT_09_ENVIRONMENTAL_OUTCOMES.md).
+
+## Спринт 10. Покрытие и междисциплинарные связи
+
+[Общее состояние](syntheses/integrated-environmental-state-baikal-2015-2025.md) · [Аудит](../docs/SPRINT_10_FINAL_COVERAGE_AUDIT.md) · [Готовность](../docs/LLM_VIKI_COMPLETION_CRITERIA.md).
 <!-- CURATED LINKS END -->
 
 <!-- HUMAN NOTES -->
