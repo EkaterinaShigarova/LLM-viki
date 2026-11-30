@@ -110,6 +110,18 @@
 - [2024: Экологическая экспертиза](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-review.md) — доклад 2024.
 - [2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) — доклад 2023.
 - [2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) — доклад 2024.
+- [2015: Избранные таблицы надзора и природоохранных программ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/environmental-governance-selected.md) — доклад 2015.
+- [2016: Избранные таблицы надзора и природоохранных программ](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/environmental-governance-selected.md) — доклад 2016.
+- [2017: Избранные таблицы надзора и природоохранных программ](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/environmental-governance-selected.md) — доклад 2017.
+- [2018: Избранные таблицы надзора и природоохранных программ](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/environmental-governance-selected.md) — доклад 2018.
+- [2019: Избранные таблицы надзора и природоохранных программ](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/environmental-governance-selected.md) — доклад 2019.
+- [2020: Избранные таблицы надзора и природоохранных программ](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/environmental-governance-selected.md) — доклад 2020.
+- [2021: Избранные таблицы надзора и природоохранных программ](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/environmental-governance-selected.md) — доклад 2021.
+- [2022: Избранные таблицы надзора и природоохранных программ](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/environmental-governance-selected.md) — доклад 2022.
+- [2023: Экологический надзор](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-supervision.md) — доклад 2023.
+- [2024: Экологический надзор](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-supervision.md) — доклад 2024.
+- [2023: Программы и мероприятия по охране Байкала](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-measures.md) — доклад 2023.
+- [2024: Программы и мероприятия по охране Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-measures.md) — доклад 2024.
 
 ## Байкальский заповедник и охранная зона
 

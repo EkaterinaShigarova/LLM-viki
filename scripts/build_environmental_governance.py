@@ -149,7 +149,7 @@ def render_funding(records, folder):
                   "236 (2018), 243 (2019), 256 (2020). Экологический эффект требует отдельных измерений.")
     ax.set_axisbelow(True)
     ax.grid(axis="y", alpha=0.22)
-    ax.legend(loc="lower right")
+    ax.legend(loc="upper left")
     folder.mkdir(parents=True, exist_ok=True)
     fig.savefig(folder / "federal-program-funding.png", dpi=140)
     plt.close(fig)

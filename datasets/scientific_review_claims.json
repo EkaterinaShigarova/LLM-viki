@@ -25947,6 +25947,565 @@
       "issue_ids": [
         "riparian-cover-buryatia-2024"
       ]
+    },
+    {
+      "id": "sprint08-regimes",
+      "article": "syntheses/environmental-governance-baikal.md",
+      "article_excerpt": "В федеральной сводке используются итоги территориальных органов Росприроднадзора для БПТ. Региональный надзор ведут органы субъектов; у охотничьего и радиационного контроля отдельные формы. В 2019 году Росприроднадзор реорганизовал территориальные управления. Авторы выпуска за 2023 год связывают сокращение проверок с ограничениями постановления Правительства РФ №336. Состав объектов и событий надзора не является постоянной выборкой.",
+      "claim_type": "methodological",
+      "decision": "method_limit",
+      "observation_period": "2015–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 287,
+          "quote": "Общее количество проверок"
+        },
+        {
+          "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+          "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+          "report_year": 2019,
+          "page": 276,
+          "quote": "реорганизация"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 284,
+          "quote": "№ 336"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 241,
+          "quote": "1100"
+        }
+      ],
+      "issue_ids": [
+        "oversight-cohorts"
+      ]
+    },
+    {
+      "id": "sprint08-rates",
+      "article": "syntheses/environmental-governance-baikal.md",
+      "article_excerpt": "Федеральная отчётность за 2022–2024 годы даёт 98, 35 и 96 проверок. В 2023 и 2024 доля проверок с правонарушениями в отчётной форме составляет 17/35 = 48,57% и 78/96 = 81,25%. Отношение общего числа нарушений к проверкам за те же годы — 55/35 = 1,57 и 422/96 = 4,40. Данные показывают изменение результатов среди обследованных объектов; сведений о сопоставимой выборке всей БПТ нет.",
+      "claim_type": "calculation",
+      "decision": "qualified",
+      "observation_period": "2015–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 270,
+          "quote": "Общее количество проверок"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 280,
+          "quote": "выявлены правонарушения"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 237,
+          "quote": "422"
+        }
+      ],
+      "issue_ids": [
+        "oversight-cohorts"
+      ]
+    },
+    {
+      "id": "sprint08-payments",
+      "article": "syntheses/environmental-governance-baikal.md",
+      "article_excerpt": "В 2021 году в федеральной форме уплачено 4760 тыс. руб. штрафов при наложенных 4561 тыс. руб. Сноска 2019 года в другой годовой форме прямо включает штрафы, предъявленные в прошлые периоды. Отношение платежей к назначениям календарного года характеризует два отчётных потока. Для доли взыскания и доли исполненных предписаний нужны связанные назначения, оплаты и статусы исполнения по делам.",
+      "claim_type": "source_statement",
+      "decision": "qualified",
+      "observation_period": "2015–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+          "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+          "report_year": 2019,
+          "page": 277,
+          "quote": "прошлые периоды"
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "report_year": 2021,
+          "page": 274,
+          "quote": "4 760"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 237,
+          "quote": "16767,768"
+        }
+      ],
+      "issue_ids": [
+        "oversight-cohorts"
+      ]
+    },
+    {
+      "id": "sprint08-regional",
+      "article": "syntheses/environmental-governance-baikal.md",
+      "article_excerpt": "Региональная форма 2024 года указывает 166 проверок по воздуху в колонке «Всего» и 1, 65, 0 в территориальных. Таблица по объектам животного мира указывает ноль проверок во «Всего» при 1100 и 1101 в ведомственных ячейках. Оба расхождения сохранены. В 2023 году бурятский итог 1567 контрольных мероприятий включал 1332 охотничьих рейда, что отделяет его от сводного числа проверок 2024 года.",
+      "claim_type": "source_statement",
+      "decision": "source_unresolved",
+      "observation_period": "2015–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 280,
+          "quote": "1332"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 241,
+          "quote": "1100"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 246,
+          "quote": "389 проверок"
+        }
+      ],
+      "issue_ids": [
+        "regional-supervision-totals"
+      ]
+    },
+    {
+      "id": "sprint08-funding",
+      "article": "syntheses/environmental-governance-baikal.md",
+      "article_excerpt": "Федеральную целевую программу 2012–2020 можно сопоставить по номинальным назначениям и кассовым либо фактическим расходам из федерального бюджета за 2015–2020 годы. «Освоено с начала года» выделено отдельной колонкой, а в федеральной строке 2019 года она пуста. В 2021 году бюджет уже разложен по целям другого федерального проекта. Соединять эти два уровня агрегации в один денежный ряд нельзя.",
+      "claim_type": "methodological",
+      "decision": "qualified",
+      "observation_period": "2015–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 265,
+          "quote": "2903,49"
+        },
+        {
+          "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+          "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+          "report_year": 2019,
+          "page": 243,
+          "quote": "2329,14"
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 256,
+          "quote": "3 202,6"
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "report_year": 2021,
+          "page": 258,
+          "quote": "446 009,5"
+        }
+      ],
+      "issue_ids": [
+        "program-outcomes"
+      ]
+    },
+    {
+      "id": "sprint08-irkkos",
+      "article": "syntheses/environmental-governance-baikal.md",
+      "article_excerpt": "Правобережные КОС Иркутска прослеживаются как проект с несколькими этапами: ввод этапов 4–5 в 2020, ввод 7–9 в 2023, завершение строительства этапа 10 в декабре 2024 и сообщение о вводе в январе 2025. Изменение статуса работы подтверждается датированными сообщениями. Для проверки снижения загрязнения нужны данные эксплуатации, расхода и качества стока.",
+      "claim_type": "source_statement",
+      "decision": "confirmed",
+      "observation_period": "2015–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 255,
+          "quote": "введены в эксплуатацию"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 268,
+          "quote": "220 тыс."
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 230,
+          "quote": "10 этап"
+        }
+      ],
+      "issue_ids": [
+        "kos-capacity-unit"
+      ]
+    },
+    {
+      "id": "sprint08-stocking",
+      "article": "syntheses/environmental-governance-baikal.md",
+      "article_excerpt": "В материалах о выпуске водных биоресурсов за 2023 год даны 555,346 в табличном факте без единицы, 450,5 млн шт. в тексте и 647,3 млн шт. личинок омуля и молоди осетра в выводах. Выпуск 2024 года повторяет 647,3 для 2023 и содержит 314,078 млн шт. табличного факта и 405,5 млн шт. в ретроспективе для 2024. Без разделения видов, стадий и программ суммировать и заменять эти показатели нельзя.",
+      "claim_type": "source_statement",
+      "decision": "source_unresolved",
+      "observation_period": "2015–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 260,
+          "quote": "555,346"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 261,
+          "quote": "450,5"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 268,
+          "quote": "647,3"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 229,
+          "quote": "405,5"
+        }
+      ],
+      "issue_ids": [
+        "program-fish-release"
+      ]
+    },
+    {
+      "id": "sprint08-monitor",
+      "article": "syntheses/environmental-governance-baikal.md",
+      "article_excerpt": "Отчётный охват государственным мониторингом составил 92% в 2022 и 100% в 2023–2024 годах. Приказ Минприроды №261, на который ссылаются авторы, относится к методике программного индикатора G7. Доклад 2024 отдельно указывает необходимость совершенствовать методику охвата. Доля территории в программе не устанавливает частоту проб, полноту параметров или улучшение состояния среды.",
+      "claim_type": "methodological",
+      "decision": "method_limit",
+      "observation_period": "2015–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 256,
+          "quote": "92 %"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 262,
+          "quote": "методика расчета"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 268,
+          "quote": "100 %"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 228,
+          "quote": "совершенствование методики"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 229,
+          "quote": "167260"
+        }
+      ],
+      "issue_ids": [
+        "program-outcomes"
+      ]
+    },
+    {
+      "id": "sprint08-land",
+      "article": "syntheses/environmental-governance-baikal.md",
+      "article_excerpt": "Доклад за 2024 год сообщает суммарные 214,13 га ликвидированных свалок и объектов накопленного вреда за 2019–2024 годы. Поимённые работы 2022–2023 повторно включены в ретроспективу. Тот же итог 214,13 приведён в докладе 2023 с формулировкой «с 2020 г.». Площади отдельных мероприятий и отчётную совокупную площадь следует хранить раздельно до сверки реестра участков.",
+      "claim_type": "source_statement",
+      "decision": "qualified",
+      "observation_period": "2015–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 256,
+          "quote": "28,9 га"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 268,
+          "quote": "214,13"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 229,
+          "quote": "214,13"
+        }
+      ],
+      "issue_ids": [
+        "waste-parcels"
+      ]
+    },
+    {
+      "id": "sprint08-coverage-gap",
+      "article": "syntheses/environmental-governance-baikal.md",
+      "article_excerpt": "Национальный обзор 2025 года включает гидрохимию, донные отложения, биологические наблюдения, притоки и токсиканты в Байкальском разделе. В нём нет сводных форм надзора и программных бюджетов регионального доклада. Поэтому ведомственный ряд здесь заканчивается 2024 годом.",
+      "claim_type": "methodological",
+      "decision": "method_limit",
+      "observation_period": "2025",
+      "territory": "БПТ",
+      "reason": "Проверены оглавление и границы байкальского раздела PDF156–174.",
+      "evidence": [
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "report_year": 2025,
+          "page": 156,
+          "quote": "4.2. Озеро Байкал"
+        }
+      ],
+      "issue_ids": []
+    },
+    {
+      "id": "sprint08-waste-areas",
+      "article": "syntheses/waste-and-pollution.md",
+      "article_excerpt": "Отчёты дают разные контуры ликвидации свалок. В 2023 году федеральный проект указал 17 мест размещения отходов на 26,28 га в ЦЭЗ, включая семь мест в Иркутской области. В 2024 году областной бюджет Иркутской области профинансировал ликвидацию 45 свалок на 7,7 га и с накопленным объёмом 30,5 тыс. м³. Эти числа не образуют ряд одного и того же набора площадок. Годовой доклад 2024 повторно перечисляет Талое и 17 мест как работы 2023 года.",
+      "claim_type": "source_statement",
+      "decision": "qualified",
+      "observation_period": "2023–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 260,
+          "quote": "26,28"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 264,
+          "quote": "30 050,0"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 229,
+          "quote": "214,13"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 230,
+          "quote": "30,5"
+        }
+      ],
+      "issue_ids": [
+        "waste-parcels"
+      ]
+    },
+    {
+      "id": "sprint08-waste-bcbk",
+      "article": "syntheses/waste-and-pollution.md",
+      "article_excerpt": "По «Бабхинскому» полигону и цеху очистных сооружений БЦБК в 2023 году сообщено о начале работ по контрактам. В 2024 году названы расчистка, временные дороги, инфраструктура и монтаж оборудования очистки, демонтаж части сооружений. Эти сообщения подтверждают стадии работ. Для вывода об устранении воздействия требуются приёмка, остаточные объёмы, замеры почв и вод.",
+      "claim_type": "source_statement",
+      "decision": "confirmed",
+      "observation_period": "2023–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 260,
+          "quote": "«Бабхинский»"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 230,
+          "quote": "монтаж технологического оборудования"
+        }
+      ],
+      "issue_ids": [
+        "program-outcomes"
+      ]
+    },
+    {
+      "id": "sprint08-kos-stage",
+      "article": "syntheses/municipal-wastewater.md",
+      "article_excerpt": "На 01.01.2024 готовность десятого этапа правобережных КОС Иркутска составляла 26,77%. Доклад за 2024 сообщает о завершении этапа 01.12.2024 и вводе в январе 2025. Для КОС Хилка, Жипхегена и Тарбагатая названы будущие даты ввода 2025 года. Там опубликованы план и стадии подготовки, поэтому для этих трёх объектов требуются разрешения на ввод и данные работы под нагрузкой.",
+      "claim_type": "source_statement",
+      "decision": "qualified",
+      "observation_period": "2023–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 266,
+          "quote": "26,77"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 230,
+          "quote": "10 этап"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 231,
+          "quote": "15.07.2025"
+        }
+      ],
+      "issue_ids": [
+        "program-outcomes"
+      ]
+    },
+    {
+      "id": "sprint08-kos-units",
+      "article": "syntheses/municipal-wastewater.md",
+      "article_excerpt": "Региональный отчёт об иркутских КОС за 2023 год публикует 117 159 при плане 197 459 тыс. м³/сут по показателю сокращения сбросов. В выводах производительность этапов 7–9 обозначена как 220 тыс. м³/сутки. Показатель соглашения и проектная мощность разнесены. До проверки единицы, базы и формулы первая пара не используется для оценки фактического объёма стока.",
+      "claim_type": "source_statement",
+      "decision": "source_unresolved",
+      "observation_period": "2023–2025",
+      "territory": "Байкальская природная территория; охват указан в подразделах",
+      "reason": "Сверены исходные абзацы и таблицы; расчёты и ограничения раскрыты в отчёте спринта 8.",
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 266,
+          "quote": "117 159"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 268,
+          "quote": "220 тыс."
+        }
+      ],
+      "issue_ids": [
+        "kos-capacity-unit"
+      ]
+    },
+    {
+      "id": "sprint08-regional-composition",
+      "article": "syntheses/environmental-governance-baikal.md",
+      "article_excerpt": "В 2019 году из 4425 региональных проверок 4032 относились к охране и использованию объектов животного мира, то есть 91,12% (4032/4425). Региональный абзац 2020 повторяет итог 4425, а показатели 274 нарушений и 8654 тыс. руб. наложенных штрафов совпадают с федеральной сводкой за 2020 год. Самостоятельная форма регионального итога 2020 не установлена. Значения сохранены с оговоркой.",
+      "claim_type": "calculation",
+      "decision": "qualified",
+      "observation_period": "2019–2020",
+      "territory": "БПТ",
+      "reason": "Разделены федеральные и региональные сводки и описан состав региональной строки 2019; 4032 / 4425 × 100.",
+      "evidence": [
+        {
+          "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+          "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+          "report_year": 2019,
+          "page": 283,
+          "quote": "4425"
+        },
+        {
+          "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+          "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+          "report_year": 2019,
+          "page": 284,
+          "quote": "4032"
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 286,
+          "quote": "8 654"
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 291,
+          "quote": "4 425"
+        }
+      ],
+      "issue_ids": [
+        "regional-2020-overlap"
+      ]
     }
   ]
 }

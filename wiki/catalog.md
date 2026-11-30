@@ -1361,6 +1361,44 @@
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p271](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-271) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p272](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-272) · доклад 2023.
 
+<a id="environmental-governance"></a>
+### Экологическое управление и исполнение
+
+- [Экологическое управление и государственный надзор на Байкале](syntheses/environmental-governance-baikal.md)
+
+Обеспеченность: Ранее подготовленный обзор с источниками. Требуются связанные реестры предписаний, санкций, объектов и экологических результатов.
+
+Статус проверки: Содержательная сверка с источниками (автоматизированная). Научная рецензия требуется.
+
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p287](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-287) · доклад 2015.
+[drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p276](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-276) · доклад 2019.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p284](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-284) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p241](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-241) · доклад 2024.
+[drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p270](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-270) · доклад 2022.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p280](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-280) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p237](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-237) · доклад 2024.
+[drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p277](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-277) · доклад 2019.
+[drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p274](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-274) · доклад 2021.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p246](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-246) · доклад 2024.
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p265](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-265) · доклад 2015.
+[drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p243](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-243) · доклад 2019.
+[drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p256](sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-256) · доклад 2020.
+[drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p258](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-258) · доклад 2021.
+[drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p255](sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-255) · доклад 2020.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p268](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-268) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p230](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-230) · доклад 2024.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p260](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-260) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p261](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-261) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p229](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-229) · доклад 2024.
+[drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p256](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-256) · доклад 2022.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p262](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-262) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p228](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-228) · доклад 2024.
+[official-b4e3fcfe0e41e26ea03b:p156](sources/official-b4e3fcfe0e41e26ea03b.md#page-156) · доклад 2025.
+[drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p283](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-283) · доклад 2019.
+[drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p284](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-284) · доклад 2019.
+[drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p286](sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-286) · доклад 2020.
+[drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p291](sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-291) · доклад 2020.
+
 ## Ограничения
 
 Пробелы в каталогах не означают отсутствие явления или доклада. Найденная страница и опубликованная аналитическая статья имеют разные статусы. Научная экспертиза причинных объяснений и массовая валидация таблиц остаются отдельными задачами.

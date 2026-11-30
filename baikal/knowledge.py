@@ -110,9 +110,11 @@ def build(root=ROOT):
         for n in group:lines += [f"- [{n['title']}]({Path(n['path']).name}) — физические PDF-страницы {', '.join(map(str,n['pages']))}."]
         lines += ['', '## Обнаруженные заголовки и открытые пробелы','',
                   'Это машинно найденные заголовки, не гарантированное оглавление. Границы и полноту нужно проверить по документу.','']
-        ss=sorted([x for x in inventory['sections'] if x['source_id']==s['id']
-                   and not DATE_AS_HEADING.fullmatch(x['section'])],key=lambda x:x['start_page'])
         reviewed={(r['number'],r['start_page']):n for n in group if (r:=n.get('reviewed_section'))}
+        ss=sorted([x for x in inventory['sections'] if x['source_id']==s['id']
+                   and not DATE_AS_HEADING.fullmatch(x['section'])
+                   and not any(number==x['section'] and start<x['start_page']<=n['reviewed_section']['end_page']
+                               for (number,start),n in reviewed.items())],key=lambda x:x['start_page'])
         for i,sec in enumerate(ss):
             end=max(sec['start_page'],ss[i+1]['start_page']-1) if i+1<len(ss) else s['pages']
             ranges=s.get('wiki_page_ranges')

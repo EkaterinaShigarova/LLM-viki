@@ -24,6 +24,7 @@
 - [Донные отложения Байкала: сеть мониторинга, ПАУ и литотипы](syntheses/bottom-sediment-monitoring.md)
 - [Климатические условия и метеорологические экстремумы БПТ: территории, сезоны и проверяемость](syntheses/climate-bpt.md)
 - [Выбросы теплоэнергетики: что подтверждает ретроспективный ряд](syntheses/emissions-and-comparability.md)
+- [Экологическое управление и государственный надзор на Байкале](syntheses/environmental-governance-baikal.md)
 - [Экологическая экспертиза на Байкальской природной территории](syntheses/environmental-impact-review.md)
 - [Экологические проблемы Байкала: связанная картина и пределы знаний](syntheses/environmental-problems.md)
 - [Эпишура и донные беспозвоночные: биологические показатели качества среды](syntheses/epishura-benthos.md)
@@ -112,6 +113,10 @@
 ## Спринт 7. Экологическая экспертиза и мониторинг
 
 [Аудит исходного состояния](../docs/SPRINT_07_BASELINE_AUDIT.md) · [Исследование и источники](../docs/SPRINT_07_RESEARCH.md) · [Экологическая экспертиза](syntheses/environmental-impact-review.md).
+
+## Спринт 8. Экологическое управление и охрана Байкала
+
+[Многолетний синтез](syntheses/environmental-governance-baikal.md) · [Отчёт, данные и график](../docs/SPRINT_08_ENVIRONMENTAL_GOVERNANCE.md).
 <!-- CURATED LINKS END -->
 
 <!-- HUMAN NOTES -->

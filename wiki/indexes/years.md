@@ -11,6 +11,7 @@
 - [2015: уровень, водный баланс и весенние ледовые явления](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/hydrology.md) — доклад 2015.
 - [2015: байкальский омуль — структура, нерест, скат и запасы](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/baikal-omul.md) — доклад 2015.
 - [2015: земли — категории, угодья, собственность и ограничения границ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/land-categories-agricultural.md) — доклад 2015.
+- [2015: Избранные таблицы надзора и природоохранных программ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/environmental-governance-selected.md) — доклад 2015.
 
 ## 2016
 
@@ -19,6 +20,7 @@
 - [2016: уровень, водный баланс и весенние ледовые явления](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/hydrology.md) — доклад 2016.
 - [2016: ледовая гидробиологическая съёмка и сезонный фитопланктон у Байкальска](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/under-ice-phytoplankton.md) — доклад 2016.
 - [2016: искусственное воспроизводство — заказы, личинки и выпуск осетра](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/fish-artificial-reproduction.md) — доклад 2016.
+- [2016: Избранные таблицы надзора и природоохранных программ](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/environmental-governance-selected.md) — доклад 2016.
 
 ## 2017
 
@@ -30,6 +32,7 @@
 - [2017: Северный Байкал — методы, сообщества и несогласованные записи](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/north-baikal-hydrobiology.md) — доклад 2017.
 - [2017: Селенгинское мелководье — полный подраздел и противоречие бентоса](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/selenga-shallows-hydrobiology.md) — доклад 2017.
 - [2017: все гидробиологические выводы и их территориальные границы](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/hydrobiology-conclusions.md) — доклад 2017.
+- [2017: Избранные таблицы надзора и природоохранных программ](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/environmental-governance-selected.md) — доклад 2017.
 
 ## 2018
 
@@ -42,6 +45,7 @@
 - [2018: атмосферная сеть и ЦЭЗ — интервалы, категории и сравнения с 2017](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/air-central-zone.md) — доклад 2018.
 - [2018: воздух БЭЗ — семь АСК-А, городские примеси и неопределённый интервал максимумов](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/air-buffer-zone.md) — доклад 2018.
 - [2018: воздух ЭЗАВ и три общих вывода — пять городов и пределы нормативных сравнений](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/air-influence-zone-conclusions.md) — доклад 2018.
+- [2018: Избранные таблицы надзора и природоохранных программ](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/environmental-governance-selected.md) — доклад 2018.
 
 ## 2019
 
@@ -57,6 +61,7 @@
 - [2019: все районные гидробиологические выводы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/hydrobiology-conclusions.md) — доклад 2019.
 - [2019: атмосферная сеть и ЦЭЗ — средние, максимумы и нормативы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/air-central-zone.md) — доклад 2019.
 - [2019: воздух БЭЗ и ЭЗАВ — станции, месячные случаи и выводы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/air-buffer-influence-zones.md) — доклад 2019.
+- [2019: Избранные таблицы надзора и природоохранных программ](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/environmental-governance-selected.md) — доклад 2019.
 
 ## 2020
 
@@ -70,6 +75,7 @@
 - [Малое море 2020: три станции и первое исследование зоопланктона](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/malo-more-hydrobiology.md) — доклад 2020.
 - [2020: все районные гидробиологические выводы](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/hydrobiology-conclusions.md) — доклад 2020.
 - [2020: атмосферный воздух БПТ — полный раздел, сеть, нормативы и сопоставимость с 2018](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/air-monitoring.md) — доклад 2020.
+- [2020: Избранные таблицы надзора и природоохранных программ](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/environmental-governance-selected.md) — доклад 2020.
 
 ## 2021
 
@@ -84,6 +90,7 @@
 - [2021: Селенгинское мелководье — сентябрьские сообщества и отсутствие бентосной съёмки в своде](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/selenga-shallows-hydrobiology.md) — доклад 2021.
 - [2021: Малое море — два сезона, первая бентосная съёмка и несогласованный масштаб](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/malo-more-hydrobiology.md) — доклад 2021.
 - [2021: пять гидробиологических выводов и пределы общего заключения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/hydrobiology-conclusions.md) — доклад 2021.
+- [2021: Избранные таблицы надзора и природоохранных программ](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/environmental-governance-selected.md) — доклад 2021.
 
 ## 2022
 
@@ -98,6 +105,7 @@
 - [2022: Селенгинское мелководье — сообщества, методы и противоречие единиц](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/selenga-shallows-hydrobiology.md) — доклад 2022.
 - [2022: КОС Байкальска — методы, вся таблица и биологические сообщества](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/kos-hydrobiology.md) — доклад 2022.
 - [2022: общие гидробиологические выводы — сверка с четырьмя районами](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hydrobiology-conclusions.md) — доклад 2022.
+- [2022: Избранные таблицы надзора и природоохранных программ](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/environmental-governance-selected.md) — доклад 2022.
 
 ## 2023
 
@@ -136,6 +144,8 @@
 - [2023: Общая оценка антропогенного воздействия](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md) — доклад 2023.
 - [2023: Экологическая экспертиза](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-review.md) — доклад 2023.
 - [2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) — доклад 2023.
+- [2023: Экологический надзор](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-supervision.md) — доклад 2023.
+- [2023: Программы и мероприятия по охране Байкала](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-measures.md) — доклад 2023.
 
 ## 2024
 
@@ -161,6 +171,8 @@
 - [Воздух БЭЗ: станции, эпизоды загрязнения и выбросы](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/air-buffer-zone.md) — доклад 2024.
 - [2024: Экологическая экспертиза](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-review.md) — доклад 2024.
 - [2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) — доклад 2024.
+- [2024: Экологический надзор](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-supervision.md) — доклад 2024.
+- [2024: Программы и мероприятия по охране Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-measures.md) — доклад 2024.
 
 ## 2025
 

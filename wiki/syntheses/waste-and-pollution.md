@@ -34,4 +34,12 @@
 
 [Сводный разбор главы](anthropogenic-pressure-baikal.md).
 
+## Ликвидация отходов и накопленного вреда в 2023–2024 годах
+
+Отчёты дают разные контуры ликвидации свалок. В 2023 году федеральный проект указал 17 мест размещения отходов на 26,28 га в ЦЭЗ, включая семь мест в Иркутской области. В 2024 году областной бюджет Иркутской области профинансировал ликвидацию 45 свалок на 7,7 га и с накопленным объёмом 30,5 тыс. м³. Эти числа не образуют ряд одного и того же набора площадок. Годовой доклад 2024 повторно перечисляет Талое и 17 мест как работы 2023 года. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p260](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-260) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p264](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-264) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p229](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-229) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p230](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-230)
+
+По «Бабхинскому» полигону и цеху очистных сооружений БЦБК в 2023 году сообщено о начале работ по контрактам. В 2024 году названы расчистка, временные дороги, инфраструктура и монтаж оборудования очистки, демонтаж части сооружений. Эти сообщения подтверждают стадии работ. Для вывода об устранении воздействия требуются приёмка, остаточные объёмы, замеры почв и вод. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p260](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-260) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p230](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-230)
+
+[Многолетнее сопоставление исполнения мероприятий](environmental-governance-baikal.md).
+
 <!-- HUMAN NOTES -->

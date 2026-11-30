@@ -72,4 +72,12 @@
 
 [Сводный разбор главы](anthropogenic-pressure-baikal.md).
 
+## Финансирование, завершение строительства и эксплуатация
+
+На 01.01.2024 готовность десятого этапа правобережных КОС Иркутска составляла 26,77%. Доклад за 2024 сообщает о завершении этапа 01.12.2024 и вводе в январе 2025. Для КОС Хилка, Жипхегена и Тарбагатая названы будущие даты ввода 2025 года. Там опубликованы план и стадии подготовки, поэтому для этих трёх объектов требуются разрешения на ввод и данные работы под нагрузкой. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p266](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-266) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p230](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-230) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p231](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-231)
+
+Региональный отчёт об иркутских КОС за 2023 год публикует 117 159 при плане 197 459 тыс. м³/сут по показателю сокращения сбросов. В выводах производительность этапов 7–9 обозначена как 220 тыс. м³/сутки. Показатель соглашения и проектная мощность разнесены. До проверки единицы, базы и формулы первая пара не используется для оценки фактического объёма стока. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p266](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-266) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p268](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-268)
+
+[Многолетнее сопоставление исполнения мероприятий](environmental-governance-baikal.md).
+
 <!-- HUMAN NOTES -->

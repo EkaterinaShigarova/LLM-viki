@@ -8234,6 +8234,733 @@
         "Водоохранная зона",
         "Гидрохимические превышения"
       ]
+    },
+    {
+      "path": "notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/environmental-governance-selected.md",
+      "sha256": "db51b115f076f3ce527573c495fc0f867f4c4d0be9f94a9c83e3c5fee1953abc",
+      "title": "2015: Избранные таблицы надзора и природоохранных программ",
+      "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+      "source_sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+      "report_year": 2015,
+      "pages": [
+        261,
+        265,
+        287,
+        291,
+        292
+      ],
+      "section": "2.2 и 2.5 Избранные таблицы надзора и природоохранных программ",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 261,
+          "quote": "Саратовка"
+        },
+        {
+          "page": 265,
+          "quote": "2903,49"
+        },
+        {
+          "page": 287,
+          "quote": "Общее количество проверок"
+        },
+        {
+          "page": 291,
+          "quote": "767"
+        },
+        {
+          "page": 292,
+          "quote": "3697,5"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ],
+      "themes": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ]
+    },
+    {
+      "path": "notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/environmental-governance-selected.md",
+      "sha256": "28e07d849f8bbbe45ba15b5e22a74de79cf0b6f3663d6f4aa1b1568d40f0f676",
+      "title": "2016: Избранные таблицы надзора и природоохранных программ",
+      "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+      "source_sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+      "report_year": 2016,
+      "pages": [
+        260,
+        263,
+        290,
+        294
+      ],
+      "section": "2.2 и 2.5 Избранные таблицы надзора и природоохранных программ",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 260,
+          "quote": "1801"
+        },
+        {
+          "page": 263,
+          "quote": "1877,20"
+        },
+        {
+          "page": 290,
+          "quote": "Общее количество проверок"
+        },
+        {
+          "page": 294,
+          "quote": "591"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ],
+      "themes": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ]
+    },
+    {
+      "path": "notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/environmental-governance-selected.md",
+      "sha256": "c23bf068636d315146ed2636cbab54d03384307ec8d3fc93a46a4fddabb1dbff",
+      "title": "2017: Избранные таблицы надзора и природоохранных программ",
+      "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
+      "source_sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+      "report_year": 2017,
+      "pages": [
+        241,
+        243,
+        271,
+        272,
+        277
+      ],
+      "section": "2.2 и 2.5 Избранные таблицы надзора и природоохранных программ",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "профинансировано"
+        },
+        {
+          "page": 243,
+          "quote": "2160,64"
+        },
+        {
+          "page": 271,
+          "quote": "565"
+        },
+        {
+          "page": 272,
+          "quote": "651"
+        },
+        {
+          "page": 277,
+          "quote": "927"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ],
+      "themes": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ]
+    },
+    {
+      "path": "notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/environmental-governance-selected.md",
+      "sha256": "81cc43fdc9729bc8376448e22b636defa99a54f92e2c3849fd7686613783bc30",
+      "title": "2018: Избранные таблицы надзора и природоохранных программ",
+      "source_id": "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ",
+      "source_sha256": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
+      "report_year": 2018,
+      "pages": [
+        235,
+        236,
+        265,
+        266,
+        272
+      ],
+      "section": "2.2 и 2.5 Избранные таблицы надзора и природоохранных программ",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 235,
+          "quote": "2.2. Программы"
+        },
+        {
+          "page": 236,
+          "quote": "2839,24"
+        },
+        {
+          "page": 265,
+          "quote": "Количество проверок"
+        },
+        {
+          "page": 266,
+          "quote": "3040"
+        },
+        {
+          "page": 272,
+          "quote": "667"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ],
+      "themes": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ]
+    },
+    {
+      "path": "notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/environmental-governance-selected.md",
+      "sha256": "9a1b7c2eded2f30ea553cb5a87c326bdc712667a80897103986ad7d97a6f285c",
+      "title": "2019: Избранные таблицы надзора и природоохранных программ",
+      "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+      "source_sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+      "report_year": 2019,
+      "pages": [
+        242,
+        243,
+        276,
+        277,
+        283,
+        284
+      ],
+      "section": "2.2 и 2.5 Избранные таблицы надзора и природоохранных программ",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "мероприятия исключены"
+        },
+        {
+          "page": 243,
+          "quote": "2329,14"
+        },
+        {
+          "page": 276,
+          "quote": "реорганизация"
+        },
+        {
+          "page": 277,
+          "quote": "прошлые периоды"
+        },
+        {
+          "page": 283,
+          "quote": "4425"
+        },
+        {
+          "page": 284,
+          "quote": "4032"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ],
+      "themes": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ]
+    },
+    {
+      "path": "notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/environmental-governance-selected.md",
+      "sha256": "b785193541624dd5c281932c2d8587cc647e1e38c1829e849209af1bf1d03370",
+      "title": "2020: Избранные таблицы надзора и природоохранных программ",
+      "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+      "source_sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+      "report_year": 2020,
+      "pages": [
+        255,
+        256,
+        285,
+        286,
+        291
+      ],
+      "section": "2.2 и 2.5 Избранные таблицы надзора и природоохранных программ",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 255,
+          "quote": "введены в эксплуатацию"
+        },
+        {
+          "page": 256,
+          "quote": "3 202,6"
+        },
+        {
+          "page": 285,
+          "quote": "Экологический надзор"
+        },
+        {
+          "page": 286,
+          "quote": "1 472"
+        },
+        {
+          "page": 291,
+          "quote": "4 425"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ],
+      "themes": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ]
+    },
+    {
+      "path": "notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/environmental-governance-selected.md",
+      "sha256": "bd5528f54e7c59c84e32dde8d16375e93377a37b3b7d035f92c98d725380f88f",
+      "title": "2021: Избранные таблицы надзора и природоохранных программ",
+      "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+      "source_sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+      "report_year": 2021,
+      "pages": [
+        257,
+        258,
+        273,
+        274,
+        279
+      ],
+      "section": "2.2 и 2.5 Избранные таблицы надзора и природоохранных программ",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 257,
+          "quote": "40 тыс."
+        },
+        {
+          "page": 258,
+          "quote": "446 009,5"
+        },
+        {
+          "page": 273,
+          "quote": "Экологический надзор"
+        },
+        {
+          "page": 274,
+          "quote": "4 760"
+        },
+        {
+          "page": 279,
+          "quote": "515"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ],
+      "themes": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ]
+    },
+    {
+      "path": "notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/environmental-governance-selected.md",
+      "sha256": "cd9964449aeeead39534f3c6612faf905e7fd5cf9ba4f731660b73c214379a69",
+      "title": "2022: Избранные таблицы надзора и природоохранных программ",
+      "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+      "source_sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+      "report_year": 2022,
+      "pages": [
+        256,
+        269,
+        270,
+        275,
+        278
+      ],
+      "section": "2.2 и 2.5 Избранные таблицы надзора и природоохранных программ",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 256,
+          "quote": "247 560"
+        },
+        {
+          "page": 269,
+          "quote": "Экологический надзор"
+        },
+        {
+          "page": 270,
+          "quote": "Общее количество проверок"
+        },
+        {
+          "page": 275,
+          "quote": "1 415"
+        },
+        {
+          "page": 278,
+          "quote": "987,5"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ],
+      "themes": [
+        "Государственный экологический надзор",
+        "Выполнение природоохранных мероприятий"
+      ]
+    },
+    {
+      "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-supervision.md",
+      "sha256": "283ff29d8ab10bed202760ef7d2263cf9e43c30b7bace8efb0624d38d9e71ecf",
+      "title": "2023: Экологический надзор",
+      "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+      "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+      "report_year": 2023,
+      "pages": [
+        279,
+        280,
+        281,
+        282,
+        283,
+        284
+      ],
+      "section": "2.5 Экологический надзор",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 279,
+          "quote": "35 проверок"
+        },
+        {
+          "page": 280,
+          "quote": "выявлены правонарушения"
+        },
+        {
+          "page": 281,
+          "quote": "901"
+        },
+        {
+          "page": 282,
+          "quote": "радиационной аварии"
+        },
+        {
+          "page": 283,
+          "quote": "дозы облучения"
+        },
+        {
+          "page": 284,
+          "quote": "№ 336"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Экологический надзор"
+      ],
+      "themes": [
+        "Экологический надзор"
+      ],
+      "reviewed_section": {
+        "number": "2.5",
+        "start_page": 279,
+        "end_page": 284,
+        "start_marker": "заголовок §2.5 ниже выводов мониторинга",
+        "end_marker": "блок выводов, до §2.6"
+      }
+    },
+    {
+      "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-supervision.md",
+      "sha256": "1c9cdec1df951da4f2ea5a2ab34de45fa554321b1c1217373323a576b138d943",
+      "title": "2024: Экологический надзор",
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "report_year": 2024,
+      "pages": [
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246
+      ],
+      "section": "2.5 Экологический надзор",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 236,
+          "quote": "Экологический надзор"
+        },
+        {
+          "page": 237,
+          "quote": "16767,768"
+        },
+        {
+          "page": 238,
+          "quote": "Федеральный государственный геологический"
+        },
+        {
+          "page": 239,
+          "quote": "в области обращения с животными"
+        },
+        {
+          "page": 240,
+          "quote": "охраны и использования ООПТ"
+        },
+        {
+          "page": 241,
+          "quote": "1100"
+        },
+        {
+          "page": 242,
+          "quote": "527"
+        },
+        {
+          "page": 243,
+          "quote": "Возмещено ущерба"
+        },
+        {
+          "page": 244,
+          "quote": "радиационной аварии"
+        },
+        {
+          "page": 245,
+          "quote": "За отчетный период"
+        },
+        {
+          "page": 246,
+          "quote": "389 проверок"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Экологический надзор"
+      ],
+      "themes": [
+        "Экологический надзор"
+      ],
+      "reviewed_section": {
+        "number": "2.5",
+        "start_page": 236,
+        "end_page": 246,
+        "start_marker": "заголовок §2.5 ниже выводов мониторинга",
+        "end_marker": "блок выводов над §2.6"
+      }
+    },
+    {
+      "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-measures.md",
+      "sha256": "49c6fcd2d65179b023dfe3d5d9792a929d1d7aaa71453b4d0a5dc3fa94e39040",
+      "title": "2023: Программы и мероприятия по охране Байкала",
+      "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+      "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+      "report_year": 2023,
+      "pages": [
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268
+      ],
+      "section": "2.2 Программы и мероприятия по охране Байкала",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 260,
+          "quote": "167 205,2"
+        },
+        {
+          "page": 261,
+          "quote": "450,5"
+        },
+        {
+          "page": 262,
+          "quote": "методика расчета"
+        },
+        {
+          "page": 263,
+          "quote": "государственной программы"
+        },
+        {
+          "page": 264,
+          "quote": "30 050,0"
+        },
+        {
+          "page": 265,
+          "quote": "соглашение"
+        },
+        {
+          "page": 266,
+          "quote": "117 159"
+        },
+        {
+          "page": 267,
+          "quote": "Наушки"
+        },
+        {
+          "page": 268,
+          "quote": "647,3"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md",
+        "syntheses/waste-and-pollution.md",
+        "syntheses/municipal-wastewater.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Программы и мероприятия по охране Байкала"
+      ],
+      "themes": [
+        "Программы и мероприятия по охране Байкала"
+      ],
+      "reviewed_section": {
+        "number": "2.2",
+        "start_page": 260,
+        "end_page": 268,
+        "start_marker": "заголовок §2.2",
+        "end_marker": "блок выводов до §2.3"
+      }
+    },
+    {
+      "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-measures.md",
+      "sha256": "d522b7ea15bdd7203bb77aa91c7a9b99684464555a5c5ab90fe00559f19918cf",
+      "title": "2024: Программы и мероприятия по охране Байкала",
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "report_year": 2024,
+      "pages": [
+        228,
+        229,
+        230,
+        231,
+        232
+      ],
+      "section": "2.2 Программы и мероприятия по охране Байкала",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "завершилась реализация"
+        },
+        {
+          "page": 229,
+          "quote": "167260"
+        },
+        {
+          "page": 230,
+          "quote": "10 этап"
+        },
+        {
+          "page": 231,
+          "quote": "01.07.2025"
+        },
+        {
+          "page": 232,
+          "quote": "Большереченского"
+        }
+      ],
+      "articles": [
+        "syntheses/environmental-governance-baikal.md",
+        "syntheses/waste-and-pollution.md",
+        "syntheses/municipal-wastewater.md"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Программы и мероприятия по охране Байкала"
+      ],
+      "themes": [
+        "Программы и мероприятия по охране Байкала"
+      ],
+      "reviewed_section": {
+        "number": "2.2",
+        "start_page": 228,
+        "end_page": 232,
+        "start_marker": "заголовок §2.2 ниже материалов комиссии",
+        "end_marker": "блок выводов над §2.3"
+      }
     }
   ],
   "whole_corpus_substantive_completeness": false
