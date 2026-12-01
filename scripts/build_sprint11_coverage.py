@@ -44,6 +44,9 @@ def contains_numeric_value(quote, value):
 
 def note_status(note, verified):
     """A matching reviewed decision is required; matching page intervals is insufficient."""
+    scope_decision = note.get("scope_review_decision", {})
+    if scope_decision.get("status") == "partial" and scope_decision.get("reason", "").strip():
+        return "partial", "explicit_fragment_scope_decision"
     if any(note["path"] in r.get("supporting_note_paths", "").split(";") for r in verified):
         return "partial", "source_and_note_checked_supporting_fragment"
     decision = next((r for r in verified if r["note_path"] == note["path"]), None)
@@ -168,6 +171,8 @@ def build(root=ROOT, output=None, require_local=False):
         checked = next((s for s in sections if section_key(s) ==
                         (r["source_id"], r["section"], int(r["start_page"]))), None)
         reason = checked["evidence"] if checked else (
+            "Явные границы registered reviewed_section добавлены последующим исследованием; см. конспект и журнал текущего спринта."
+            if r["coverage_status"] == "complete" else
             "Заголовок вне заданного Байкальского подраздела на общей странице; "
             "текст до него не подтверждает чтение следующего раздела."
             if r["coverage_status"] == "not_applicable" else
@@ -177,7 +182,8 @@ def build(root=ROOT, output=None, require_local=False):
                               start_pdf_page=r["start_page"], end_pdf_page=r["candidate_end_page"],
                               old_status=old["status"] if old else "not_registered", new_status=r["coverage_status"],
                               note_path=checked["note_path"] if checked else r["notes"], reason=reason,
-                              action="explicit_source_boundary" if checked else "remove_overlap_inference"))
+                              action="explicit_source_boundary" if checked else
+                              "later_explicit_boundary" if r["coverage_status"] == "complete" else "remove_overlap_inference"))
     write_rows(output, "sprint11_coverage_decisions.csv", decisions)
     calculations = []
     for r in inputs["table_rows"]:

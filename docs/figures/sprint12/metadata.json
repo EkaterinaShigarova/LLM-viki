@@ -1,0 +1,32 @@
+{
+  "inputs": {
+    "sprint12_radiation_plot_points.csv": "aee61a8268ff273587a88d4b59a9576727dd0269d93d0b3d9f3978415a00efb8",
+    "sprint12_groundwater_plot_points.csv": "4d270b05b8bd11dd70394e5c1619bdc28e1b86302b2b2155e7e488ecbd9114cd"
+  },
+  "figures": [
+    "radiation-published-means.png",
+    "groundwater-accounting-2015-2022.png"
+  ],
+  "source_references": [
+    "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p192",
+    "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p193",
+    "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p169",
+    "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p160",
+    "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p161",
+    "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p168",
+    "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p177",
+    "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p179",
+    "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p165",
+    "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p166",
+    "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p157",
+    "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p158",
+    "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p180",
+    "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p182",
+    "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p101",
+    "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p178",
+    "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p179",
+    "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p159",
+    "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p160"
+  ],
+  "limitations": "Точки без линий/интерполяции и теста тренда. Разные физические величины разделены. Дозовая сеть Иркутской части меняется в 2022; Хилок 2019 имеет противоречивое словесное сравнение. Водохозяйственные расходы не являются концентрациями/экологическим эффектом; потери включают сброс без использования."
+}

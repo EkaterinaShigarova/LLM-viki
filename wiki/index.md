@@ -128,6 +128,9 @@
 
 [Общее состояние](syntheses/integrated-environmental-state-baikal-2015-2025.md) · [Аудит](../docs/SPRINT_10_FINAL_COVERAGE_AUDIT.md) · [Готовность](../docs/LLM_VIKI_COMPLETION_CRITERIA.md).
 - [Спринт11: новые исследования и границы](../docs/SPRINT_11_VERIFIED_COVERAGE_EXPANSION.md).
+
+- [Спринт 12: подземные воды, радиация и климатические базы](../docs/SPRINT_12_GROUNDWATER_RADIATION_RESEARCH.md).
+- [Актуальное покрытие:23 complete;107 partial;240 indexed_only;43 not_applicable](../datasets/sprint12_coverage_matrix.csv).
 <!-- CURATED LINKS END -->
 
 <!-- HUMAN NOTES -->

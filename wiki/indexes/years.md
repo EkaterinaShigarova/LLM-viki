@@ -36,6 +36,7 @@
 - [2017: Селенгинское мелководье — полный подраздел и противоречие бентоса](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/selenga-shallows-hydrobiology.md) — доклад 2017.
 - [2017: все гидробиологические выводы и их территориальные границы](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/hydrobiology-conclusions.md) — доклад 2017.
 - [2017: Избранные таблицы надзора и природоохранных программ](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/environmental-governance-selected.md) — доклад 2017.
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
 
 ## 2018
 
@@ -49,6 +50,7 @@
 - [2018: воздух БЭЗ — семь АСК-А, городские примеси и неопределённый интервал максимумов](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/air-buffer-zone.md) — доклад 2018.
 - [2018: воздух ЭЗАВ и три общих вывода — пять городов и пределы нормативных сравнений](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/air-influence-zone-conclusions.md) — доклад 2018.
 - [2018: Избранные таблицы надзора и природоохранных программ](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/environmental-governance-selected.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
 
 ## 2019
 
@@ -65,6 +67,7 @@
 - [2019: атмосферная сеть и ЦЭЗ — средние, максимумы и нормативы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/air-central-zone.md) — доклад 2019.
 - [2019: воздух БЭЗ и ЭЗАВ — станции, месячные случаи и выводы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/air-buffer-influence-zones.md) — доклад 2019.
 - [2019: Избранные таблицы надзора и природоохранных программ](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/environmental-governance-selected.md) — доклад 2019.
+- [Радиационный мониторинг БПТ в 2019:краткая годовая сводка](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/radiation-2019.md) — доклад 2019.
 
 ## 2020
 
@@ -80,6 +83,7 @@
 - [2020: атмосферный воздух БПТ — полный раздел, сеть, нормативы и сопоставимость с 2018](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/air-monitoring.md) — доклад 2020.
 - [2020: Избранные таблицы надзора и природоохранных программ](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/environmental-governance-selected.md) — доклад 2020.
 - [2020: Разрешения КОС Иркутска, приёмка работ БЦБК и рекультивация](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/object-acceptance-and-industrial-restoration.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
 
 ## 2021
 
@@ -95,6 +99,9 @@
 - [2021: Малое море — два сезона, первая бентосная съёмка и несогласованный масштаб](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/malo-more-hydrobiology.md) — доклад 2021.
 - [2021: пять гидробиологических выводов и пределы общего заключения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/hydrobiology-conclusions.md) — доклад 2021.
 - [2021: Избранные таблицы надзора и природоохранных программ](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/environmental-governance-selected.md) — доклад 2021.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [КлиматическийиндексWSDI:база 1961–1990 вдокладе 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/climate-norm-wsdi-context.md) — доклад 2021.
 
 ## 2022
 
@@ -112,6 +119,7 @@
 - [2022: Избранные таблицы надзора и природоохранных программ](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/environmental-governance-selected.md) — доклад 2022.
 - [2022: Готовность КОС Забайкалья и реки Закаменска](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/construction-readiness-and-mine-water.md) — доклад 2022.
 - [2022: Радиационный мониторинг БПТ в 2022 году](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/radiation-2022.md) — доклад 2022.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
 
 ## 2023
 
@@ -185,6 +193,7 @@
 - [2024: Радиационный мониторинг БПТ в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/radiation-2024.md) — доклад 2024.
 - [2024: Осадки, снежный покров и химия снега в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/precipitation-snow-2024.md) — доклад 2024.
 - [2024: Климатические условия и опасные явления БПТ в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/climate-2024.md) — доклад 2024.
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 
 ## 2025
 
@@ -196,6 +205,7 @@
 - [2025: донные отложения, грунтовая вода и литотипы Байкала](../notes/official-b4e3fcfe0e41e26ea03b/bottom-sediment-monitoring.md) — доклад 2025.
 - [2025: гидробиология Байкала — четыре района, индикаторы и ограничения](../notes/official-b4e3fcfe0e41e26ea03b/hydrobiological-communities.md) — доклад 2025.
 - [2025: антропогенные токсиканты ЦЭЗ Байкала](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) — доклад 2025.
+- [Норма 1991–2020 истанции Хужир–Иркутск:методическийконтекст 2025](../notes/official-b4e3fcfe0e41e26ea03b/climate-normal-optical-context.md) — доклад 2025.
 
 [Главный индекс](../index.md)
 

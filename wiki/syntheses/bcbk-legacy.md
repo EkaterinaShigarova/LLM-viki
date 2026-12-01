@@ -50,4 +50,10 @@
 
 [Пообъектный синтез](environmental-outcomes-baikal.md).
 
+## Цветность и неоднозначная температура в 2021
+
+Для береговой скважины 6 а проза 2021 сообщает цветность 17,2 мг/л, а ось рисунка 1.2.1.3.5 выражена в градусах. Напечатанную единицу не заменяем без редакционного уточнения. В том же разделе запись естественной температуры «до 4–80℃» неоднозначна; её не преобразуем в доказанный максимум 80°C или 8°C. Источник отдельно описывает промышленные тепловые аномалии. Неоднозначные сообщения исключены из однородных количественных рядов. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p107](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-107) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p107](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-107) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p109](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-109)
+
+[Новые конспекты, данные и ограничения спринта12](../../docs/SPRINT_12_GROUNDWATER_RADIATION_RESEARCH.md).
+
 <!-- HUMAN NOTES -->

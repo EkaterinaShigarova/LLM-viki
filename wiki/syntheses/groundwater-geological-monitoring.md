@@ -30,4 +30,22 @@
 - [Уровень Байкала](water-level-regulation.md)
 - [Экологические проблемы: общий обзор](environmental-problems.md)
 
+## Сеть 2024 и момент ввода новых пунктов
+
+Полное чтение подземного подраздела 2024 устанавливает границы PDF 100–106, включая последнюю таблицу и выводы на общей странице. Заявлены 155 действующих пунктов: 98 ГОНС и 57 ОНС. Ещё четыре созданы в 2024 и введены с 01.01.2025; следующий знаменатель 159 нельзя трактовать как число работавших весь 2024 пунктов. Соотношение 155+4 объясняется датой ввода, но поимённого паспорта всех пунктов нет.79% сети находятся в нарушенных условиях; число пунктов не является числом гидрохимических проб. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p100](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-100) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p100](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-100) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p101](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-101) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p106](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-106)
+
+## Запасы, добыча и качество относятся к разным совокупностям
+
+На 01.01.2025 опубликованы запасы питьевых/технических подземных вод 1690,188 тыс.м³/сут на 179 месторождениях. Добыча 2024 составила 167,0 тыс.м³/сут на 616 водозаборах; 111,6 приходятся на участки с запасами,55,3 —на прочие. Минерализация ГОНС 0,01–0,79 г/дм³ с исключением Усолья-Сибирского 1,6–2 и локальная выборка 0,03–0,92 описывают разные наблюдательные совокупности.175 отчётов участков часто не содержат гидроди намических/качественных данных. Следовательно, наличие ресурсов и отчётности не устанавливает измеренного улучшения воды. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p101](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-101) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p102](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-102) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p103](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-103)
+
+## Спасское: два опубликованных расхода
+
+В одном подземном разделе 2024 для Спасского месторождения приведены 62,3 тыс.м³/сут и 62,3% общей добычи месторождений, а на следующей странице 69,5 тыс.м³/сут и 86,6% городской добычи 80,1. При знаменателе 111,6 опубликованная первая доля не воспроизводится: 100×62,3/111,6=55,8243…%. Разница двух расходов 7,2 тыс.м³/сут не объяснена границами водозаборов или методикой. Оба значения сохранены; арифметика не исправляет первоисточник. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p102](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-102) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p103](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-103)
+
+## Уровенные диапазоны 2021–2022
+
+В иркутской ЦЭЗ ГОНС 2021 включала 12 пунктов на восьми участках, а 2022 —14 на тех же именованных участках. Годовые амплитуды подземных уровней опубликованы как 0,1–1,3 м и 0,46–0,5 м. Это диапазоны по сети с изменившимся составом, не две годовые точки одной скважины. Для сравнения нужны идентификаторы скважин, отметки устьев/реперы, глубины фильтров, календарь и оди наковые методы. Региональный обзор 2024 не содержит эквивалентного скважинного уровенного ряда. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p106](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-106) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p107](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-107) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p101](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-101) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p102](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-102)
+
+[Новые конспекты, данные и ограничения спринта12](../../docs/SPRINT_12_GROUNDWATER_RADIATION_RESEARCH.md).
+
 <!-- HUMAN NOTES -->

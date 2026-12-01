@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "kind": "source_verified_reproducibility_not_independent_scientific_review",
+  "access_date": "2026-12-02",
+  "timezone": "Asia/Irkutsk",
+  "baseline_commit": "e20cde20cffde8c878b0ceda507c518b8e003bae",
+  "branch": "feat/baikal-llm-wiki",
+  "runtime": {
+    "python": "3.12.14",
+    "PyMuPDF": "1.26.6",
+    "matplotlib": "3.10.8"
+  },
+  "raw_sources": [
+    {
+      "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+      "document_year": 2015,
+      "pages": 372,
+      "authenticity": "mirror_unverified",
+      "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+      "bytes": 388310570
+    },
+    {
+      "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+      "document_year": 2022,
+      "pages": 374,
+      "authenticity": "mirror_unverified",
+      "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+      "bytes": 100524952
+    },
+    {
+      "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+      "document_year": 2023,
+      "pages": 414,
+      "authenticity": "mirror_unverified",
+      "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+      "bytes": 19594529
+    },
+    {
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "document_year": 2024,
+      "pages": 353,
+      "authenticity": "mirror_unverified",
+      "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "bytes": 30433910
+    },
+    {
+      "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+      "document_year": 2019,
+      "pages": 348,
+      "authenticity": "mirror_unverified",
+      "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+      "bytes": 14878852
+    },
+    {
+      "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+      "document_year": 2020,
+      "pages": 361,
+      "authenticity": "mirror_unverified",
+      "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+      "bytes": 12640593
+    },
+    {
+      "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+      "document_year": 2021,
+      "pages": 372,
+      "authenticity": "mirror_unverified",
+      "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+      "bytes": 25328698
+    },
+    {
+      "source_id": "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ",
+      "document_year": 2018,
+      "pages": 342,
+      "authenticity": "mirror_unverified",
+      "sha256": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
+      "bytes": 8079399
+    },
+    {
+      "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
+      "document_year": 2017,
+      "pages": 341,
+      "authenticity": "mirror_unverified",
+      "sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+      "bytes": 237121292
+    },
+    {
+      "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+      "document_year": 2016,
+      "pages": 374,
+      "authenticity": "mirror_unverified",
+      "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+      "bytes": 103039770
+    },
+    {
+      "source_id": "official-b4e3fcfe0e41e26ea03b",
+      "document_year": 2025,
+      "pages": 227,
+      "authenticity": "official_verified",
+      "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+      "bytes": 16075454
+    }
+  ],
+  "files": {
+    "PLAN.md": {
+      "sha256": "68bba8b2756f7f25f4017fc2d899ad292ac58c9526eeb719895c77fca5982120",
+      "bytes": 6493
+    },
+    "PROGRESS.md": {
+      "sha256": "74a55657f9c1e39d127296d52618e7274eaa895f6f7590ec2de2bb672991091d",
+      "bytes": 92602
+    },
+    "README.md": {
+      "sha256": "352872ac695f11c64b556d322fdbb8f10a78a4d8bab9f7ababe0d30067cba711",
+      "bytes": 10390
+    },
+    "config/encyclopedia.json": {
+      "sha256": "dc671a83a97f4af0e7fbcbf309f4baf66a6cd657ebb58b0ed56418303df2eca2",
+      "bytes": 330811
+    },
+    "config/sprint12_preservation.json": {
+      "sha256": "ab885f2c38cdb93a8c2f647d4d27e765026a9ea61a5b99b1b10dc8aa710c0c8e",
+      "bytes": 23253
+    },
+    "config/sprint12_scope_decisions.json": {
+      "sha256": "78f15f5c6d1cdbdb8f89f51cf449e68219801c52c9ec10c6f9f947acb5f1eef6",
+      "bytes": 20873
+    },
+    "datasets/article_provenance.json": {
+      "sha256": "3b4c7ba1d57e032babb42e37710836f04cf6056f884089570999b41f72f024d8",
+      "bytes": 219491
+    },
+    "datasets/coverage_matrix.csv": {
+      "sha256": "4a6a2801e64c149f300ef7aad621d315b01947cdacc021d5e94bdb86eaa55640",
+      "bytes": 129195
+    },
+    "datasets/encyclopedia_evidence.json": {
+      "sha256": "7afe0aea7110bf4e57f811923a29a1c8be2fc37c201791fbf2a3cd26e4a9de21",
+      "bytes": 5893638
+    },
+    "datasets/knowledge_notes.json": {
+      "sha256": "7228b8a572d828a77d2472f1d282e43d7bde1e2c721231462f7edf093b3369ba",
+      "bytes": 2978461
+    },
+    "datasets/scientific_review.json": {
+      "sha256": "7bec26ab7dd4095e42f875b02f56e4c3162bc2e57be9dd3c71da78f5db73a7f4",
+      "bytes": 2762391
+    },
+    "datasets/scientific_review_claims.json": {
+      "sha256": "ea84a454082e1d2b3a9c1f6d97433e177d00fa7e1cd59e61678ad113e0077def",
+      "bytes": 10986664
+    },
+    "datasets/sprint11_coverage_decisions.csv": {
+      "sha256": "60ce20aeac3ef153e6515bb48f50158162e603140cbb3ab58a611a64f5d12c07",
+      "bytes": 8918
+    },
+    "datasets/sprint11_coverage_matrix.csv": {
+      "sha256": "c8bcc26a37141cce0ef7fff392e2eab4af0dec83fff6e3f53f575a564dcb2d62",
+      "bytes": 151256
+    },
+    "datasets/sprint11_note_scope_audit.csv": {
+      "sha256": "f31b8b802991c1efd7076e493caa2080caa20e3a4d4800f2c458764c75d8e8b6",
+      "bytes": 97534
+    },
+    "datasets/sprint12_climate_norms.csv": {
+      "sha256": "cfc04157bd51036aa49cef1f679e685e6fe581449727f0a8b03b648e456b0509",
+      "bytes": 21776
+    },
+    "datasets/sprint12_comparability.csv": {
+      "sha256": "bf69975a49d2269d2eaf61ac1d66b118756d19c6f75cb28fcc66724b5321e4fc",
+      "bytes": 35940
+    },
+    "datasets/sprint12_coverage_matrix.csv": {
+      "sha256": "bd04a1e1843bf1e171b5f9d2900da26cd777963415f4ab7db95b6f3a77366eca",
+      "bytes": 143765
+    },
+    "datasets/sprint12_external_attempts.csv": {
+      "sha256": "70d969fc7958ae26aa67cbdc267738e4da4f8c464868fcd4e53cf211107dafea",
+      "bytes": 2045
+    },
+    "datasets/sprint12_groundwater_document_inventory.csv": {
+      "sha256": "3ea626550ac69c387dc925bd4a0698dfe6b8a82c668810bda1874b810a95f8c7",
+      "bytes": 9057
+    },
+    "datasets/sprint12_groundwater_plot_points.csv": {
+      "sha256": "4d270b05b8bd11dd70394e5c1619bdc28e1b86302b2b2155e7e488ecbd9114cd",
+      "bytes": 8103
+    },
+    "datasets/sprint12_groundwater_records.csv": {
+      "sha256": "e039d75687fbe99372ba58e571549b3a073f00853879e9200815e4421b85132b",
+      "bytes": 378132
+    },
+    "datasets/sprint12_groundwater_republication.csv": {
+      "sha256": "dc37844bbdd58718425da52b9a198cdc55bd6d0e5e16b9a4290a417401941824",
+      "bytes": 16015
+    },
+    "datasets/sprint12_method_audit.json": {
+      "sha256": "d607b4d43325fb97af9a1b527975541d789b7cb19784d9b0849ae5ed08c80c5c",
+      "bytes": 44090
+    },
+    "datasets/sprint12_new_radiation_records.csv": {
+      "sha256": "47749c8f7a29f466d6d513cc4684b6cc8805dbd8c51df0cc14d578421b6bf317",
+      "bytes": 257123
+    },
+    "datasets/sprint12_note_scope_audit.csv": {
+      "sha256": "a381526fa3a2216348ef3b8a74c4a3779d4c82d3cc05093b4353a97b780d6bac",
+      "bytes": 73505
+    },
+    "datasets/sprint12_old_note_decisions.csv": {
+      "sha256": "21b477f254e7bb4e728ccaa9179a384441d339fc3b92bff518251b7c29721c6b",
+      "bytes": 8558
+    },
+    "datasets/sprint12_old_note_review_queue.csv": {
+      "sha256": "f275b432bb566040d50f0b1250b761a1c4fb42475972f2526d0f68eb156cbe82",
+      "bytes": 50202
+    },
+    "datasets/sprint12_radiation_multiyear.csv": {
+      "sha256": "e6a699158c8fd257ea4dc7e9c4d8de84564ee4b10715a59e4c18197370cfadf2",
+      "bytes": 429438
+    },
+    "datasets/sprint12_radiation_plot_points.csv": {
+      "sha256": "aee61a8268ff273587a88d4b59a9576727dd0269d93d0b3d9f3978415a00efb8",
+      "bytes": 10983
+    },
+    "datasets/sprint12_recalculations.csv": {
+      "sha256": "c65aaadbb254f10d51b3dd99f70cb6b512cd2cffee99d6d4835f49ef27d1bb40",
+      "bytes": 28493
+    },
+    "datasets/sprint12_source_extracts.json": {
+      "sha256": "f7189c21ecea7467d074d0e26b2cad87306a76bce45acb0061d46a75ff1a2ffd",
+      "bytes": 1053779
+    },
+    "datasets/sprint12_verified_boundaries.csv": {
+      "sha256": "94338ce7aef0d54b6a24a12ff0e3d7e868a8e3d28f61e5abe2c5eaa6e002e246",
+      "bytes": 3068
+    },
+    "docs/LLM_VIKI_COMPLETION_CRITERIA.md": {
+      "sha256": "d2a8b2c16c915c60842a786ec3ce592a5a441d726aa8d79d7c99e5da1e23ecde",
+      "bytes": 15509
+    },
+    "docs/REMAINING.md": {
+      "sha256": "b0c46ad9e3af78cba20afc27aa593365b5caac0d0203ced1c175227a47137f67",
+      "bytes": 53278
+    },
+    "docs/SPRINT_12_GROUNDWATER_RADIATION_RESEARCH.md": {
+      "sha256": "2d4ddeea0a8af9695528251826c3c668ad9bc6af35aba9c39b5cf8a02ca17a70",
+      "bytes": 39082
+    },
+    "docs/USER_GUIDE.md": {
+      "sha256": "5a8a83d23ab1e0b7db5f8caba41216def6b90a807d48ba8020d35b65bc3f03b5",
+      "bytes": 46814
+    },
+    "docs/figures/sprint12/groundwater-accounting-2015-2022.png": {
+      "sha256": "f0d476a567ed1b261737bae76bb2c3ece8150976d0d35f6cb4bb3e438147bffa",
+      "bytes": 70199
+    },
+    "docs/figures/sprint12/metadata.json": {
+      "sha256": "0e913f4b4cb6fdd9c1478467f94b02d28ad7b781022357e8c03b8a7242028552",
+      "bytes": 1930
+    },
+    "docs/figures/sprint12/radiation-published-means.png": {
+      "sha256": "58dbbe26a013e9bb62448e50592731c76dac4db640a737ebe8b49e39695ccc68",
+      "bytes": 97351
+    },
+    "scripts/build_sprint11_coverage.py": {
+      "sha256": "6ce21e9cfb0875d6df701182272b4a8f60907c3a085eab543da68774d2858e02",
+      "bytes": 21829
+    },
+    "scripts/build_sprint12_data.py": {
+      "sha256": "4c03c0369c3d5566933e910dc975422213259ba44d980d82ca2ef59ea1612fed",
+      "bytes": 26965
+    },
+    "scripts/build_sprint12_figures.py": {
+      "sha256": "95a7dc4544187828f754ce0b61082d35fcd2a34be981d40e8f423a8ce8d51b3e",
+      "bytes": 4020
+    },
+    "tests/test_sprint12.py": {
+      "sha256": "85bcd0e3d564aab7ce035944fad56574926efbc66803535f5496bb98b32d9e08",
+      "bytes": 7863
+    },
+    "wiki/LOG.md": {
+      "sha256": "341aa6594d551df3b67cbad9d889c2456775a200820058b0172455980774c0ac",
+      "bytes": 45802
+    },
+    "wiki/catalog.md": {
+      "sha256": "39385134296b176b2ee8d97386ce843e7a52390b56ba06513dd903380cc458a7",
+      "bytes": 175872
+    },
+    "wiki/coverage.md": {
+      "sha256": "08ba5fe2c5d72eb9337dbd44c39c7b4da810a4e611d0449a8fb83fb9f9fb5a52",
+      "bytes": 6637
+    },
+    "wiki/index.md": {
+      "sha256": "444888216547d615e481b1ff4ff61c04370adde9e9fee976b2ed585cbd85951d",
+      "bytes": 15462
+    },
+    "wiki/indexes/indicators.md": {
+      "sha256": "5fba26014e8bb27728fd2776c7f5305eb176689acfa70e690e94b888443a379a",
+      "bytes": 188220
+    },
+    "wiki/indexes/territories.md": {
+      "sha256": "ba638758520fcbd285d3ca1a3df399cb8de399f8ac3a2d5a86e468bedabe8f4c",
+      "bytes": 120448
+    },
+    "wiki/indexes/years.md": {
+      "sha256": "72f738dbbbd8f4363e1aaccad564972df93cd51b058f4e3a1c7e5c8561e3d39e",
+      "bytes": 35891
+    },
+    "wiki/notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/index.md": {
+      "sha256": "738c62e52240372e8b5cafff78b66fc2710307db0231a38aa21dcab0d902296a",
+      "bytes": 10820
+    },
+    "wiki/notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md": {
+      "sha256": "71d314c5ffa49dcfd0cf131801a52d0f4fa6de5dec3b30285f7c501ece17e50e",
+      "bytes": 6015
+    },
+    "wiki/notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/index.md": {
+      "sha256": "ed1426fac04ca0292ef3025e8a660866399af34810f50d2b8a58bf758ad01ad8",
+      "bytes": 11522
+    },
+    "wiki/notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/radiation-2019.md": {
+      "sha256": "f0617f291be771a9cc17b5d659a30b01722c72bcbd42a28e07241a6b4fcff167",
+      "bytes": 5404
+    },
+    "wiki/notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/index.md": {
+      "sha256": "06c990b3daf4caa71b3a8c1e680cc4ddfbe0f2886a688c4306d1774e372b6046",
+      "bytes": 6854
+    },
+    "wiki/notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md": {
+      "sha256": "da029caf013395f8cb4547703e66759ba27fccb54e96c6d97e917666c8463cce",
+      "bytes": 6219
+    },
+    "wiki/notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/index.md": {
+      "sha256": "c67188802daa6faa9031fda59b685457b6a643e190ee48c25103bfc9ef9f0d47",
+      "bytes": 9601
+    },
+    "wiki/notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md": {
+      "sha256": "bf698e20961d02b0cc127f3bbc670e6f45bf32bb5d889e28e9111c871a8a2e2e",
+      "bytes": 13378
+    },
+    "wiki/notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/climate-norm-wsdi-context.md": {
+      "sha256": "5cfa6fe43b0a027bff870726f4c398df6315c9b419a6f624c50af7e6e6c769bc",
+      "bytes": 4253
+    },
+    "wiki/notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md": {
+      "sha256": "e0a2598db24acfe95cb6af04f96a8b7caba4ebb8328bbd83e48a60d100078f19",
+      "bytes": 31645
+    },
+    "wiki/notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/index.md": {
+      "sha256": "cd55e40801912d88d735163c4ea641c65ee7c7531c7b70e741688818c2d5092f",
+      "bytes": 8353
+    },
+    "wiki/notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md": {
+      "sha256": "2483df58cf381d7374da9ca94f4473833cc21261ff38254fa97664abd9820d07",
+      "bytes": 6435
+    },
+    "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md": {
+      "sha256": "fdcc425965236484d0e9bf01c3f028f58a4e561b64485a832048e58f813513a1",
+      "bytes": 20491
+    },
+    "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/index.md": {
+      "sha256": "b79b4e4bdacf9cbb97d2e778256161c2223629e2ef64ad37321469b6a431a44d",
+      "bytes": 7304
+    },
+    "wiki/notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md": {
+      "sha256": "ad945cb27b7612138046726726e59da10cabb408db9111c8eb0b864af0cf522f",
+      "bytes": 31862
+    },
+    "wiki/notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/index.md": {
+      "sha256": "28b316b6fb4b67e59f516d994595b580502334ddb94212174e24920845f5982a",
+      "bytes": 24538
+    },
+    "wiki/notes/official-b4e3fcfe0e41e26ea03b/climate-normal-optical-context.md": {
+      "sha256": "845805b6e7b767fca4cdce9a6fd58b1ce19e05ff3aa254a0a3b1be8a23ec1fe0",
+      "bytes": 5039
+    },
+    "wiki/notes/official-b4e3fcfe0e41e26ea03b/index.md": {
+      "sha256": "bd1400928a3baaa9747859cc9687c0f4c10b658e2364b9e1ee2f8358d3ac22b4",
+      "bytes": 16782
+    },
+    "wiki/questions.md": {
+      "sha256": "f9611b09ec33d938ef133fb4fce7daf1e925f12d8c2a32f5f17964a7e7d506bd",
+      "bytes": 121101
+    },
+    "wiki/syntheses/bcbk-legacy.md": {
+      "sha256": "544c84e08d918555483cf4019f832d3652b945a2d12492c43d98126293054cb3",
+      "bytes": 10960
+    },
+    "wiki/syntheses/climate-bpt.md": {
+      "sha256": "1d36a7812b3d707d1456fc27eb49cc9d135df61204d70e858af6344415f6f20f",
+      "bytes": 15445
+    },
+    "wiki/syntheses/environmental-problems.md": {
+      "sha256": "9170bcde063e1c093b0735c30e3e60e0f43e2e8818b97d4d8774ac2c9dc6ca32",
+      "bytes": 30052
+    },
+    "wiki/syntheses/groundwater-geological-monitoring.md": {
+      "sha256": "187ee1e9340aff895c15f254a01cb055e9ad9bc2134f8754818e63db4cc424d8",
+      "bytes": 10899
+    },
+    "wiki/syntheses/integrated-environmental-state-baikal-2015-2025.md": {
+      "sha256": "649ed00cffa3de5c78bcab8f7feedfcb0f41dd5bc9c0a01495267e50784b8fab",
+      "bytes": 16414
+    },
+    "wiki/syntheses/precipitation-snow-regime.md": {
+      "sha256": "0dfa88a220e6436e9a052079b49e5464b87812c73149b66077a3c919e11b48f9",
+      "bytes": 15876
+    },
+    "wiki/syntheses/radiation-monitoring.md": {
+      "sha256": "e376b899a66c46717774d22020e1389988895867c395cdc6f0eecae236015d4e",
+      "bytes": 15344
+    },
+    "wiki/syntheses/water-quality-evidence.md": {
+      "sha256": "768fb1c4eec3496b37341c5fe85af0aed43b88739deafa2f339a826e24e850c2",
+      "bytes": 27889
+    },
+    "wiki/topics/knowledge-quality.md": {
+      "sha256": "4b6f85d593829b972590565099254becd1d64e1f72816cc7e267cee835dc536f",
+      "bytes": 167760
+    }
+  },
+  "hash_scope_exclusions": {
+    "self": "A manifest cannot contain its own checksum.",
+    "datasets/multiyear_dataset_registry.json": "Generated inventory includes this manifest: excluded to avoid a checksum cycle.",
+    "data/": "Raw files listed separately; archived versions/HUMAN NOTES/observations baseline hashes in config/sprint12_preservation.json. External HTML snapshots are local/ignored and hashed in the access inventory."
+  },
+  "build_order": [
+    "PYTHONPATH=. python scripts/build_knowledge.py",
+    "PYTHONPATH=. python scripts/build_sprint11_coverage.py --require-local",
+    "PYTHONPATH=. python scripts/build_sprint12_data.py --require-local",
+    "MPLCONFIGDIR=/tmp/llm-viki-mpl XDG_CACHE_HOME=/tmp/llm-viki-cache python scripts/build_sprint12_figures.py",
+    "PYTHONPATH=. python scripts/build_multiyear_data.py"
+  ],
+  "checks": {
+    "lint": {
+      "command": "python -m baikal lint",
+      "exit_code": 0,
+      "errors": []
+    },
+    "science": {
+      "command": "PYTHONPATH=. python scripts/check_scientific_data.py --require-local",
+      "exit_code": 0,
+      "errors": []
+    },
+    "knowledge": {
+      "command": "PYTHONPATH=. python scripts/check_knowledge.py --require-local",
+      "exit_code": 0,
+      "errors": []
+    },
+    "evidence": {
+      "command": "PYTHONPATH=. python scripts/verify_evidence.py",
+      "exit_code": 0,
+      "errors": []
+    },
+    "unit": {
+      "command": "python -m unittest discover -s tests -v",
+      "run": 102,
+      "passed": 101,
+      "skipped": 1,
+      "failed": 0,
+      "skip_reason": "test_raster_recognition: Tesseract rus model is not installed",
+      "new_regression_tests": 10
+    },
+    "rebuild": {
+      "data": {
+        "byte_identical": true,
+        "files": [
+          "sprint12_climate_norms.csv",
+          "sprint12_comparability.csv",
+          "sprint12_coverage_matrix.csv",
+          "sprint12_external_attempts.csv",
+          "sprint12_groundwater_document_inventory.csv",
+          "sprint12_groundwater_plot_points.csv",
+          "sprint12_groundwater_records.csv",
+          "sprint12_groundwater_republication.csv",
+          "sprint12_new_radiation_records.csv",
+          "sprint12_note_scope_audit.csv",
+          "sprint12_old_note_decisions.csv",
+          "sprint12_old_note_review_queue.csv",
+          "sprint12_radiation_multiyear.csv",
+          "sprint12_radiation_plot_points.csv",
+          "sprint12_recalculations.csv",
+          "sprint12_verified_boundaries.csv"
+        ]
+      },
+      "figures": {
+        "byte_identical": true,
+        "files": [
+          "groundwater-accounting-2015-2022.png",
+          "metadata.json",
+          "radiation-published-means.png"
+        ]
+      }
+    }
+  },
+  "counts": {
+    "new_notes": 10,
+    "new_read_pages": 30,
+    "visual_content_pages_including_rereading": 31,
+    "source_tables": 8,
+    "source_figures": 10,
+    "expanded_articles": 8,
+    "new_claims": 16,
+    "new_source_records": 605,
+    "groundwater_records": 384,
+    "new_radiation_records": 219,
+    "new_optical_records": 2,
+    "radiation_publication_records_including_reuse": 401,
+    "new_csv_files": 16,
+    "calculations": 43,
+    "comparability_decisions": 93,
+    "new_figures": 2,
+    "old_scope_decisions_to_partial": 6,
+    "old_uncertain_queue": 138,
+    "legacy_observations": 168
+  },
+  "preservation": {
+    "baseline_human_blocks": 90,
+    "baseline_archives": 73,
+    "current_archives": 81,
+    "observations_files_unchanged": true,
+    "four_canonical_record_csv_unchanged": true
+  },
+  "limitations": [
+    "Curated transcription and scientific reading are agent work, not an independent expert review.",
+    "10 original annual reports remain mirror_unverified.",
+    "No new external primary sampling journals obtained.",
+    "144 old notes were not all independently reread: six scope-only partial decisions, 138 uncertain remain.",
+    "Old Sprint 11 manifest is a historical baseline, not a checksum claim for changed live matrices.",
+    "New publication records are not independent samples and have not been added to the 6413 canonical records."
+  ]
+}

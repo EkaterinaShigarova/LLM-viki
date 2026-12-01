@@ -88,4 +88,14 @@
 
 [Аудит покрытия](../../docs/SPRINT_10_FINAL_COVERAGE_AUDIT.md) · [Расчёт и ограничения уровенного ряда](../../docs/SPRINT_10_INTEGRATED_SCIENTIFIC_SYNTHESIS.md) · [Критерии завершения](../../docs/LLM_VIKI_COMPLETION_CRITERIA.md).
 
+## Ресурсы, локальная химия и общий вывод
+
+Новые подземные материалы усиливают различие между ресурсной обеспеченностью и состоянием воды: свод 2024 даёт запасы и добычу всей БПТ, а материалы 2021–2022 —локальную химию и уровенные диапазоны иркутской ЦЭЗ. Региональные средние нельзя подставить вместо конкретных скважин 1002/6 а или многоскважинной инженерной съёмки. Документированная хозяйственная деятельность и измеренная локальная аномалия требуют отдельной связки объектов, периода и метода. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p101](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-101) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p107](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-107) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p102](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-102)
+
+## Условия накопления и нормы как часть происхождения
+
+Снеговая съёмка 2023 интегрирует 109–130 дней на суше и 40–41 на льду; в 2024 соответственно 117–140 и 51–52. Даже при совпавших 32 повторно опубликованных значениях 2023 первичные пробы, водный запас и веса агрегирования не восстановлены. Аналогично, базовые периоды WSDI1961–1990 и оптической плотности 1991–2020 при надлежат конкретным программам, а не всему корпусу. Межкомпонентный синтез сохраняет эти различия вместо искусственного единого тренда. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p177](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-177) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p150](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-150) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p288](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-288) [official-b4e3fcfe0e41e26ea03b:p35](../sources/official-b4e3fcfe0e41e26ea03b.md#page-35)
+
+[Новые конспекты, данные и ограничения спринта12](../../docs/SPRINT_12_GROUNDWATER_RADIATION_RESEARCH.md).
+
 <!-- HUMAN NOTES -->

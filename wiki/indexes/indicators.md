@@ -19,10 +19,36 @@
 ## 137Cs
 
 - [2023: радиационный мониторинг БПТ — сеть, дозовая мощность, аэрозоли и выпадения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/radiation-monitoring.md) — доклад 2023.
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
+
+## 210Pb
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+
+## 22Na
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
+
+## 40K
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
 
 ## 7Be
 
 - [2023: радиационный мониторинг БПТ — сеть, дозовая мощность, аэрозоли и выпадения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/radiation-monitoring.md) — доклад 2023.
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
 
 ## Epischura baicalensis
 
@@ -69,6 +95,7 @@
 ## pH
 
 - [2023: химия снежного покрова ЦЭЗ, плотности выпадений и вся таблица 2022–2023](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/snow-chemistry.md) — доклад 2023.
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
 
 ## АСК-А
 
@@ -87,6 +114,19 @@
 ## Атмосферные концентрации
 
 - [2019: атмосферная сеть и ЦЭЗ — средние, максимумы и нормативы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/air-central-zone.md) — доклад 2019.
+
+## Аэрозольные станции
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2019:краткая годовая сводка](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/radiation-2019.md) — доклад 2019.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
+
+## Базовый период климатического показателя
+
+- [Норма 1991–2020 истанции Хужир–Иркутск:методическийконтекст 2025](../notes/official-b4e3fcfe0e41e26ea03b/climate-normal-optical-context.md) — доклад 2025.
+- [КлиматическийиндексWSDI:база 1961–1990 вдокладе 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/climate-norm-wsdi-context.md) — доклад 2021.
 
 ## Бактериопланктон
 
@@ -127,6 +167,14 @@
 - [2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) — доклад 2023.
 - [2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) — доклад 2024.
 
+## Бета-активность
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2019:краткая годовая сводка](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/radiation-2019.md) — доклад 2019.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
+
 ## Биоиндикация
 
 - [2022: общие гидробиологические выводы — сверка с четырьмя районами](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hydrobiology-conclusions.md) — доклад 2022.
@@ -154,6 +202,10 @@
 - [2019: байкальский омуль — структура, нерест, скат и запасы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/baikal-omul.md) — доклад 2019.
 - [2023: байкальский омуль — структура, нерест, скат и запасы](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/baikal-omul.md) — доклад 2023.
 - [2024: байкальский омуль — структура, нерест, скат и запасы](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/baikal-omul.md) — доклад 2024.
+
+## В эксплуатации
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 
 ## ВЗ и ЭВЗ
 
@@ -191,6 +243,10 @@
 ## Водозабор
 
 - [2021: коммунальные стоки, водозабор и исторический оператор Байкальска](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/municipal-water.md) — доклад 2021.
+
+## Водозаборы
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 
 ## Водоохранная зона
 
@@ -244,6 +300,11 @@
 
 - [2024: здоровье лесовБПТ — гибель,очаги,обследования и восстановление](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/forest-health-reforestation.md) — доклад 2024.
 
+## ГОНС пункты
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+
 ## ГХБ
 
 - [2025: антропогенные токсиканты ЦЭЗ Байкала](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) — доклад 2025.
@@ -251,6 +312,14 @@
 ## ГХЦГ
 
 - [2025: антропогенные токсиканты ЦЭЗ Байкала](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) — доклад 2025.
+
+## Гамма-фон
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2019:краткая годовая сводка](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/radiation-2019.md) — доклад 2019.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
 
 ## Геохимический мониторинг
 
@@ -293,6 +362,16 @@
 ## Год наблюдений и публикации
 
 - [2025: обзорная таблица контрольного створа и ретроспективный год](../notes/official-b4e3fcfe0e41e26ea03b/control-review.md) — доклад 2025.
+
+## Годовая амплитуда max
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+
+## Годовая амплитуда min
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
 
 ## Годовая температура воздуха
 
@@ -346,13 +425,64 @@
 
 - [2025: антропогенные токсиканты ЦЭЗ Байкала](../notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md) — доклад 2025.
 
+## Действующие пункты
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
 ## Длительное аквариумное содержание
 
 - [2021: глубоководные рыбы и гаммариды в аквариумах Байкальского музея](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/deep-fish-aquarium.md) — доклад 2021.
 
+## Добыча
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+
+## Добыча в месторождениях
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Добыча в пределах МПВ
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+
+## Добыча в пределах месторождений
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Добыча и извлечение всего
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+
+## Добыча по водоносному подразделению
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Дозовые пункты
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2019:краткая годовая сводка](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/radiation-2019.md) — доклад 2019.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
+
+## Доля добычи
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Доля добычи города
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
 ## Доля проб
 
 - [2023: Северный Байкал — расширенный полигон, пробы и глубинные страты](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/north-baikal-hydrobiology.md) — доклад 2023.
+
+## Доля пунктов
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 
 ## Доминантные таксоны
 
@@ -383,9 +513,22 @@
 
 - [2019: воздух БЭЗ и ЭЗАВ — станции, месячные случаи и выводы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/air-buffer-influence-zones.md) — доклад 2019.
 
+## Запасы
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+
+## Запасы по водоносному подразделению
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
 ## Зимний маршрутный учёт
 
 - [2022: численность охотничьих ресурсов и ограничения ЗМУ](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hunting.md) — доклад 2022.
+
+## Знаменатель сети
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 
 ## Зоопланктон
 
@@ -407,6 +550,10 @@
 - [2023: атмосферный воздух ЭЗАВ — семь пунктов и разные интервалы показателей](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/air-influence-zone.md) — доклад 2023.
 - [2023: все шесть выводов атмосферного раздела и их научные границы](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/air-conclusions.md) — доклад 2023.
 
+## Извлечение
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
 ## Икра
 
 - [2016: искусственное воспроизводство — заказы, личинки и выпуск осетра](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/fish-artificial-reproduction.md) — доклад 2016.
@@ -414,6 +561,15 @@
 ## Искусственное воспроизводство
 
 - [2024: искусственное воспроизводство — омуль, осётр, мощности и выпуски](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/fish-artificial-reproduction.md) — доклад 2024.
+
+## Использовано
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Использовано всего
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
 
 ## Историческая оценка осетра
 
@@ -457,6 +613,10 @@
 
 - [2015: региональная статистика автомобилей и границы экологического вывода](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/road-statistics.md) — доклад 2015.
 
+## Контрольный уровень
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+
 ## Концентрации min/max/mean
 
 - [2024: гидрохимические створы Селенги и таблицы Кабанска](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/selenga-water-quality.md) — доклад 2024.
@@ -472,6 +632,21 @@
 ## Кормовые условия
 
 - [2015: иркутский подраздел об условиях обитания и охотничьих ресурсах](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/hunting-resources.md) — доклад 2015.
+
+## Кремнекислота max
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Кремнекислота min
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Критический уровень
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
 
 ## Ледовая гидробиологическая съёмка
 
@@ -521,6 +696,10 @@
 ## МАЭД
 
 - [2023: радиационный мониторинг БПТ — сеть, дозовая мощность, аэрозоли и выпадения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/radiation-monitoring.md) — доклад 2023.
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
 
 ## Макрозообентос
 
@@ -567,6 +746,10 @@
 
 - [2015: приём судовых вод на Самотлоре и классификационный учёт флота](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/ship-wastewater.md) — доклад 2015.
 
+## Месторождения всего
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
 ## Месячная температура воздуха
 
 - [2022: годовая и месячная температура воздуха иркутской части БПТ](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/air-temperature.md) — доклад 2022.
@@ -605,6 +788,15 @@
 ## Минерализация
 
 - [2024: Модонкуль — горнорудная нагрузка, ВЗ/ЭВЗ и два створа](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/modonkul-water-quality.md) — доклад 2024.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+
+## Минерализация max
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Минерализация min
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 
 ## Минерализация и pH
 
@@ -621,6 +813,18 @@
 ## Муниципальные границы
 
 - [2015: земли — категории, угодья, собственность и ограничения границ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/land-categories-agricultural.md) — доклад 2015.
+
+## НФН
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Наблюдения длительность max
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Наблюдения длительность min
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 
 ## Навеска
 
@@ -654,6 +858,15 @@
 - [2016: поверхностные наблюдения в портах Южного Байкала](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/ports.md) — доклад 2016.
 - [2021: календарь портовых наблюдений и разные статистики фенолов](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/ports.md) — доклад 2021.
 - [2025: портовые оценки относительно фона и авторская атрибуция](../notes/official-b4e3fcfe0e41e26ea03b/ports-review.md) — доклад 2025.
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+
+## Нефтепродукты max
+
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+
+## Нефтепродукты min
+
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
 
 ## Нефтесодержащие воды
 
@@ -716,6 +929,10 @@
 
 - [2019: атмосферная сеть и ЦЭЗ — средние, максимумы и нормативы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/air-central-zone.md) — доклад 2019.
 
+## Окисляемость
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+
 ## Олигохетный индекс
 
 - [2025: гидробиология Байкала — четыре района, индикаторы и ограничения](../notes/official-b4e3fcfe0e41e26ea03b/hydrobiological-communities.md) — доклад 2025.
@@ -728,9 +945,17 @@
 
 - [2019: съёмка авандельты Селенги и разделение двух сред](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/selenga-sediments.md) — доклад 2019.
 
+## Освоение запасов
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
 ## Отбор с пяти горизонтов
 
 - [2016: ледовая гидробиологическая съёмка и сезонный фитопланктон у Байкальска](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/under-ice-phytoplankton.md) — доклад 2016.
+
+## Отчетов/участков
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 
 ## Охват берегового обследования
 
@@ -803,6 +1028,11 @@
 ## ПДКс.с.
 
 - [2020: атмосферный воздух БПТ — полный раздел, сеть, нормативы и сопоставимость с 2018](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/air-monitoring.md) — доклад 2020.
+
+## ПТВ
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
 
 ## ПХБ
 
@@ -894,6 +1124,17 @@
 
 - [2023: туристическая инфраструктура и отходы Байкальского заповедника](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/protected-area-tourism.md) — доклад 2023.
 
+## Потери и сброс без использования
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+
+## Потери/сброс БЦБК
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+
 ## Правонарушения
 
 - [2024: рыбоохрана и противоречие административной статистики](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/fishery-enforcement.md) — доклад 2024.
@@ -945,6 +1186,26 @@
 ## Промысловый запас
 
 - [2024: рыбное хозяйство — фонд, учёт уловов и две версии таблиц](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/fishery-catches.md) — доклад 2024.
+
+## Пункты
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Пункты выпадений
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2019:краткая годовая сводка](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/radiation-2019.md) — доклад 2019.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
+
+## Пункты сети
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## РФН
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 
 ## Разделение численности хищника и рыб
 
@@ -1050,10 +1311,19 @@
 - [2023: байкальский омуль — структура, нерест, скат и запасы](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/baikal-omul.md) — доклад 2023.
 - [2024: байкальский омуль — структура, нерест, скат и запасы](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/baikal-omul.md) — доклад 2024.
 
+## Скважины
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+
 ## Собственность
 
 - [2015: земли — категории, угодья, собственность и ограничения границ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/land-categories-agricultural.md) — доклад 2015.
 - [2019: земельный учёт муниципалитетов — формы22-1/22-2 и границы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/land-categories-agricultural.md) — доклад 2019.
+
+## Созданные пункты
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 
 ## Сопоставимость
 
@@ -1100,9 +1370,45 @@
 
 - [2022: автомобильная статистика субъектов и неполные муниципальные данные БПТ](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/road-statistics.md) — доклад 2022.
 
+## Сульфаты
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+
 ## Сульфидная сера
 
 - [2019: съёмка авандельты Селенги и разделение двух сред](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/selenga-sediments.md) — доклад 2019.
+
+## Суммарная активность
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2019:краткая годовая сводка](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/radiation-2019.md) — доклад 2019.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
+
+## Суммарная бета-активность
+
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2019:краткая годовая сводка](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/radiation-2019.md) — доклад 2019.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
+
+## Сухой остаток
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+
+## Температура
+
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+
+## Температура max
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## Температура min
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 
 ## Температура воды и воздуха
 
@@ -1214,9 +1520,22 @@
 
 - [2019: земельный учёт муниципалитетов — формы22-1/22-2 и границы](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/land-categories-agricultural.md) — доклад 2019.
 
+## Фтор
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+
+## ХПВ
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+
 ## Химия дождя и снега
 
 - [2024: химия дождя и снега Южного Прибайкалья за 2020–2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/precipitation-chemistry.md) — доклад 2024.
+
+## Цветность (единица источника)
+
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
 
 ## Численность
 

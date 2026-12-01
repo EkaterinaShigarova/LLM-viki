@@ -720,3 +720,16 @@ PDF187 доклада 2021 и таблица 1.3.1.2.1 на PDF198 доклад�
 - **Климат 2024: база нормы и событийные измерения** Нужны базовый климатический период, станционные ряды, синхронные створы качества воды и раздельный учёт пожарной опасности/пожаров. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p153](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-153) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p154](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-154) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p157](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-157) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p158](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-158) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p155](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-155) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p156](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-156)
 
 - **Климат 2024: выводы против сезонных оценок** Нужно редакционное уточнение летней температуры Бурятии и зимнего периода Забайкалья. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p156](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-156) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p157](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-157) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p158](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-158) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p159](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-159)
+
+<a id="sprint12"></a>
+## Спринт 12:подземные воды и радиация
+
+- **Спасское 2024:62,3/69,5 тыс.м³/сут и доля 62,3%** Нужны формы 4-ЛС/2-ТП и границы водозаборов/метод расчёта. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p102](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-102) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p103](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-103)
+
+- **Единицы цветности и запись естественной температуры 2021** Нужны протоколы скважины 6 а, исправление единицы цветности и пояснение записи 4–80℃. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p107](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-107) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p109](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-109)
+
+- **ХПВ 2022:«более 90%»или 71,55%** Нужны первичные расходы ХПВ/использования и пояснение территориального охвата таблицы. [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p101](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-101)
+
+- **Хилок 2019:1,3 названо ниже 1,1** Нужно редакционное уточнение сравнительного слова либо первичных чисел. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p168](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-168)
+
+Прежние вопросы первичных снеговых проб, климатической базы и радиационных методик дополнены доказательствами,но не объявлены разрешёнными.

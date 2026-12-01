@@ -6496,7 +6496,13 @@
         "Осадки и снежный покров",
         "Атмосферные выпадения",
         "Сопоставимость наблюдений"
-      ]
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "reviewed_at": "2026-12-02",
+        "reason": "Конспект явно ограничен частью родительского раздела; соседние части выделены в другие конспекты. Полный родитель не присваивается этому файлу.",
+        "scope": "named_parent_section"
+      }
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/snow-chemistry.md",
@@ -6592,7 +6598,13 @@
         "Осадки и снежный покров",
         "Атмосферные выпадения",
         "Сопоставимость наблюдений"
-      ]
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "reviewed_at": "2026-12-02",
+        "reason": "Конспект явно ограничен частью родительского раздела; соседние части выделены в другие конспекты. Полный родитель не присваивается этому файлу.",
+        "scope": "named_parent_section"
+      }
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/climate-irkutsk.md",
@@ -6655,7 +6667,13 @@
         "Климат и сезонные условия",
         "Метеорологические экстремумы",
         "Сопоставимость наблюдений"
-      ]
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "reviewed_at": "2026-12-02",
+        "reason": "Конспект явно ограничен частью родительского раздела; соседние части выделены в другие конспекты. Полный родитель не присваивается этому файлу.",
+        "scope": "named_parent_section"
+      }
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/climate-hazards-irkutsk.md",
@@ -6734,7 +6752,13 @@
         "Климат и сезонные условия",
         "Метеорологические экстремумы",
         "Сопоставимость наблюдений"
-      ]
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "reviewed_at": "2026-12-02",
+        "reason": "Конспект явно ограничен частью родительского раздела; соседние части выделены в другие конспекты. Полный родитель не присваивается этому файлу.",
+        "scope": "named_parent_section"
+      }
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/climate-buryatia.md",
@@ -6812,7 +6836,13 @@
         "Климат и сезонные условия",
         "Метеорологические экстремумы",
         "Сопоставимость наблюдений"
-      ]
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "reviewed_at": "2026-12-02",
+        "reason": "Конспект явно ограничен частью родительского раздела; соседние части выделены в другие конспекты. Полный родитель не присваивается этому файлу.",
+        "scope": "named_parent_section"
+      }
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/climate-transbaikalia.md",
@@ -6881,7 +6911,13 @@
         "Климат и сезонные условия",
         "Метеорологические экстремумы",
         "Сопоставимость наблюдений"
-      ]
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "reviewed_at": "2026-12-02",
+        "reason": "Конспект явно ограничен частью родительского раздела; соседние части выделены в другие конспекты. Полный родитель не присваивается этому файлу.",
+        "scope": "named_parent_section"
+      }
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/radiation-monitoring.md",
@@ -9649,6 +9685,645 @@
           "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
         }
       ]
+    },
+    {
+      "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md",
+      "sha256": "ad945cb27b7612138046726726e59da10cabb408db9111c8eb0b864af0cf522f",
+      "title": "Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024",
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "report_year": 2024,
+      "pages": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ],
+      "section": "1.2.1.3 Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "articles": [
+        "syntheses/groundwater-geological-monitoring.md",
+        "syntheses/water-quality-evidence.md",
+        "syntheses/environmental-problems.md"
+      ],
+      "themes": [
+        "Подземные воды"
+      ],
+      "territories": [
+        "Байкальская природная территория; точный охват указан в конспекте"
+      ],
+      "indicators": [
+        "В эксплуатации",
+        "Водозаборы",
+        "Действующие пункты",
+        "Добыча",
+        "Добыча в месторождениях",
+        "Добыча в пределах месторождений",
+        "Добыча по водоносному подразделению",
+        "Доля добычи",
+        "Доля добычи города",
+        "Доля пунктов",
+        "Запасы",
+        "Запасы по водоносному подразделению",
+        "Знаменатель сети",
+        "Извлечение",
+        "Использовано",
+        "Кремнекислота max",
+        "Кремнекислота min",
+        "Месторождения всего",
+        "Минерализация max",
+        "Минерализация min",
+        "НФН",
+        "Наблюдения длительность max",
+        "Наблюдения длительность min",
+        "Освоение запасов",
+        "Отчетов/участков",
+        "Потери и сброс без использования",
+        "Пункты",
+        "Пункты сети",
+        "РФН",
+        "Созданные пункты",
+        "Температура max",
+        "Температура min",
+        "Фтор"
+      ],
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "1. СОСТОЯНИЕ ОКРУЖАЮЩЕЙ СРЕДЫ НА БАЙКАЛЬСКОЙ ПРИРОДНОЙ ТЕРРИТОРИИ"
+        },
+        {
+          "page": 101,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
+        },
+        {
+          "page": 102,
+          "quote": "1. СОСТОЯНИЕ ОКРУЖАЮЩЕЙ СРЕДЫ НА БАЙКАЛЬСКОЙ ПРИРОДНОЙ ТЕРРИТОРИИ"
+        },
+        {
+          "page": 103,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
+        },
+        {
+          "page": 104,
+          "quote": "1. СОСТОЯНИЕ ОКРУЖАЮЩЕЙ СРЕДЫ НА БАЙКАЛЬСКОЙ ПРИРОДНОЙ ТЕРРИТОРИИ"
+        },
+        {
+          "page": 105,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
+        },
+        {
+          "page": 106,
+          "quote": "1. СОСТОЯНИЕ ОКРУЖАЮЩЕЙ СРЕДЫ НА БАЙКАЛЬСКОЙ ПРИРОДНОЙ ТЕРРИТОРИИ"
+        }
+      ],
+      "section_read_scope": "Заголовок1.2.1.3 после озёрных выводов на PDF 100; Таблица1.2.1.14 и пять выводов на PDF 106, до1.2.2",
+      "reviewed_section": {
+        "number": "1.2.1.3",
+        "start_page": 100,
+        "end_page": 106,
+        "start_marker": "Заголовок1.2.1.3 после озёрных выводов на PDF 100",
+        "end_marker": "Таблица1.2.1.14 и пять выводов на PDF 106, до1.2.2"
+      },
+      "printed_page_range": "97–103"
+    },
+    {
+      "path": "notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md",
+      "sha256": "bf698e20961d02b0cc127f3bbc670e6f45bf32bb5d889e28e9111c871a8a2e2e",
+      "title": "Радиационный мониторинг трёх регионов БПТ в 2017",
+      "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
+      "source_sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+      "report_year": 2017,
+      "pages": [
+        157,
+        158,
+        159
+      ],
+      "section": "1.2.9 Радиационный мониторинг трёх регионов БПТ в 2017",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "articles": [
+        "syntheses/radiation-monitoring.md",
+        "syntheses/atmospheric-deposition.md"
+      ],
+      "themes": [
+        "Радиационный мониторинг"
+      ],
+      "territories": [
+        "Байкальская природная территория; точный охват указан в конспекте"
+      ],
+      "indicators": [
+        "137Cs",
+        "210Pb",
+        "22Na",
+        "40K",
+        "7Be",
+        "Аэрозольные станции",
+        "Бета-активность",
+        "Гамма-фон",
+        "Дозовые пункты",
+        "Контрольный уровень",
+        "Критический уровень",
+        "МАЭД",
+        "Пункты выпадений",
+        "Суммарная активность",
+        "Суммарная бета-активность"
+      ],
+      "evidence": [
+        {
+          "page": 157,
+          "quote": "156                                                            Государственный доклад"
+        },
+        {
+          "page": 158,
+          "quote": "О состоянии озера Байкал и мерах по его охране в 2017 году                             157"
+        },
+        {
+          "page": 159,
+          "quote": "158                                                            Государственный доклад"
+        }
+      ],
+      "section_read_scope": "Заголовок1.2.9 на PDF 157; Выводы подтаблицей на PDF 159; следующая глава на PDF 160",
+      "reviewed_section": {
+        "number": "1.2.9",
+        "start_page": 157,
+        "end_page": 159,
+        "start_marker": "Заголовок1.2.9 на PDF 157",
+        "end_marker": "Выводы подтаблицей на PDF 159; следующая глава на PDF 160"
+      },
+      "printed_page_range": "156–158"
+    },
+    {
+      "path": "notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md",
+      "sha256": "71d314c5ffa49dcfd0cf131801a52d0f4fa6de5dec3b30285f7c501ece17e50e",
+      "title": "Радиационный мониторинг БПТ в 2018",
+      "source_id": "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ",
+      "source_sha256": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
+      "report_year": 2018,
+      "pages": [
+        160,
+        161
+      ],
+      "section": "1.2.9 Радиационный мониторинг БПТ в 2018",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "articles": [
+        "syntheses/radiation-monitoring.md",
+        "syntheses/atmospheric-deposition.md"
+      ],
+      "themes": [
+        "Радиационный мониторинг"
+      ],
+      "territories": [
+        "Байкальская природная территория; точный охват указан в конспекте"
+      ],
+      "indicators": [
+        "137Cs",
+        "22Na",
+        "40K",
+        "7Be",
+        "Аэрозольные станции",
+        "Бета-активность",
+        "Гамма-фон",
+        "Дозовые пункты",
+        "Критический уровень",
+        "МАЭД",
+        "Пункты выпадений",
+        "Суммарная активность",
+        "Суммарная бета-активность"
+      ],
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "О состоянии озера Байкал и мерах по его охране в 2018 году                             159"
+        },
+        {
+          "page": 161,
+          "quote": "160                                                            Государственный доклад"
+        }
+      ],
+      "section_read_scope": "Заголовок1.2.9 на PDF 160; Выводы PDF 161; глава1.3 на PDF 162",
+      "reviewed_section": {
+        "number": "1.2.9",
+        "start_page": 160,
+        "end_page": 161,
+        "start_marker": "Заголовок1.2.9 на PDF 160",
+        "end_marker": "Выводы PDF 161; глава1.3 на PDF 162"
+      },
+      "printed_page_range": "159–160"
+    },
+    {
+      "path": "notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/radiation-2019.md",
+      "sha256": "f0617f291be771a9cc17b5d659a30b01722c72bcbd42a28e07241a6b4fcff167",
+      "title": "Радиационный мониторинг БПТ в 2019:краткая годовая сводка",
+      "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+      "source_sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+      "report_year": 2019,
+      "pages": [
+        168
+      ],
+      "section": "1.2.9 Радиационный мониторинг БПТ в 2019:краткая годовая сводка",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "articles": [
+        "syntheses/radiation-monitoring.md"
+      ],
+      "themes": [
+        "Радиационный мониторинг"
+      ],
+      "territories": [
+        "Байкальская природная территория; точный охват указан в конспекте"
+      ],
+      "indicators": [
+        "Аэрозольные станции",
+        "Бета-активность",
+        "Гамма-фон",
+        "Дозовые пункты",
+        "Пункты выпадений",
+        "Суммарная активность",
+        "Суммарная бета-активность"
+      ],
+      "evidence": [
+        {
+          "page": 168,
+          "quote": "(ФГБУ «Иркутское УГМС» Росгидромета, ФГБУ «Забайкальское УГМС» Росгидро-"
+        }
+      ],
+      "section_read_scope": "Заголовок1.2.9 вначале PDF 168; Конецвыводов PDF 168; 1.3на PDF 169",
+      "reviewed_section": {
+        "number": "1.2.9",
+        "start_page": 168,
+        "end_page": 168,
+        "start_marker": "Заголовок1.2.9 вначале PDF 168",
+        "end_marker": "Конецвыводов PDF 168; 1.3на PDF 169"
+      },
+      "printed_page_range": "166"
+    },
+    {
+      "path": "notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md",
+      "sha256": "da029caf013395f8cb4547703e66759ba27fccb54e96c6d97e917666c8463cce",
+      "title": "Радиационный мониторинг БПТ в 2020",
+      "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+      "source_sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+      "report_year": 2020,
+      "pages": [
+        177,
+        178,
+        179
+      ],
+      "section": "1.2.9 Радиационный мониторинг БПТ в 2020",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "articles": [
+        "syntheses/radiation-monitoring.md",
+        "syntheses/atmospheric-deposition.md"
+      ],
+      "themes": [
+        "Радиационный мониторинг"
+      ],
+      "territories": [
+        "Байкальская природная территория; точный охват указан в конспекте"
+      ],
+      "indicators": [
+        "137Cs",
+        "22Na",
+        "40K",
+        "7Be",
+        "Аэрозольные станции",
+        "Бета-активность",
+        "Гамма-фон",
+        "Дозовые пункты",
+        "Критический уровень",
+        "МАЭД",
+        "Пункты выпадений",
+        "Суммарная активность",
+        "Суммарная бета-активность"
+      ],
+      "evidence": [
+        {
+          "page": 177,
+          "quote": "колебалась от –7 °С, –12 °С до –12 °С, –17 °С, при прояснении понижалась до –17 °С,"
+        },
+        {
+          "page": 178,
+          "quote": "В 2020 году гамма-спектрометрическим методом в квартальных пробах атмосфер-"
+        },
+        {
+          "page": 179,
+          "quote": "Максимальное значение МАЭД (0,24 мкЗв/час) было отмечено 25 марта в с. Менза."
+        }
+      ],
+      "section_read_scope": "После климатических выводов на PDF 177; Радиационные выводы до1.3 на PDF 179",
+      "reviewed_section": {
+        "number": "1.2.9",
+        "start_page": 177,
+        "end_page": 179,
+        "start_marker": "После климатических выводов на PDF 177",
+        "end_marker": "Радиационные выводы до1.3 на PDF 179"
+      },
+      "printed_page_range": "176–178"
+    },
+    {
+      "path": "notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md",
+      "sha256": "2483df58cf381d7374da9ca94f4473833cc21261ff38254fa97664abd9820d07",
+      "title": "Радиационный мониторинг БПТ в 2021",
+      "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+      "source_sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+      "report_year": 2021,
+      "pages": [
+        180,
+        181,
+        182
+      ],
+      "section": "1.2.9 Радиационный мониторинг БПТ в 2021",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "articles": [
+        "syntheses/radiation-monitoring.md",
+        "syntheses/atmospheric-deposition.md"
+      ],
+      "themes": [
+        "Радиационный мониторинг"
+      ],
+      "territories": [
+        "Байкальская природная территория; точный охват указан в конспекте"
+      ],
+      "indicators": [
+        "137Cs",
+        "22Na",
+        "40K",
+        "7Be",
+        "Аэрозольные станции",
+        "Бета-активность",
+        "Гамма-фон",
+        "Дозовые пункты",
+        "Критический уровень",
+        "МАЭД",
+        "Пункты выпадений",
+        "Суммарная активность",
+        "Суммарная бета-активность"
+      ],
+      "evidence": [
+        {
+          "page": 180,
+          "quote": "Осенью (сентябрь – октябрь) средняя температура за сезон была на 0,1–1,0 °С выше,"
+        },
+        {
+          "page": 181,
+          "quote": "10 декабря. Минимальное значение МАЭД (0,08 мкЗв/час) было зарегистрировано на"
+        },
+        {
+          "page": 182,
+          "quote": "ниже показателя по Республике Бурятия (1,0 Бк/м2.сут). Максимальная суточная величина"
+        }
+      ],
+      "section_read_scope": "Заголовок1.2.9 после климатическихвыводов PDF 180; Выводы до1.3на PDF 182",
+      "reviewed_section": {
+        "number": "1.2.9",
+        "start_page": 180,
+        "end_page": 182,
+        "start_marker": "Заголовок1.2.9 после климатическихвыводов PDF 180",
+        "end_marker": "Выводы до1.3на PDF 182"
+      },
+      "printed_page_range": "179–181"
+    },
+    {
+      "path": "notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md",
+      "sha256": "e0a2598db24acfe95cb6af04f96a8b7caba4ebb8328bbd83e48a60d100078f19",
+      "title": "Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения",
+      "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+      "source_sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+      "report_year": 2021,
+      "pages": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "section": "1.2.1.3 Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "articles": [
+        "syntheses/groundwater-geological-monitoring.md",
+        "syntheses/water-quality-evidence.md",
+        "syntheses/bcbk-legacy.md"
+      ],
+      "themes": [
+        "Подземные воды"
+      ],
+      "territories": [
+        "Байкальская природная территория; точный охват указан в конспекте"
+      ],
+      "indicators": [
+        "pH",
+        "ГОНС пункты",
+        "Годовая амплитуда max",
+        "Годовая амплитуда min",
+        "Добыча",
+        "Добыча в пределах МПВ",
+        "Добыча и извлечение всего",
+        "Запасы",
+        "Использовано всего",
+        "Нефтепродукты",
+        "Окисляемость",
+        "ПТВ",
+        "Потери и сброс без использования",
+        "Потери/сброс БЦБК",
+        "Скважины",
+        "Сульфаты",
+        "Сухой остаток",
+        "ХПВ",
+        "Цветность (единица источника)"
+      ],
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "Из  19  месторождений  (участков)  в  2021 году  эксплуатировались  восемь"
+        },
+        {
+          "page": 106,
+          "quote": "Суммарный отбор подземных вод на территории Иркутской области в"
+        },
+        {
+          "page": 107,
+          "quote": "положение уровней сохранилось на отметках близких к среднемноголетней норме (до 0,2 м"
+        },
+        {
+          "page": 108,
+          "quote": "Рис. 1.2.1.3.2. Изменение содержания сульфат-иона в подземных водах промплощадки БЦБК"
+        },
+        {
+          "page": 109,
+          "quote": "Рис. 1.2.1.3.5. Изменение цветности подземных вод береговой полосы БЦБК (скважина 6а)"
+        },
+        {
+          "page": 110,
+          "quote": "М о н и т о р и н г п о д з е м н ы х в о д . Государственный мониторинг подземных вод"
+        }
+      ],
+      "section_read_scope": "Выбранные страницы PDF 105–110 внутри1.2.1.3; не начало всего подраздела; PDF 110 сзабайкальским мониторингом ивыводами; предшествующая Бурятияне прочитана",
+      "scope_review_decision": {
+        "status": "partial",
+        "reviewed_at": "2026-12-02",
+        "reason": "Выбранные фрагменты, не весь родительский раздел; границы и исключения указаны.",
+        "scope": "named_parent_section"
+      },
+      "printed_page_range": "104–109"
+    },
+    {
+      "path": "notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md",
+      "sha256": "fdcc425965236484d0e9bf01c3f028f58a4e561b64485a832048e58f813513a1",
+      "title": "Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК",
+      "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+      "source_sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+      "report_year": 2022,
+      "pages": [
+        101,
+        102
+      ],
+      "section": "1.2.1.3 Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "articles": [
+        "syntheses/groundwater-geological-monitoring.md",
+        "syntheses/water-quality-evidence.md",
+        "syntheses/bcbk-legacy.md"
+      ],
+      "themes": [
+        "Подземные воды"
+      ],
+      "territories": [
+        "Байкальская природная территория; точный охват указан в конспекте"
+      ],
+      "indicators": [
+        "ГОНС пункты",
+        "Годовая амплитуда max",
+        "Годовая амплитуда min",
+        "Добыча в пределах МПВ",
+        "Добыча и извлечение всего",
+        "Использовано всего",
+        "Минерализация",
+        "Нефтепродукты max",
+        "Нефтепродукты min",
+        "ПТВ",
+        "Потери и сброс без использования",
+        "Потери/сброс БЦБК",
+        "Скважины",
+        "Температура",
+        "ХПВ"
+      ],
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "Д о б ы ч а ,  и з в л е ч е н и е  и  и с п о л ь з о в а н и е  п о д з е м н ы х  в о д .  Добыча"
+        },
+        {
+          "page": 102,
+          "quote": "О состоянии озера Байкал и мерах по его охране в 2022 году"
+        }
+      ],
+      "section_read_scope": "Выбранная добыча/мониторингИркутскойЦЭЗ на PDF 101; Конец иркутской химии на PDF 102 передЗабайкальскимкраем",
+      "scope_review_decision": {
+        "status": "partial",
+        "reviewed_at": "2026-12-02",
+        "reason": "Выбранные фрагменты, не весь родительский раздел; границы и исключения указаны.",
+        "scope": "named_parent_section"
+      },
+      "printed_page_range": "100–101"
+    },
+    {
+      "path": "notes/official-b4e3fcfe0e41e26ea03b/climate-normal-optical-context.md",
+      "sha256": "845805b6e7b767fca4cdce9a6fd58b1ce19e05ff3aa254a0a3b1be8a23ec1fe0",
+      "title": "Норма 1991–2020 истанции Хужир–Иркутск:методическийконтекст 2025",
+      "source_id": "official-b4e3fcfe0e41e26ea03b",
+      "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+      "report_year": 2025,
+      "pages": [
+        35,
+        36
+      ],
+      "section": "2.3.1 Оптическая плотность и прозрачность атмосферы; выбранный байкальский/методический контекст",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "articles": [
+        "syntheses/climate-bpt.md",
+        "syntheses/integrated-environmental-state-baikal-2015-2025.md"
+      ],
+      "themes": [
+        "Методы климатического сравнения"
+      ],
+      "territories": [
+        "Байкальская природная территория; точный охват указан в конспекте"
+      ],
+      "indicators": [
+        "Базовый период климатического показателя"
+      ],
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "Обзор состояния и загрязнения окружающей среды в Российской Федерации за 2025 год"
+        },
+        {
+          "page": 36,
+          "quote": "Обзор состояния и загрязнения окружающей среды в Российской Федерации за 2025 год"
+        }
+      ],
+      "section_read_scope": "Выбранные абзацыоптическойплотности PDF 35–36; Не полный атмосферный раздел; последующиерисунки2.8–9неизучены",
+      "scope_review_decision": {
+        "status": "partial",
+        "reviewed_at": "2026-12-02",
+        "reason": "Выбранные фрагменты, не весь родительский раздел; границы и исключения указаны.",
+        "scope": "named_parent_section"
+      },
+      "additional_context_outside_primary_range": true,
+      "printed_page_range": "35–36"
+    },
+    {
+      "path": "notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/climate-norm-wsdi-context.md",
+      "sha256": "5cfa6fe43b0a027bff870726f4c398df6315c9b419a6f624c50af7e6e6c769bc",
+      "title": "КлиматическийиндексWSDI:база 1961–1990 вдокладе 2021",
+      "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+      "source_sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+      "report_year": 2021,
+      "pages": [
+        288
+      ],
+      "section": "2.6 (выбранный методический блок) КлиматическийиндексWSDI:база 1961–1990 вдокладе 2021",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "articles": [
+        "syntheses/climate-bpt.md",
+        "syntheses/integrated-environmental-state-baikal-2015-2025.md"
+      ],
+      "themes": [
+        "Методы климатического сравнения"
+      ],
+      "territories": [
+        "Байкальская природная территория; точный охват указан в конспекте"
+      ],
+      "indicators": [
+        "Базовый период климатического показателя"
+      ],
+      "evidence": [
+        {
+          "page": 288,
+          "quote": "Рис. 2.6.5. Динамика количества дней с экстремально низкими и высокими температурами воздуха"
+        }
+      ],
+      "section_read_scope": "ОпределениеWSDIиматериалы2.6.5–6на PDF 288; Доабзаца«Криогенныепроцессы»; невесьразделнаучныхисследований",
+      "scope_review_decision": {
+        "status": "partial",
+        "reviewed_at": "2026-12-02",
+        "reason": "Выбранные фрагменты, не весь родительский раздел; границы и исключения указаны.",
+        "scope": "named_parent_section"
+      },
+      "printed_page_range": "287"
     }
   ],
   "whole_corpus_substantive_completeness": false

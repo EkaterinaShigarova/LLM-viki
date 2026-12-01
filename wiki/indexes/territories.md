@@ -135,6 +135,19 @@
 - [2024: Осадки, снежный покров и химия снега в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/precipitation-snow-2024.md) — доклад 2024.
 - [2024: Климатические условия и опасные явления БПТ в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/climate-2024.md) — доклад 2024.
 
+## Байкальская природная территория; точный охват указан в конспекте
+
+- [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+- [Радиационный мониторинг трёх регионов БПТ в 2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/radiation-2017.md) — доклад 2017.
+- [Радиационный мониторинг БПТ в 2018](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/radiation-2018.md) — доклад 2018.
+- [Радиационный мониторинг БПТ в 2019:краткая годовая сводка](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/radiation-2019.md) — доклад 2019.
+- [Радиационный мониторинг БПТ в 2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/radiation-2020.md) — доклад 2020.
+- [Радиационный мониторинг БПТ в 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/radiation-2021.md) — доклад 2021.
+- [Подземные воды 2021:учёт Иркутской ЦЭЗ, скважины БЦБК и ограничения](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/groundwater-irkutsk-fragments-2021.md) — доклад 2021.
+- [Подземные воды Иркутской ЦЭЗ БПТ 2022:режим, ретроспектива и БЦБК](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/groundwater-irkutsk-fragments-2022.md) — доклад 2022.
+- [Норма 1991–2020 истанции Хужир–Иркутск:методическийконтекст 2025](../notes/official-b4e3fcfe0e41e26ea03b/climate-normal-optical-context.md) — доклад 2025.
+- [КлиматическийиндексWSDI:база 1961–1990 вдокладе 2021](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/climate-norm-wsdi-context.md) — доклад 2021.
+
 ## Байкальский заповедник и охранная зона
 
 - [2023: туристическая инфраструктура и отходы Байкальского заповедника](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/protected-area-tourism.md) — доклад 2023.
