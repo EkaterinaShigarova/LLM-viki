@@ -3855,7 +3855,7 @@
       "coverage": "selected_subsection_partial",
       "expert_review": false,
       "section": "1.2.5 «Леса»,площади/лесистость/использование/таблицы1.2.5.1–3",
-      "section_read_scope": "Все три таблицы с продолжениями и их контекст;остальные блоки лесопатологии/восстановления раскрыты в связанном конспекте,граница до1.2.6.",
+      "section_read_scope": "Весь лесной раздел совместно со связанным forest-health-reforestation.md; ресурсы, все таблицы, здоровье, восстановление и три вывода; атмосферный текст на139 исключён.",
       "evidence": [
         {
           "page": 136,
@@ -3900,7 +3900,14 @@
         "Наземные экосистемы",
         "Лесопатологический мониторинг",
         "Ограничения сопоставимости"
-      ]
+      ],
+      "reviewed_section": {
+        "number": "1.2.5",
+        "start_page": 136,
+        "end_page": 139,
+        "start_marker": "Заголовок1.2.5 на PDF136",
+        "end_marker": "Три вывода на PDF139 перед заголовком1.2.6"
+      }
     },
     {
       "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/forest-health-reforestation.md",
@@ -6931,7 +6938,14 @@
         "Радиационный мониторинг",
         "Атмосферные выпадения"
       ],
-      "section_read_scope": "Весь 1.2.9 после заголовка на 191 до конца выводов на 193; климат191 и глава1.3 на194 исключены."
+      "section_read_scope": "Весь 1.2.9 после заголовка на 191 до конца выводов на 193; климат191 и глава1.3 на194 исключены.",
+      "reviewed_section": {
+        "number": "1.2.9",
+        "start_page": 191,
+        "end_page": 193,
+        "start_marker": "Заголовок1.2.9 после климатической выноски на PDF191",
+        "end_marker": "Конец всех трёх выводов на PDF193; перед главой1.3 на194"
+      }
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/angara-yenisei-cascade.md",
@@ -9297,6 +9311,342 @@
         {
           "page": 236,
           "quote": "05-11341"
+        }
+      ]
+    },
+    {
+      "path": "notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/radiation-2015.md",
+      "sha256": "3c1dad580bd30d1d36782e92a8ccde9a88706364da7636e82b28ee3807c95569",
+      "title": "2015: Радиационный мониторинг БПТ в 2015 году",
+      "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+      "source_sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+      "report_year": 2015,
+      "pages": [
+        167,
+        168,
+        169
+      ],
+      "section": "1.2.9 Радиационный мониторинг БПТ в 2015 году",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "reviewed_section": {
+        "number": "1.2.9",
+        "start_page": 167,
+        "end_page": 169,
+        "start_marker": "Заголовок 1.2.9 на PDF167",
+        "end_marker": "Последний абзац выводов на PDF169"
+      },
+      "section_read_scope": "Весь подраздел в текстовых границах; соседние блоки на общей странице исключены.",
+      "articles": [
+        "syntheses/radiation-monitoring.md",
+        "syntheses/atmospheric-deposition.md"
+      ],
+      "themes": [
+        "Радиационный мониторинг"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Показатели и единицы сохранены в конспекте и CSV"
+      ],
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "О состоянии озера Байкал и мерах по его охране в 2015 году                             167"
+        },
+        {
+          "page": 168,
+          "quote": "168                                                            Государственный доклад"
+        },
+        {
+          "page": 169,
+          "quote": "О состоянии озера Байкал и мерах по его охране в 2015 году                             169"
+        }
+      ]
+    },
+    {
+      "path": "notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/radiation-2016.md",
+      "sha256": "0eda7af4ab5bfac0e0234187b2fa291c27464e6086a07d2e206b57a54df722ee",
+      "title": "2016: Радиационный мониторинг БПТ в 2016 году",
+      "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+      "source_sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+      "report_year": 2016,
+      "pages": [
+        165,
+        166,
+        167
+      ],
+      "section": "1.2.9 Радиационный мониторинг БПТ в 2016 году",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "reviewed_section": {
+        "number": "1.2.9",
+        "start_page": 165,
+        "end_page": 167,
+        "start_marker": "Заголовок 1.2.9 на PDF165",
+        "end_marker": "Конец выводов на PDF167"
+      },
+      "section_read_scope": "Весь подраздел в текстовых границах; соседние блоки на общей странице исключены.",
+      "articles": [
+        "syntheses/radiation-monitoring.md",
+        "syntheses/atmospheric-deposition.md"
+      ],
+      "themes": [
+        "Радиационный мониторинг"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Показатели и единицы сохранены в конспекте и CSV"
+      ],
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "О состоянии озера Байкал и мерах по его охране в 2016 году                             165"
+        },
+        {
+          "page": 166,
+          "quote": "166                                                            Государственный доклад"
+        },
+        {
+          "page": 167,
+          "quote": "О состоянии озера Байкал и мерах по его охране в 2016 году                             167"
+        }
+      ]
+    },
+    {
+      "path": "notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/radiation-2022.md",
+      "sha256": "784e0026da10283d599cea6feae3e67bf17c2dd9f3d6f2299eb9e6ea263e6aab",
+      "title": "2022: Радиационный мониторинг БПТ в 2022 году",
+      "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+      "source_sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+      "report_year": 2022,
+      "pages": [
+        178,
+        179
+      ],
+      "section": "1.2.9 Радиационный мониторинг БПТ в 2022 году",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "reviewed_section": {
+        "number": "1.2.9",
+        "start_page": 178,
+        "end_page": 179,
+        "start_marker": "После климатических выводов, заголовок 1.2.9 на PDF178",
+        "end_marker": "Выводы в конце PDF179, до главы1.3 на PDF180"
+      },
+      "section_read_scope": "Весь подраздел в текстовых границах; соседние блоки на общей странице исключены.",
+      "articles": [
+        "syntheses/radiation-monitoring.md",
+        "syntheses/atmospheric-deposition.md"
+      ],
+      "themes": [
+        "Радиационный мониторинг"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Показатели и единицы сохранены в конспекте и CSV"
+      ],
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "О состоянии озера Байкал и мерах по его охране в 2022 году"
+        },
+        {
+          "page": 179,
+          "quote": "исхождения (137Cs) в 2022 году составила 0,018*Е-5 Бк/м3. Минимальная измеряемая объ-"
+        }
+      ]
+    },
+    {
+      "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/radiation-2024.md",
+      "sha256": "50d86854a768f9c2abc1c809738065dca602cd00ab79f566847c5184e8ebb08b",
+      "title": "2024: Радиационный мониторинг БПТ в 2024 году",
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "report_year": 2024,
+      "pages": [
+        159,
+        160
+      ],
+      "section": "1.2.9 Радиационный мониторинг БПТ в 2024 году",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "reviewed_section": {
+        "number": "1.2.9",
+        "start_page": 159,
+        "end_page": 160,
+        "start_marker": "После пункта5 климатических выводов на PDF159",
+        "end_marker": "Конец радиационных выводов PDF160; глава1.3 на PDF161"
+      },
+      "section_read_scope": "Весь подраздел в текстовых границах; соседние блоки на общей странице исключены.",
+      "articles": [
+        "syntheses/radiation-monitoring.md",
+        "syntheses/atmospheric-deposition.md"
+      ],
+      "themes": [
+        "Радиационный мониторинг"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Показатели и единицы сохранены в конспекте и CSV"
+      ],
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
+        },
+        {
+          "page": 160,
+          "quote": "1. СОСТОЯНИЕ ОКРУЖАЮЩЕЙ СРЕДЫ НА БАЙКАЛЬСКОЙ ПРИРОДНОЙ ТЕРРИТОРИИ"
+        }
+      ]
+    },
+    {
+      "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/precipitation-snow-2024.md",
+      "sha256": "65c2999a1f70d436eb7b4a221fe92e8145a1758770f59f2798040a775107a729",
+      "title": "2024: Осадки, снежный покров и химия снега в 2024 году",
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "report_year": 2024,
+      "pages": [
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153
+      ],
+      "section": "1.2.7 Осадки, снежный покров и химия снега в 2024 году",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "reviewed_section": {
+        "number": "1.2.7",
+        "start_page": 147,
+        "end_page": 153,
+        "start_marker": "Ниже выводов атмосферного раздела на PDF147, заголовок 1.2.7",
+        "end_marker": "Пункты4–5 выводов сверху PDF153, до заголовка1.2.8"
+      },
+      "section_read_scope": "Весь подраздел в текстовых границах; соседние блоки на общей странице исключены.",
+      "articles": [
+        "syntheses/precipitation-snow-regime.md",
+        "syntheses/atmospheric-deposition.md"
+      ],
+      "themes": [
+        "Климат и снежный покров"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Показатели и единицы сохранены в конспекте и CSV"
+      ],
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
+        },
+        {
+          "page": 148,
+          "quote": "1. СОСТОЯНИЕ ОКРУЖАЮЩЕЙ СРЕДЫ НА БАЙКАЛЬСКОЙ ПРИРОДНОЙ ТЕРРИТОРИИ"
+        },
+        {
+          "page": 149,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
+        },
+        {
+          "page": 150,
+          "quote": "1. СОСТОЯНИЕ ОКРУЖАЮЩЕЙ СРЕДЫ НА БАЙКАЛЬСКОЙ ПРИРОДНОЙ ТЕРРИТОРИИ"
+        },
+        {
+          "page": 151,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
+        },
+        {
+          "page": 152,
+          "quote": "1. СОСТОЯНИЕ ОКРУЖАЮЩЕЙ СРЕДЫ НА БАЙКАЛЬСКОЙ ПРИРОДНОЙ ТЕРРИТОРИИ"
+        },
+        {
+          "page": 153,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
+        }
+      ]
+    },
+    {
+      "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/climate-2024.md",
+      "sha256": "e1e61c2c91458967c593fd593eefb497d94659c6d47ff003fa5d20b0c795dff3",
+      "title": "2024: Климатические условия и опасные явления БПТ в 2024 году",
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "report_year": 2024,
+      "pages": [
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159
+      ],
+      "section": "1.2.8 Климатические условия и опасные явления БПТ в 2024 году",
+      "coverage": "selected_subsection_partial",
+      "expert_review": false,
+      "reviewed_section": {
+        "number": "1.2.8",
+        "start_page": 153,
+        "end_page": 159,
+        "start_marker": "Заголовок1.2.8 после выводов снега на PDF153",
+        "end_marker": "Пункт5 климатических выводов перед радиационным заголовком на PDF159"
+      },
+      "section_read_scope": "Весь подраздел в текстовых границах; соседние блоки на общей странице исключены.",
+      "articles": [
+        "syntheses/climate-bpt.md",
+        "syntheses/precipitation-snow-regime.md"
+      ],
+      "themes": [
+        "Климат и снежный покров"
+      ],
+      "territories": [
+        "Байкальская природная территория"
+      ],
+      "indicators": [
+        "Показатели и единицы сохранены в конспекте и CSV"
+      ],
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
+        },
+        {
+          "page": 154,
+          "quote": "1. СОСТОЯНИЕ ОКРУЖАЮЩЕЙ СРЕДЫ НА БАЙКАЛЬСКОЙ ПРИРОДНОЙ ТЕРРИТОРИИ"
+        },
+        {
+          "page": 155,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
+        },
+        {
+          "page": 156,
+          "quote": "1. СОСТОЯНИЕ ОКРУЖАЮЩЕЙ СРЕДЫ НА БАЙКАЛЬСКОЙ ПРИРОДНОЙ ТЕРРИТОРИИ"
+        },
+        {
+          "page": 157,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
+        },
+        {
+          "page": 158,
+          "quote": "1. СОСТОЯНИЕ ОКРУЖАЮЩЕЙ СРЕДЫ НА БАЙКАЛЬСКОЙ ПРИРОДНОЙ ТЕРРИТОРИИ"
+        },
+        {
+          "page": 159,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»"
         }
       ]
     }

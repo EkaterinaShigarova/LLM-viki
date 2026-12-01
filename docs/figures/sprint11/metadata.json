@@ -1,0 +1,13 @@
+{
+  "figure": "snow-deposition-2022-2024.png",
+  "input_dataset": "datasets/sprint11_snow_series.csv",
+  "input_sha256": "3bbe989c5e4ae9353143ea9d7fb2a20423104810a29f5a8b5314298d2be285c9",
+  "period": "Зимние снеговые съёмки 2022–2024; не три полных календарных года осаждения",
+  "source_references": [
+    "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p179",
+    "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p151",
+    "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p152"
+  ],
+  "comparability_status": "partially comparable",
+  "limitations": "Число и состав проб, координаты, индивидуальный водный запас и длительность накопления неизвестны. Точки без интерполяции, доверительных интервалов и линии тренда; смещение по X только для читаемости."
+}

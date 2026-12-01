@@ -127,6 +127,7 @@
 ## Спринт 10. Покрытие и междисциплинарные связи
 
 [Общее состояние](syntheses/integrated-environmental-state-baikal-2015-2025.md) · [Аудит](../docs/SPRINT_10_FINAL_COVERAGE_AUDIT.md) · [Готовность](../docs/LLM_VIKI_COMPLETION_CRITERIA.md).
+- [Спринт11: новые исследования и границы](../docs/SPRINT_11_VERIFIED_COVERAGE_EXPANSION.md).
 <!-- CURATED LINKS END -->
 
 <!-- HUMAN NOTES -->

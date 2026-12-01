@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "full_corpus_toc_audit_complete": false,
+  "sections": [
+    {
+      "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+      "source_sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+      "year": 2015,
+      "section_id": "1.2.9",
+      "section_title": "Радиационный мониторинг БПТ в 2015 году",
+      "parent_section": "1.2",
+      "start_pdf_page": 167,
+      "end_pdf_page": 169,
+      "printed_page_range": "167–169",
+      "verification_status": "verified_boundaries_and_full_section_reading",
+      "evidence": "Заголовок 1.2.9 на PDF167; Последний абзац выводов на PDF169. Native текст и изображения страниц просмотрены; таблицы/выводы включены.",
+      "scope": "subsection_only",
+      "notes": "Общие страницы ограничены текстовыми маркерами.",
+      "note_path": "notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/radiation-2015.md",
+      "supporting_note_paths": ""
+    },
+    {
+      "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+      "source_sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+      "year": 2016,
+      "section_id": "1.2.9",
+      "section_title": "Радиационный мониторинг БПТ в 2016 году",
+      "parent_section": "1.2",
+      "start_pdf_page": 165,
+      "end_pdf_page": 167,
+      "printed_page_range": "165–167",
+      "verification_status": "verified_boundaries_and_full_section_reading",
+      "evidence": "Заголовок 1.2.9 на PDF165; Конец выводов на PDF167. Native текст и изображения страниц просмотрены; таблицы/выводы включены.",
+      "scope": "subsection_only",
+      "notes": "Общие страницы ограничены текстовыми маркерами.",
+      "note_path": "notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/radiation-2016.md",
+      "supporting_note_paths": ""
+    },
+    {
+      "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+      "source_sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+      "year": 2022,
+      "section_id": "1.2.9",
+      "section_title": "Радиационный мониторинг БПТ в 2022 году",
+      "parent_section": "1.2",
+      "start_pdf_page": 178,
+      "end_pdf_page": 179,
+      "printed_page_range": "177–178",
+      "verification_status": "verified_boundaries_and_full_section_reading",
+      "evidence": "После климатических выводов, заголовок 1.2.9 на PDF178; Выводы в конце PDF179, до главы1.3 на PDF180. Native текст и изображения страниц просмотрены; таблицы/выводы включены.",
+      "scope": "subsection_only",
+      "notes": "Общие страницы ограничены текстовыми маркерами.",
+      "note_path": "notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/radiation-2022.md",
+      "supporting_note_paths": ""
+    },
+    {
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "year": 2024,
+      "section_id": "1.2.9",
+      "section_title": "Радиационный мониторинг БПТ в 2024 году",
+      "parent_section": "1.2",
+      "start_pdf_page": 159,
+      "end_pdf_page": 160,
+      "printed_page_range": "156–157",
+      "verification_status": "verified_boundaries_and_full_section_reading",
+      "evidence": "После пункта5 климатических выводов на PDF159; Конец радиационных выводов PDF160; глава1.3 на PDF161. Native текст и изображения страниц просмотрены; таблицы/выводы включены.",
+      "scope": "subsection_only",
+      "notes": "Общие страницы ограничены текстовыми маркерами.",
+      "note_path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/radiation-2024.md",
+      "supporting_note_paths": ""
+    },
+    {
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "year": 2024,
+      "section_id": "1.2.7",
+      "section_title": "Осадки, снежный покров и химия снега в 2024 году",
+      "parent_section": "1.2",
+      "start_pdf_page": 147,
+      "end_pdf_page": 153,
+      "printed_page_range": "144–150",
+      "verification_status": "verified_boundaries_and_full_section_reading",
+      "evidence": "Ниже выводов атмосферного раздела на PDF147, заголовок 1.2.7; Пункты4–5 выводов сверху PDF153, до заголовка1.2.8. Native текст и изображения страниц просмотрены; таблицы/выводы включены.",
+      "scope": "subsection_only",
+      "notes": "Общие страницы ограничены текстовыми маркерами.",
+      "note_path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/precipitation-snow-2024.md",
+      "supporting_note_paths": ""
+    },
+    {
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "year": 2024,
+      "section_id": "1.2.8",
+      "section_title": "Климатические условия и опасные явления БПТ в 2024 году",
+      "parent_section": "1.2",
+      "start_pdf_page": 153,
+      "end_pdf_page": 159,
+      "printed_page_range": "150–156",
+      "verification_status": "verified_boundaries_and_full_section_reading",
+      "evidence": "Заголовок1.2.8 после выводов снега на PDF153; Пункт5 климатических выводов перед радиационным заголовком на PDF159. Native текст и изображения страниц просмотрены; таблицы/выводы включены.",
+      "scope": "subsection_only",
+      "notes": "Общие страницы ограничены текстовыми маркерами.",
+      "note_path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/climate-2024.md",
+      "supporting_note_paths": ""
+    },
+    {
+      "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+      "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+      "year": 2023,
+      "section_id": "1.2.9",
+      "section_title": "Радиационная обстановка",
+      "parent_section": "1.2",
+      "start_pdf_page": 191,
+      "end_pdf_page": 193,
+      "printed_page_range": "189–191",
+      "verification_status": "verified_existing_note_boundaries",
+      "evidence": "Сверены оригинальные изображения PDF191–193, полный конспект radiation-monitoring.md, списки сетей, все выводы. Климат над заголовком исключён; 1.3 начинается194.",
+      "scope": "subsection_only",
+      "notes": "Исправление старого статуса без нового извлечения тех же данных.",
+      "note_path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/radiation-monitoring.md",
+      "supporting_note_paths": ""
+    },
+    {
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "year": 2024,
+      "section_id": "1.2.5",
+      "section_title": "Леса",
+      "parent_section": "1.2",
+      "start_pdf_page": 136,
+      "end_pdf_page": 139,
+      "printed_page_range": "133–136",
+      "verification_status": "verified_existing_note_boundaries",
+      "evidence": "Сверены весь исходный текст и изображения PDF136–139, три таблицы с продолжениями, выводы и оба взаимосвязанных конспекта forest-resources-use.md/forest-health-reforestation.md. Начало1.2.5; конец перед1.2.6 на общей139.",
+      "scope": "subsection_only",
+      "notes": "Совместный охват двумя связанными конспектами; health отдельно не объявлен полным лесным разделом.",
+      "note_path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/forest-resources-use.md",
+      "supporting_note_paths": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/forest-health-reforestation.md"
+    }
+  ],
+  "toc_locations": {
+    "2015": [
+      6,
+      7
+    ],
+    "2016": [
+      6,
+      7
+    ],
+    "2017": [
+      7,
+      8
+    ],
+    "2018": [
+      7,
+      8
+    ],
+    "2019": [
+      8,
+      9
+    ],
+    "2020": [
+      7,
+      8
+    ],
+    "2021": [
+      8,
+      9
+    ],
+    "2022": [
+      4,
+      5
+    ],
+    "2023": [
+      3,
+      4
+    ],
+    "2024": [
+      4,
+      5
+    ],
+    "2025": [
+      3,
+      4
+    ]
+  }
+}

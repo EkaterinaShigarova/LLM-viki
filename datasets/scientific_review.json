@@ -6995,10 +6995,10 @@
     "syntheses/atmospheric-deposition.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-10",
+      "reviewed_at": "2026-12-01",
       "human_confirmation": null,
       "scientific_review_required": true,
-      "body_sha256": "1545eda04132521364834bd980863da6237e513a1158a23b062b6adf603e77ed",
+      "body_sha256": "c258b78a7951f251a18cf307850f9282c4b0e4ebe45da29e513ba8820d8a2dab",
       "claim_ids": [
         "hydrology3-20261104-10",
         "hydrology3-20261104-11",
@@ -7010,7 +7010,9 @@
         "snow2023-atmospheric-deposition-01",
         "snow2023-atmospheric-deposition-02",
         "snow2023-atmospheric-deposition-03",
-        "snow2023-atmospheric-deposition-04"
+        "snow2023-atmospheric-deposition-04",
+        "sprint11-snowmethod",
+        "sprint11-snowmetal"
       ],
       "source_revisions": {
         "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
@@ -7018,8 +7020,8 @@
         "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Прежние выбранные сверки сохранены;новые блоки1.2.7за2023 и сопоставление программ проверены локально. Полная атомизация и научная рецензия не заявляются.",
-      "review_method": "Source reading by knowledge-base agent; exact cached contexts and selected original table/figure views; not specialist review",
+      "coverage": "Сохранены прежние утверждения и добавлены проверенные материалы спринта11.",
+      "review_method": "Native-текст и оригинальные изображения; таблицы с продолжениями, арифметика и сопоставимость проверены агентом.",
       "review_history": [
         {
           "at": "2026-11-10",
@@ -7074,6 +7076,30 @@
             "air2023-atmospheric-deposition-01"
           ],
           "scope": "Добавлен раздел1.2.7за2023:осадки,снег,снежная химия;прежние блоки и HUMAN NOTES сохранены."
+        },
+        {
+          "at": "2026-12-01",
+          "archived_article": {
+            "article": "syntheses/atmospheric-deposition.md",
+            "sha256": "ef471a84d4c210452054edaedacdf18c6ccbf398978f65462d75d6dbb2bc4d99",
+            "path": "data/wiki_updates/versions/ef471a84d4c210452054edaedacdf18c6ccbf398978f65462d75d6dbb2bc4d99.md",
+            "source_commit": "470dd1c85fd08dc2b2ec8835765c5e743753bc45"
+          },
+          "previous_body_sha256": "1545eda04132521364834bd980863da6237e513a1158a23b062b6adf603e77ed",
+          "previous_claim_ids": [
+            "hydrology3-20261104-10",
+            "hydrology3-20261104-11",
+            "hydrology3-20261104-12",
+            "hydrology3-20261104-13",
+            "hydrology3-20261104-14",
+            "air2020-atmospheric-deposition-01",
+            "air2023-atmospheric-deposition-01",
+            "snow2023-atmospheric-deposition-01",
+            "snow2023-atmospheric-deposition-02",
+            "snow2023-atmospheric-deposition-03",
+            "snow2023-atmospheric-deposition-04"
+          ],
+          "scope": "Спринт11: новое полное чтение подразделов и межгодовая проверка."
         }
       ],
       "reviewed_evidence": [
@@ -7172,6 +7198,24 @@
           "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
           "report_year": 2025,
           "page": 158
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 150
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 151
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 152
         }
       ]
     },
@@ -9057,24 +9101,27 @@
     "syntheses/precipitation-snow-regime.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-10",
+      "reviewed_at": "2026-12-01",
       "human_confirmation": null,
       "scientific_review_required": true,
-      "body_sha256": "cbb867aeb5b5aed44ee7a459b66a628f3085e8e924d2006746ad21c897483e71",
+      "body_sha256": "71db1a0fd50c47ceb98c7b5bf6df372aaec27660cf328cb0994cfb0620c28a72",
       "claim_ids": [
         "snow2023-precipitation-snow-regime-01",
         "snow2023-precipitation-snow-regime-02",
         "snow2023-precipitation-snow-regime-03",
         "snow2023-precipitation-snow-regime-04",
         "snow2023-precipitation-snow-regime-05",
-        "climate2023-precipitation-snow-regime-01"
+        "climate2023-precipitation-snow-regime-01",
+        "sprint11-snowweather",
+        "sprint11-snowunits",
+        "sprint11-snowchem"
       ],
       "source_revisions": {
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
-      "coverage": "Прежние выбранные блоки сохранены;новые климатические блоки2023/сравнение2015/2022 сверены локально. Полная атомизация и научная рецензия не заявляются.",
-      "review_method": "Source section reading; native text, original page images and explicit scopes; not specialist review",
+      "coverage": "Сохранены прежние утверждения и добавлены проверенные материалы спринта11.",
+      "review_method": "Native-текст и оригинальные изображения; таблицы с продолжениями, арифметика и сопоставимость проверены агентом.",
       "review_history": [
         {
           "at": "2026-11-10",
@@ -9092,6 +9139,25 @@
             "snow2023-precipitation-snow-regime-05"
           ],
           "scope": "Добавлен весь климатический раздел2023 с сохранением прежних блоков/HUMAN NOTES."
+        },
+        {
+          "at": "2026-12-01",
+          "archived_article": {
+            "article": "syntheses/precipitation-snow-regime.md",
+            "sha256": "4d1904546ccb9377c9a634a792be46eaac70a5a0d0d40d62c327a2a2bd85e7a6",
+            "path": "data/wiki_updates/versions/4d1904546ccb9377c9a634a792be46eaac70a5a0d0d40d62c327a2a2bd85e7a6.md",
+            "source_commit": "470dd1c85fd08dc2b2ec8835765c5e743753bc45"
+          },
+          "previous_body_sha256": "cbb867aeb5b5aed44ee7a459b66a628f3085e8e924d2006746ad21c897483e71",
+          "previous_claim_ids": [
+            "snow2023-precipitation-snow-regime-01",
+            "snow2023-precipitation-snow-regime-02",
+            "snow2023-precipitation-snow-regime-03",
+            "snow2023-precipitation-snow-regime-04",
+            "snow2023-precipitation-snow-regime-05",
+            "climate2023-precipitation-snow-regime-01"
+          ],
+          "scope": "Спринт11: новое полное чтение подразделов и межгодовая проверка."
         }
       ],
       "reviewed_evidence": [
@@ -9148,31 +9214,84 @@
           "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
           "report_year": 2023,
           "page": 183
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 148
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 149
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 150
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 152
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 151
         }
       ]
     },
     "syntheses/climate-bpt.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-10",
+      "reviewed_at": "2026-12-01",
       "human_confirmation": null,
       "scientific_review_required": true,
-      "body_sha256": "fdf9861f4e9e2db176e836c9669df226697f062899ce5611d494bde635791a7c",
+      "body_sha256": "4b35f05daae469d27b259f93f110d6399234e121d1fba96a3b6a7c0bb84d918b",
       "claim_ids": [
         "climate2023-climate-bpt-01",
         "climate2023-climate-bpt-02",
         "climate2023-climate-bpt-03",
         "climate2023-climate-bpt-04",
-        "climate2023-climate-bpt-05"
+        "climate2023-climate-bpt-05",
+        "sprint11-clim2024",
+        "sprint11-hazards",
+        "sprint11-climconflict"
       ],
       "source_revisions": {
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
         "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
-        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e"
+        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
-      "coverage": "Пять выбранных блоков2023 и методическое сопоставление с2015/2022 по локальным страницам;не полная атомизация и не независимая научная рецензия.",
-      "review_method": "Native page texts, original images, explicit reporting periods and selected source statements",
-      "review_history": [],
+      "coverage": "Сохранены прежние утверждения и добавлены проверенные материалы спринта11.",
+      "review_method": "Native-текст и оригинальные изображения; таблицы с продолжениями, арифметика и сопоставимость проверены агентом.",
+      "review_history": [
+        {
+          "at": "2026-12-01",
+          "archived_article": {
+            "article": "syntheses/climate-bpt.md",
+            "sha256": "cbcbdbe4c2dedee551b23c57573f8304f6d1022f83bc4e891b674401e0d2fb8f",
+            "path": "data/wiki_updates/versions/cbcbdbe4c2dedee551b23c57573f8304f6d1022f83bc4e891b674401e0d2fb8f.md",
+            "source_commit": "470dd1c85fd08dc2b2ec8835765c5e743753bc45"
+          },
+          "previous_body_sha256": "fdf9861f4e9e2db176e836c9669df226697f062899ce5611d494bde635791a7c",
+          "previous_claim_ids": [
+            "climate2023-climate-bpt-01",
+            "climate2023-climate-bpt-02",
+            "climate2023-climate-bpt-03",
+            "climate2023-climate-bpt-04",
+            "climate2023-climate-bpt-05"
+          ],
+          "scope": "Спринт11: новое полное чтение подразделов и межгодовая проверка."
+        }
+      ],
       "reviewed_evidence": [
         {
           "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
@@ -9245,24 +9364,74 @@
           "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
           "report_year": 2022,
           "page": 172
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 153
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 154
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 157
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 158
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 155
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 156
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 159
         }
       ]
     },
     "syntheses/radiation-monitoring.md": {
       "status": "ai_source_checked",
       "reviewer_type": "ai_agent",
-      "reviewed_at": "2026-11-10",
+      "reviewed_at": "2026-12-01",
       "human_confirmation": null,
       "scientific_review_required": true,
-      "body_sha256": "5ffc439792e94a8b97b6664e7ad90cf18d1ecb65e097e1d3f96016c06d656c08",
+      "body_sha256": "a3f98a3be2380c3906d64d2d5baa1280bef27901f4d6d1da526526b219ac7a5f",
       "claim_ids": [
         "radiation2023-01",
         "radiation2023-02",
         "radiation2023-03",
-        "radiation2023-04"
+        "radiation2023-04",
+        "sprint11-net",
+        "sprint11-dose",
+        "sprint11-aero",
+        "sprint11-recent"
       ],
       "source_revisions": {
-        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+        "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
       "reviewed_evidence": [
         {
@@ -9282,9 +9451,83 @@
           "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
           "report_year": 2023,
           "page": 193
+        },
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 167
+        },
+        {
+          "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+          "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+          "report_year": 2016,
+          "page": 165
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 178
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 159
+        },
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 168
+        },
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 169
+        },
+        {
+          "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+          "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+          "report_year": 2016,
+          "page": 166
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 179
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 160
         }
       ],
-      "coverage": "Четыре выбранных блока раздела2023; один источник, без независимой многолетней проверки."
+      "coverage": "Сохранены прежние утверждения и добавлены проверенные материалы спринта11.",
+      "review_history": [
+        {
+          "at": "2026-12-01",
+          "archived_article": {
+            "article": "syntheses/radiation-monitoring.md",
+            "sha256": "782f4e2d9b3afba78d414b9b381e3c4abdab0f8e250d8e781fdadc9b52b34d30",
+            "path": "data/wiki_updates/versions/782f4e2d9b3afba78d414b9b381e3c4abdab0f8e250d8e781fdadc9b52b34d30.md",
+            "source_commit": "470dd1c85fd08dc2b2ec8835765c5e743753bc45"
+          },
+          "previous_body_sha256": "5ffc439792e94a8b97b6664e7ad90cf18d1ecb65e097e1d3f96016c06d656c08",
+          "previous_claim_ids": [
+            "radiation2023-01",
+            "radiation2023-02",
+            "radiation2023-03",
+            "radiation2023-04"
+          ],
+          "scope": "Спринт11: новое полное чтение подразделов и межгодовая проверка."
+        }
+      ],
+      "review_method": "Native-текст и оригинальные изображения; таблицы с продолжениями, арифметика и сопоставимость проверены агентом."
     },
     "syntheses/anthropogenic-pressure-baikal.md": {
       "status": "ai_source_checked",
@@ -16883,6 +17126,370 @@
         "Десять госдокладов и отдельный обзор 2025"
       ],
       "next_step": "Получить паспорта станций, индивидуальные пробы и календарь отбора; сверить методы."
+    },
+    {
+      "id": "sprint11-issue-1",
+      "title": "Сеть 2015: 18 пунктов или 17 перечисленных?",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint11-net"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 167,
+          "quote": "–  мощность экспозиционной дозы гамма-излучения (МЭД) на местности – на 18 стан­"
+        },
+        {
+          "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+          "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+          "report_year": 2016,
+          "page": 165,
+          "quote": "– мощность амбиентного эквивалента дозы (МЭД) на 18 станциях (Ангарск, Байкальск,"
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 178,
+          "quote": "О состоянии озера Байкал и мерах по его охране в 2022 году"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 159,
+          "quote": "ЭД) – на двадцати станциях (Ангарск, Байкальск,     15.01.2024."
+        }
+      ],
+      "conclusion": "Расхождение/ограничение локализовано; значения не заменены предположением.",
+      "source_versions": [
+        "Доклад2015:PDF167",
+        "Доклад2016:PDF165",
+        "Доклад2022:PDF178",
+        "Доклад2024:PDF159"
+      ],
+      "next_step": "Нужен паспорт дозовой сети 2015 и подтверждение включения Култука."
+    },
+    {
+      "id": "sprint11-issue-2",
+      "title": "Доза и расхождения таблицы/прозы 2015",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint11-dose"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 168,
+          "quote": "ринск). Среднегодовой радиационный фон составил 17 мкР/ч (в 2014  г. – 16 мкР/ч), что"
+        },
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 169,
+          "quote": "Величина МЭД       мкР/час   сред.     14    16    14    16    18    13    17    17     0"
+        },
+        {
+          "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+          "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+          "report_year": 2016,
+          "page": 165,
+          "quote": "– мощность амбиентного эквивалента дозы (МЭД) на 18 станциях (Ангарск, Байкальск,"
+        }
+      ],
+      "conclusion": "Расхождение/ограничение локализовано; значения не заменены предположением.",
+      "source_versions": [
+        "Доклад2015:PDF168",
+        "Доклад2015:PDF169",
+        "Доклад2016:PDF165"
+      ],
+      "next_step": "Нужны годовые сводки Бурятского ЦГМС и Забайкальского УГМС, объяснение весов и единиц."
+    },
+    {
+      "id": "sprint11-issue-3",
+      "title": "Аэрозоли 2015–2016: ретроспектива и знаменатель",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint11-aero"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "report_year": 2015,
+          "page": 167,
+          "quote": "станции Иркутск 24 ноября и составил 163,2·10–5 Бк/м3 (в 4,3 раза превысил среднесуточную"
+        },
+        {
+          "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+          "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+          "report_year": 2016,
+          "page": 166,
+          "quote": "радиоактивных       10–5 Бк/м3  max    136,2  207,6    27        Измерения не проводились"
+        }
+      ],
+      "conclusion": "Расхождение/ограничение локализовано; значения не заменены предположением.",
+      "source_versions": [
+        "Доклад2015:PDF167",
+        "Доклад2016:PDF166"
+      ],
+      "next_step": "Нужна исходная сводка максимумов 2015/2016 и формула опубликованных 27%."
+    },
+    {
+      "id": "sprint11-issue-4",
+      "title": "Сарма 2024: дата максимума и месячный порог",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint11-recent"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 179,
+          "quote": "до 0,17 мкЗв/ч, составив 0,15 мкЗв/ч в среднем за год, что ниже уровня 2021 года (0,17 мкЗв/ч)."
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 193,
+          "quote": "критического значения (14,0 Бк/м².сутки).         сутки, что выше уровня прошлого года (0,8 Бк/"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 159,
+          "quote": "Бохан,   Иркутск,   Казачинское,   Качуг,   Усолье-    значения для этой станции Нкр. ВЗ – 0,32 мкЗв/ч"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 160,
+          "quote": "пунктах Бурятии, входящих в БПТ, изменялись от    среднем за год составило 1,2 Бк/м2 сутки, что соот-"
+        }
+      ],
+      "conclusion": "Расхождение/ограничение локализовано; значения не заменены предположением.",
+      "source_versions": [
+        "Доклад2022:PDF179",
+        "Доклад2023:PDF193",
+        "Доклад2024:PDF159",
+        "Доклад2024:PDF160"
+      ],
+      "next_step": "Нужен месячный критерий ВЗ на июнь и журнал измерений 20 июня."
+    },
+    {
+      "id": "sprint11-issue-5",
+      "title": "Снег 2024: состав выборок и периоды накопления",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint11-snowweather",
+        "sprint11-snowchem",
+        "sprint11-snowmethod",
+        "sprint11-snowmetal"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 148,
+          "quote": "горах – до 109 см, что около и на 10-20 см ниже    Закаменского района, в с. Кырен и с. Тунка Тункин-"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 149,
+          "quote": "бирском районе – 144 мм (176%). До 2-3 месячных    края в 2024 г. осадков выпало 340-516 мм – около и"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 151,
+          "quote": "1,6 до 6,9). По сравнению с 2023 г. средние концен-       В таблице 1.2.7.1. представлена оценка средних"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 150,
+          "quote": "ровавшегося в течение 117-140 дней; на ледовой    существенно не изменилось."
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 152,
+          "quote": "Район п. Култук – г. Слюдянка                                                   390,99                   762,40"
+        }
+      ],
+      "conclusion": "Расхождение/ограничение локализовано; значения не заменены предположением.",
+      "source_versions": [
+        "Доклад2024:PDF148",
+        "Доклад2024:PDF149",
+        "Доклад2024:PDF151",
+        "Доклад2024:PDF150",
+        "Доклад2024:PDF152"
+      ],
+      "next_step": "Нужны индивидуальные пробы, водный запас, координаты, сроки и границы статистических совокупностей."
+    },
+    {
+      "id": "sprint11-issue-6",
+      "title": "Снежный раздел 2024: итоговые единицы и диапазоны",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint11-snowunits"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 149,
+          "quote": "Тункинского района количеством 166 мм (184%).      мм (1,5-2 нормы: 177-192%). В апреле в Хилокском"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 150,
+          "quote": "конце февраля составляла 6-14 см, в с. Менза Крас-    выпадений соединений марганца увеличились в 2,6"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 152,
+          "quote": "ской нормы. Высота снежного покрова в конце зимы была в диапазоне 6-4 см. Весной в Хи-"
+        }
+      ],
+      "conclusion": "Расхождение/ограничение локализовано; значения не заменены предположением.",
+      "source_versions": [
+        "Доклад2024:PDF149",
+        "Доклад2024:PDF150",
+        "Доклад2024:PDF152"
+      ],
+      "next_step": "Нужно редакционное уточнение 6–4/6–14, 1,5–2%/177–192%, доли нормы/превышения и принадлежности высот снега."
+    },
+    {
+      "id": "sprint11-issue-7",
+      "title": "Климат 2024: база нормы и событийные измерения",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint11-clim2024",
+        "sprint11-hazards"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 153,
+          "quote": "воздуха в феврале была на 2-4°С ниже многолетних    ставила +7…+12°С, на побережье Байкала +4…+8°С"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 154,
+          "quote": "на 2-4°С превысила многолетние значения. В начале     ростей ветра между слоями вносила свой вклад в"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 157,
+          "quote": "по юго-западу и северу -9, -15°С.                      матическую норму на 0,4-1°С."
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 158,
+          "quote": "тура воздуха была на 1-1,6°С выше климатической    туры воздуха через 0°С в сторону понижения про-"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 155,
+          "quote": "адвекция холода на 10-16°С за сутки.                шение уровня воды на 65-229 см. Создались не-"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 156,
+          "quote": "Пожароопасный  период.  Чрезвычайная   (5         Температура в первой декаде апреля ночью -4,"
+        }
+      ],
+      "conclusion": "Расхождение/ограничение локализовано; значения не заменены предположением.",
+      "source_versions": [
+        "Доклад2024:PDF153",
+        "Доклад2024:PDF154",
+        "Доклад2024:PDF157",
+        "Доклад2024:PDF158",
+        "Доклад2024:PDF155",
+        "Доклад2024:PDF156"
+      ],
+      "next_step": "Нужны базовый климатический период, станционные ряды, синхронные створы качества воды и раздельный учёт пожарной опасности/пожаров."
+    },
+    {
+      "id": "sprint11-issue-8",
+      "title": "Климат 2024: выводы против сезонных оценок",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint11-climconflict"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 156,
+          "quote": "среднемесячная температура воздуха была выше    средних многолетних значений на 2-4°С, в августе"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 157,
+          "quote": "верным и юго-западным районам в ясные ночи, в       В течение зимнего сезона (январь-март) сред-"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 158,
+          "quote": "немесячными температурами ниже нормы. Весной температура была выше нормы, летом и"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 159,
+          "quote": "вается частота и интенсивность экстремальных погодных явлений, таких как сильные ветры,"
+        }
+      ],
+      "conclusion": "Расхождение/ограничение локализовано; значения не заменены предположением.",
+      "source_versions": [
+        "Доклад2024:PDF156",
+        "Доклад2024:PDF157",
+        "Доклад2024:PDF158",
+        "Доклад2024:PDF159"
+      ],
+      "next_step": "Нужно редакционное уточнение летней температуры Бурятии и зимнего периода Забайкалья."
     }
   ],
   "findings": [

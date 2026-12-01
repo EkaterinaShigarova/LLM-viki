@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "baseline_commit": "470dd1c85fd08dc2b2ec8835765c5e743753bc45",
+  "date": "2026-12-01",
+  "timezone": "Asia/Irkutsk",
+  "scientific_review": "agent_source_checks_not_independent_peer_review",
+  "versions": {
+    "python": "3.12.14",
+    "pymupdf": "1.26.6",
+    "matplotlib": "3.10.8"
+  },
+  "tests": {
+    "run": 92,
+    "passed": 91,
+    "skipped": 1,
+    "skip_reason": "test_raster_recognition: Tesseract rus model is not installed"
+  },
+  "checks": {
+    "lint": {
+      "errors": [],
+      "warnings": [
+        "year 2003: no title-verified processed source",
+        "year 2004: no title-verified processed source",
+        "year 2005: no title-verified processed source",
+        "year 2006: no title-verified processed source",
+        "year 2007: no title-verified processed source",
+        "year 2008: no title-verified processed source",
+        "year 2009: no title-verified processed source",
+        "year 2010: no title-verified processed source",
+        "year 2011: no title-verified processed source",
+        "year 2012: no title-verified processed source",
+        "year 2013: no title-verified processed source",
+        "year 2014: no title-verified processed source",
+        "year 2026: no title-verified processed source"
+      ],
+      "pages": 256,
+      "observations": 168
+    },
+    "science": {
+      "scientific_data": {
+        "errors": [],
+        "unique_source_excerpts": 239,
+        "checked_local_excerpts": 239,
+        "source_pdf_checksums": 11,
+        "source_fact_cards": 17,
+        "expert_review": false
+      },
+      "article_claims": {
+        "errors": [],
+        "warnings": [],
+        "articles_reviewed": 49,
+        "claims_reviewed": 646,
+        "evidence_references": 1698,
+        "checked_local_references": 1698,
+        "articles_pending": 0
+      },
+      "encyclopedia": {
+        "articles": 49,
+        "article_page_references": 1011,
+        "unique_source_pages": 469,
+        "documents": 11,
+        "years": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "citation_occurrences": 1832,
+        "checked_local_references": 1011,
+        "errors": []
+      },
+      "retained_drafts_and_candidates": {
+        "errors": [],
+        "drafts": 2,
+        "source_excerpts": 18,
+        "checked_local_excerpts": 18,
+        "pdf_checksums_checked": 8,
+        "editorial_candidates": 3,
+        "evidence_blocks": 11,
+        "curated_quantities": 21,
+        "historical_reviews_on_changed_article": 4,
+        "published": false,
+        "expert_review": false
+      }
+    },
+    "knowledge": {
+      "notes": {
+        "errors": [],
+        "notes": 162,
+        "documents_with_notes": 11,
+        "distinct_physical_pages_with_notes": 498,
+        "checked_local_note_references": 611,
+        "full_document_completeness_established": false,
+        "expert_review": false
+      },
+      "wiki": {
+        "errors": [],
+        "warnings": [
+          "year 2003: no title-verified processed source",
+          "year 2004: no title-verified processed source",
+          "year 2005: no title-verified processed source",
+          "year 2006: no title-verified processed source",
+          "year 2007: no title-verified processed source",
+          "year 2008: no title-verified processed source",
+          "year 2009: no title-verified processed source",
+          "year 2010: no title-verified processed source",
+          "year 2011: no title-verified processed source",
+          "year 2012: no title-verified processed source",
+          "year 2013: no title-verified processed source",
+          "year 2014: no title-verified processed source",
+          "year 2026: no title-verified processed source"
+        ],
+        "pages": 256,
+        "observations": 168
+      }
+    },
+    "evidence": {
+      "reviewed_rows": 168,
+      "checked_against_local_pages": 168,
+      "unavailable_pages": 0,
+      "errors": []
+    }
+  },
+  "rebuild": "All 12 CSV byte-identical; figure and figure metadata byte-identical on repeated build.",
+  "original_sources": [
+    {
+      "id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+      "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+      "report_year": 2015,
+      "pages": 372,
+      "bytes": 388310570,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+      "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+      "report_year": 2022,
+      "pages": 374,
+      "bytes": 100524952,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+      "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+      "report_year": 2023,
+      "pages": 414,
+      "bytes": 19594529,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "report_year": 2024,
+      "pages": 353,
+      "bytes": 30433910,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+      "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+      "report_year": 2019,
+      "pages": 348,
+      "bytes": 14878852,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+      "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+      "report_year": 2020,
+      "pages": 361,
+      "bytes": 12640593,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+      "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+      "report_year": 2021,
+      "pages": 372,
+      "bytes": 25328698,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "id": "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ",
+      "sha256": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
+      "report_year": 2018,
+      "pages": 342,
+      "bytes": 8079399,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
+      "sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+      "report_year": 2017,
+      "pages": 341,
+      "bytes": 237121292,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+      "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+      "report_year": 2016,
+      "pages": 374,
+      "bytes": 103039770,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "id": "official-b4e3fcfe0e41e26ea03b",
+      "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+      "report_year": 2025,
+      "pages": 227,
+      "bytes": 16075454,
+      "authenticity": "official_verified"
+    }
+  ],
+  "preservation": {
+    "previous_archives_checked": 69,
+    "current_archives": 73,
+    "human_notes_blocks_checked": 90,
+    "observations": 168,
+    "baseline_manifest": "config/sprint11_preservation.json"
+  },
+  "changed_files_count": 61,
+  "files": {
+    "PLAN.md": {
+      "sha256": "7dc5eaf7bcdb98707e909d750c8221aa1a8a47d0f4b335cb570d47e7c0e1dd9e",
+      "bytes": 5553
+    },
+    "PROGRESS.md": {
+      "sha256": "dacc7d50038d12290ec9aa5c3553fe9c7587965ee9d013df380f433d8066ccb1",
+      "bytes": 89767
+    },
+    "README.md": {
+      "sha256": "50f45388010fb8ab50853670551850420e04e5e2fa5784f6a84bda613913667f",
+      "bytes": 9852
+    },
+    "baikal/knowledge.py": {
+      "sha256": "c827d0652027114edfce5971e422476b0712f455321cef82f229eadb6b9c4e49",
+      "bytes": 16282
+    },
+    "config/encyclopedia.json": {
+      "sha256": "1cd8f0c095c7a4ebd93890927bb7cc0340a2cddb4f3973bec796507c000e3ed2",
+      "bytes": 322001
+    },
+    "config/sprint11_preservation.json": {
+      "sha256": "d41276bc5eeffc52e4fda3cf5fcf80893c29d4d51bb63bc7b2331d8daa8016c8",
+      "bytes": 34564
+    },
+    "config/sprint11_verified_sections.json": {
+      "sha256": "510da98f5a6547debb2b48d7e4d7b0fe1aac18815c5597f70bfc279eebd68839",
+      "bytes": 9329
+    },
+    "datasets/article_provenance.json": {
+      "sha256": "1e6432a7dee11e4fb41f75925eb4d4af3f021d374046e66c68e2159aeaa31fab",
+      "bytes": 214005
+    },
+    "datasets/coverage_matrix.csv": {
+      "sha256": "43b91cfc245f96f5b374cc872774ccc3f3208fe37cab3de043c6b08d5d7b1012",
+      "bytes": 126540
+    },
+    "datasets/encyclopedia_evidence.json": {
+      "sha256": "ac5eb95033ae675320483ced795b958baae2760427d507c4fc0e2403b60b728e",
+      "bytes": 5853363
+    },
+    "datasets/knowledge_notes.json": {
+      "sha256": "82e235a68db521c00757795e1faec77321c060729873900b6179427b7fecdaf7",
+      "bytes": 2947614
+    },
+    "datasets/scientific_review.json": {
+      "sha256": "fc9a699e7d6a4bf4d32490b8a45c0acedf60e82ec531b643ea4e657b4a46c757",
+      "bytes": 2733629
+    },
+    "datasets/scientific_review_claims.json": {
+      "sha256": "878f7a85c4856d7445906e5599de3ede2eed535afdf90a442513c9817b610627",
+      "bytes": 10930119
+    },
+    "datasets/sprint11_comparability.csv": {
+      "sha256": "976e2381e4ce0f3bb738f9b48a99bc8aee99f92fc17358b03f51909d22b04b7a",
+      "bytes": 49167
+    },
+    "datasets/sprint11_contents_audit_queue.csv": {
+      "sha256": "096b505755f02d076be26c8ab51ea5266c443dded50a21a3895b5a59e9f20845",
+      "bytes": 3660
+    },
+    "datasets/sprint11_coverage_decisions.csv": {
+      "sha256": "6756a648fd286ec5c7cab5b77b77bce9242eeaad1f7d23ab3cd87faf72539d20",
+      "bytes": 6331
+    },
+    "datasets/sprint11_coverage_matrix.csv": {
+      "sha256": "e20171db910284d0923f092b898d2a0acf224478186dcfc1906534d03600b71a",
+      "bytes": 148446
+    },
+    "datasets/sprint11_note_scope_audit.csv": {
+      "sha256": "e9d9fb0bf162bcbc6626609ebd7a1f41683f433889cf0e39e4c704777b37f07c",
+      "bytes": 92125
+    },
+    "datasets/sprint11_radiation_prose.csv": {
+      "sha256": "e542930f727644063838c6ef61ea00d0b4bbd5d82ed6a35d95e49f5a1e6f57ff",
+      "bytes": 23905
+    },
+    "datasets/sprint11_recalculations.csv": {
+      "sha256": "b1ac918b9c9529d4f0589d98946fa03fcbd571384240d521dd5edccdf5938990",
+      "bytes": 34145
+    },
+    "datasets/sprint11_snow_chemistry_ranges.csv": {
+      "sha256": "3f023455e671c94db8a42a2757f0efa42719af5408f92d602e5b067961fb972b",
+      "bytes": 61765
+    },
+    "datasets/sprint11_snow_republication_check.csv": {
+      "sha256": "2e71d4bcb7f6c0279e106aaac105d3cd1ad8222ecf0d3eb09d660573de02c703",
+      "bytes": 13791
+    },
+    "datasets/sprint11_snow_series.csv": {
+      "sha256": "3bbe989c5e4ae9353143ea9d7fb2a20423104810a29f5a8b5314298d2be285c9",
+      "bytes": 57528
+    },
+    "datasets/sprint11_source_extracts.json": {
+      "sha256": "6ea3713848cbfc724e99082b5d3fa3cce2e2f66c9b8268f82cc5ab38e47e23b1",
+      "bytes": 253423
+    },
+    "datasets/sprint11_table_transcription.csv": {
+      "sha256": "e8fb05b84241442ed13d9d6eae73b17e63f8af0518ca54ee4da081a079edece8",
+      "bytes": 55056
+    },
+    "datasets/sprint11_verified_contents.csv": {
+      "sha256": "b745fb852d38bd07938cd5ee68b2baa0f3ae3bdbf407c450cb434d603bcbae24",
+      "bytes": 6003
+    },
+    "docs/LLM_VIKI_COMPLETION_CRITERIA.md": {
+      "sha256": "5ca8056f74673879dc9694e94dd78c326c2af360accd6a7bec2a72cf54e975e9",
+      "bytes": 9686
+    },
+    "docs/REMAINING.md": {
+      "sha256": "f7a2bf931691b4a1f14878ff8bf55180ee215252e37b9fef708ab8f196ae4a2d",
+      "bytes": 45669
+    },
+    "docs/SPRINT_11_VERIFIED_COVERAGE_EXPANSION.md": {
+      "sha256": "30306cc0be9580ce125237b5b2a940eb2125ac8d5faab44584d4570914999e30",
+      "bytes": 35951
+    },
+    "docs/USER_GUIDE.md": {
+      "sha256": "bdb139f575a9e2dcb69c12c07868c668e115ae4f06a12d8ab140c95715fed6dd",
+      "bytes": 45214
+    },
+    "docs/figures/sprint11/metadata.json": {
+      "sha256": "5644ba3d19d73dcd845c56d3d4eaac9fece3df94bb98dc4497706f0471e332b0",
+      "bytes": 961
+    },
+    "docs/figures/sprint11/snow-deposition-2022-2024.png": {
+      "sha256": "8d9db28ce399558a05be03bf7a997ac81dd49a23ec9a36fce02b61a4b16baa81",
+      "bytes": 137026
+    },
+    "scripts/build_sprint11_coverage.py": {
+      "sha256": "7baa780bc5154c053c778045a3619d12c0e9f5255a93d4ed5c7c39090977abe3",
+      "bytes": 21250
+    },
+    "scripts/build_sprint11_figures.py": {
+      "sha256": "104319534c67f681378690d80a5497a3bc2aed81dc239ebe08673c70f5bc124c",
+      "bytes": 3456
+    },
+    "tests/test_sprint11_coverage.py": {
+      "sha256": "e16400cecc62e95b523cb8ed12e50abec9a544b133892606b51aa6a72b1eb20e",
+      "bytes": 6102
+    },
+    "wiki/LOG.md": {
+      "sha256": "42d5382fda2ee98787fd34040f6ec505f0d6b8b0e3cb61a6b41238d4f242a4bb",
+      "bytes": 44778
+    },
+    "wiki/catalog.md": {
+      "sha256": "348504a18234cc3027c12e79bbb44645a69f8d60bfec9385e0bdc96f3b91a1da",
+      "bytes": 171451
+    },
+    "wiki/coverage.md": {
+      "sha256": "d73a40bdcac288c3a9d2c7e08acfb81ca2267a2f1fbebdd3cbae6a3ab72ba2ae",
+      "bytes": 5768
+    },
+    "wiki/index.md": {
+      "sha256": "ad5e7a82ae03d5a71c9f2a0a3c1ac73ffc541ce3dd912ed5e0640c7590b4036d",
+      "bytes": 15157
+    },
+    "wiki/indexes/indicators.md": {
+      "sha256": "aa0751527335e3c597eb730cc5d3a1dbca170f31096789d2c135f757816c55c5",
+      "bytes": 160787
+    },
+    "wiki/indexes/territories.md": {
+      "sha256": "99e6ac968bc344d206eb55feee9419930c68f1b93b2407f59285706a59abed75",
+      "bytes": 118396
+    },
+    "wiki/indexes/years.md": {
+      "sha256": "2f816b7eaafff64bb7cb54eab8dd79855b71b55b4b2c0c69dd618852abaae72f",
+      "bytes": 33967
+    },
+    "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/index.md": {
+      "sha256": "b326dc3c42ac96eac3b5dfa16f5137e3d9d7ed566bbec5500270157e90b499f1",
+      "bytes": 23234
+    },
+    "wiki/notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/index.md": {
+      "sha256": "149c34095710e7046d62e847727a8cb92a8b61a9fbc7e9c5b49c1f120cddee55",
+      "bytes": 11979
+    },
+    "wiki/notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/radiation-2015.md": {
+      "sha256": "3c1dad580bd30d1d36782e92a8ccde9a88706364da7636e82b28ee3807c95569",
+      "bytes": 6011
+    },
+    "wiki/notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/index.md": {
+      "sha256": "900e04ef466b20446a97b9e753ecb22ba8490510f4ea64c43c809f4df0bfd3ae",
+      "bytes": 10601
+    },
+    "wiki/notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/radiation-2016.md": {
+      "sha256": "0eda7af4ab5bfac0e0234187b2fa291c27464e6086a07d2e206b57a54df722ee",
+      "bytes": 6449
+    },
+    "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/index.md": {
+      "sha256": "6fa692541b1522bfa3e2934bb4f61b7f68f9bcff4180d07fa56d68b18ee471a2",
+      "bytes": 6929
+    },
+    "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/radiation-2022.md": {
+      "sha256": "784e0026da10283d599cea6feae3e67bf17c2dd9f3d6f2299eb9e6ea263e6aab",
+      "bytes": 6629
+    },
+    "wiki/notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/climate-2024.md": {
+      "sha256": "e1e61c2c91458967c593fd593eefb497d94659c6d47ff003fa5d20b0c795dff3",
+      "bytes": 11729
+    },
+    "wiki/notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/index.md": {
+      "sha256": "6995b4835baf595555db573a15565a35239aff0f66070ca058fcb13b6a80a1e3",
+      "bytes": 24109
+    },
+    "wiki/notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/precipitation-snow-2024.md": {
+      "sha256": "65c2999a1f70d436eb7b4a221fe92e8145a1758770f59f2798040a775107a729",
+      "bytes": 13285
+    },
+    "wiki/notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/radiation-2024.md": {
+      "sha256": "50d86854a768f9c2abc1c809738065dca602cd00ab79f566847c5184e8ebb08b",
+      "bytes": 6388
+    },
+    "wiki/questions.md": {
+      "sha256": "496f3198ded67581d6da756283edce9a1f43be10604443b803869758b196c7bc",
+      "bytes": 119250
+    },
+    "wiki/syntheses/atmospheric-deposition.md": {
+      "sha256": "09b1f1a0083d7173028c640ba3a0e57c60bdd7633942e725a26a364e16fdbfa8",
+      "bytes": 25686
+    },
+    "wiki/syntheses/climate-bpt.md": {
+      "sha256": "e818e61fc9b08eacf8dadfa89b03c9984ddaed9d69bdc261d9a60f76ca39a38c",
+      "bytes": 13146
+    },
+    "wiki/syntheses/precipitation-snow-regime.md": {
+      "sha256": "e24be846f578fd31434bbf5d025a80b37ff0bc606a87b1428d022536b00b1068",
+      "bytes": 14499
+    },
+    "wiki/syntheses/radiation-monitoring.md": {
+      "sha256": "e987626e671923a3267a9530ef84f2095190517ac5292c456d1e4aa6cc248fa9",
+      "bytes": 10634
+    },
+    "wiki/topics/knowledge-quality.md": {
+      "sha256": "cab5a885f920b270d53606632f8cff9c372004e3f904bbddbb6cbe85b6ec153b",
+      "bytes": 168455
+    }
+  },
+  "excluded_from_checksum_graph": [
+    "datasets/sprint11_reproducibility_manifest.json",
+    "datasets/multiyear_dataset_registry.json"
+  ]
+}

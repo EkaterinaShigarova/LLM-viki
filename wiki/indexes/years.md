@@ -13,6 +13,7 @@
 - [2015: земли — категории, угодья, собственность и ограничения границ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/land-categories-agricultural.md) — доклад 2015.
 - [2015: Избранные таблицы надзора и природоохранных программ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/environmental-governance-selected.md) — доклад 2015.
 - [2015: Стеклозавод и Закаменск: ранние этапы восстановления](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/industrial-restoration-records.md) — доклад 2015.
+- [2015: Радиационный мониторинг БПТ в 2015 году](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/radiation-2015.md) — доклад 2015.
 
 ## 2016
 
@@ -22,6 +23,7 @@
 - [2016: ледовая гидробиологическая съёмка и сезонный фитопланктон у Байкальска](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/under-ice-phytoplankton.md) — доклад 2016.
 - [2016: искусственное воспроизводство — заказы, личинки и выпуск осетра](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/fish-artificial-reproduction.md) — доклад 2016.
 - [2016: Избранные таблицы надзора и природоохранных программ](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/environmental-governance-selected.md) — доклад 2016.
+- [2016: Радиационный мониторинг БПТ в 2016 году](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/radiation-2016.md) — доклад 2016.
 
 ## 2017
 
@@ -109,6 +111,7 @@
 - [2022: общие гидробиологические выводы — сверка с четырьмя районами](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hydrobiology-conclusions.md) — доклад 2022.
 - [2022: Избранные таблицы надзора и природоохранных программ](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/environmental-governance-selected.md) — доклад 2022.
 - [2022: Готовность КОС Забайкалья и реки Закаменска](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/construction-readiness-and-mine-water.md) — доклад 2022.
+- [2022: Радиационный мониторинг БПТ в 2022 году](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/radiation-2022.md) — доклад 2022.
 
 ## 2023
 
@@ -179,6 +182,9 @@
 - [2024: Программы и мероприятия по охране Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-measures.md) — доклад 2024.
 - [2024: Сбросы ЖКХ и контрольные створа: проверка экологической атрибуции](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/outcomes-sector-and-river-verification.md) — доклад 2024.
 - [2024: Статусы ввода КОС, рекультивация и уборка у Листвянки](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/object-milestones-and-follow-up.md) — доклад 2024.
+- [2024: Радиационный мониторинг БПТ в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/radiation-2024.md) — доклад 2024.
+- [2024: Осадки, снежный покров и химия снега в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/precipitation-snow-2024.md) — доклад 2024.
+- [2024: Климатические условия и опасные явления БПТ в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/climate-2024.md) — доклад 2024.
 
 ## 2025
 

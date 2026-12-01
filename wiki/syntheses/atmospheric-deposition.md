@@ -76,4 +76,16 @@
 
 Мг/л и мг/дм³ эквивалентны по объёму, но это не доказывает тождество выборок. Умножение плотности снега на 365, подмена сульфата сульфатной серой и объединение влажного/сухого поступления без методики недопустимы. Сравнение опирается на прежние конспекты; пять ранее отсутствовавших технических страниц восстановлены и сверены локально, самостоятельное новое исследование этих разделов не заявлено. Известные неясные минимумы Хужира/Байкальска в обзоре 2025 сохраняются. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p177](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-177) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p178](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-178) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p179](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-179) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p282](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-282) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p283](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-283) [official-b4e3fcfe0e41e26ea03b:p156](../sources/official-b4e3fcfe0e41e26ea03b.md#page-156) [official-b4e3fcfe0e41e26ea03b:p157](../sources/official-b4e3fcfe0e41e26ea03b.md#page-157) [official-b4e3fcfe0e41e26ea03b:p158](../sources/official-b4e3fcfe0e41e26ea03b.md#page-158)
 
+## Снеговая съёмка 2024 и полная таблица
+
+В феврале–марте 2024 снег обследован у Байкальска, на участке Кабанск–Байкальск и у Култука–Слюдянки с включением южной акватории. На суше покров формировался 117–140 дней, на льду 51–52. Полностью перенесена таблица 1.2.7.1 с продолжением: 32 пары средних 2023/2024. Плотности основных веществ даны в кг/км²·сутки, валовых соединений металлов — в г/км²·сутки. Никелевые строки на второй странице относятся к заголовку на первой. Это опубликованные пространственные агрегаты, не 64 независимые снеговые пробы. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p150](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-150) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p151](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-151) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p152](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-152)
+
+## Территориальные изменения металлов
+
+На участке Кабанск–Байкальск средняя плотность выпадений соединений марганца выросла 6,36→18,54, кадмия 0,08→0,22 г/км²·сутки: расчётные отношения 2,9151… и 2,75. Это частично сопоставимые пары внутри одной таблицы, при неизвестных числе и составе проб. На Култук–Слюдянка железо 390,99→762,40, тогда как у Байкальска 227,69→257,88; сравнение не приписывает различия конкретному источнику выброса. Для распределения вкладов нужны метеорология, координаты и химические профили источников. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p152](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-152) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p152](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-152)
+
+[Полные новые конспекты, таблицы и ограничения](../../docs/SPRINT_11_VERIFIED_COVERAGE_EXPANSION.md).
+
+[Полные диапазоны химии снега2024](../../datasets/sprint11_snow_chemistry_ranges.csv): средние, минимумы и максимумы с раздельными единицами и продолжением страницы.
+
 <!-- HUMAN NOTES -->

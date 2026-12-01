@@ -115,6 +115,14 @@ def build(root=ROOT):
                    and not DATE_AS_HEADING.fullmatch(x['section'])
                    and not any(number==x['section'] and start<x['start_page']<=n['reviewed_section']['end_page']
                                for (number,start),n in reviewed.items())],key=lambda x:x['start_page'])
+        # A manually checked section can be absent from the historical heading
+        # detector. Its explicit boundary decision must not disappear from views.
+        detected_keys={(x['section'],x['start_page']) for x in ss}
+        for (number,start),note in reviewed.items():
+            if (number,start) not in detected_keys:
+                ss.append({'source_id':s['id'],'section':number,
+                           'title':note['section'],'start_page':start})
+        ss.sort(key=lambda x:x['start_page'])
         for i,sec in enumerate(ss):
             end=max(sec['start_page'],ss[i+1]['start_page']-1) if i+1<len(ss) else s['pages']
             ranges=s.get('wiki_page_ranges')

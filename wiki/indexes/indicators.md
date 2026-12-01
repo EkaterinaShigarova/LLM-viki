@@ -877,6 +877,15 @@
 
 - [2019: лесаБПТ — ресурсы, рубки, пожары и воспроизводство](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/forest-resources-fires.md) — доклад 2019.
 
+## Показатели и единицы сохранены в конспекте и CSV
+
+- [2015: Радиационный мониторинг БПТ в 2015 году](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/radiation-2015.md) — доклад 2015.
+- [2016: Радиационный мониторинг БПТ в 2016 году](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/radiation-2016.md) — доклад 2016.
+- [2022: Радиационный мониторинг БПТ в 2022 году](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/radiation-2022.md) — доклад 2022.
+- [2024: Радиационный мониторинг БПТ в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/radiation-2024.md) — доклад 2024.
+- [2024: Осадки, снежный покров и химия снега в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/precipitation-snow-2024.md) — доклад 2024.
+- [2024: Климатические условия и опасные явления БПТ в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/climate-2024.md) — доклад 2024.
+
 ## Популяция нерпы
 
 - [2018: учёт нерпы и обследование эпизода гибели](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/seal-survey.md) — доклад 2018.

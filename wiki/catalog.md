@@ -808,6 +808,9 @@
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p177](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-177) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p178](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-178) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p179](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-179) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p150](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-150) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p151](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-151) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p152](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-152) · доклад 2024.
 
 
 <a id="conservation"></a>
@@ -1056,6 +1059,11 @@
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p282](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-282) · доклад 2024.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p182](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-182) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p183](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-183) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p148](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-148) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p149](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-149) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p150](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-150) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p152](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-152) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p151](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-151) · доклад 2024.
 
 <a id="regional-climate"></a>
 ### Региональные условия и погодные экстремумы
@@ -1078,19 +1086,35 @@
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p185](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-185) · доклад 2023.
 [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p164](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-164) · доклад 2015.
 [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p172](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-172) · доклад 2022.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p153](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-153) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p154](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-154) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p157](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-157) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p158](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-158) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p155](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-155) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p156](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-156) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p159](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-159) · доклад 2024.
 
 <a id="radiation-programmes"></a>
 ### Радиационная обстановка
 
 - [Радиационный мониторинг БПТ: среды, станции и ограничения](syntheses/radiation-monitoring.md)
 
-Обеспеченность: Ранее подготовленный обзор с источниками. Один источник2023; нет подтверждённого многолетнего ряда.
+Обеспеченность: Ранее подготовленный обзор с источниками. Прочитаны2015/2016/2022/2023/2024; нужны2017–2021, паспорта сети, метрология и первичные протоколы.
 
 Статус проверки: Содержательная сверка с источниками (автоматизированная). Научная рецензия требуется.
 
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p191](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-191) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p192](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-192) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p193](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-193) · доклад 2023.
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p167](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-167) · доклад 2015.
+[drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p165](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-165) · доклад 2016.
+[drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p178](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-178) · доклад 2022.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p159](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-159) · доклад 2024.
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p168](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-168) · доклад 2015.
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p169](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-169) · доклад 2015.
+[drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p166](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-166) · доклад 2016.
+[drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p179](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-179) · доклад 2022.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p160](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-160) · доклад 2024.
 
 
 <a id="hydrology"></a>
@@ -1499,6 +1523,7 @@
 ## Научная верификация динамики 2015–2025
 
 [Динамика Байкала и БПТ](syntheses/long-term-environmental-dynamics-baikal.md) · [Реестр выводов](../datasets/sprint05_analysis_results.csv) · [Сверка противоречий](../docs/SPRINT_05_SCIENTIFIC_VERIFICATION.md).
+- [Спринт11: новые исследования и границы](../docs/SPRINT_11_VERIFIED_COVERAGE_EXPANSION.md).
 <!-- CURATED LINKS END -->
 
 <!-- HUMAN NOTES -->
