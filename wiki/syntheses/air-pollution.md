@@ -145,4 +145,10 @@
 
 [Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/air-buffer-zone.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
 
+## 2019: единица опубликованного перечня атмосферных случаев
+
+По шести городам ЭЗАВ2019 источник перечисляет случаи превышения среднемесячным бенз(а)пиреном10ПДКсредн.сут.:Ангарск2,Иркутск5,Свирск5,Усолье-Сибирское8,Черемхово8,Шелехов4. Сумма32 —арифметика перечня по городам. Станции и календарные месяцы случаев не указаны, поэтому32 нельзя называть числом уникальных станционно-месячных измерений, числом загрязнённых дней или частотой среди всех проб. Максимум Свирска62,7ПДКсредн.сут. относится к среднемесячным значениям наPDF155; слово«разовых» при последующем сравнении на156 остаётся неразрешённой интервальной неоднозначностью. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p155](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-155) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p156](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-156)
+
+[Подробный конспект](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/air-buffer-influence-zones.md) · [Источниковые таблицы и ограничения](../../datasets/sprint18_source_extracts.json) · [Расчёты](../../datasets/sprint18_recalculations.csv).
+
 <!-- HUMAN NOTES -->

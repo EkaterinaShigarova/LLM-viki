@@ -145,4 +145,10 @@
 
 [Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/selenga-shallows-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
 
+## 104 сопоставления табличных ячеек: числовая преемственность не равна сопоставимости
+
+Повторная публикация2019 в докладе2020 проверена по104 ячейкам:48 для КОС и56 для Севера, включая пустые. В102 совпадают числовые токены; два бактериальных диапазона КОС меняются1–57→1–51 и1–13→1–31 при сохранении средних11 и5. У северного бентоса четыре пространственные колонки, включая пустую центральную, получают заголовоктыс.экз/м² вместоэкз/м² при прежних числах. Это не104 независимые пробы, а сравнение редакционных версий. Северный донный отбор меняется сПетерсена0,025м²(2019) наВан-Вин0,08м²(2020); отношение площадей не является поправочным коэффициентом плотности. ИсходныеCSV и обе версии единиц сохранены. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p36](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-36) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p40](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-40) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p42](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-42) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p36](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-36) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p40](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-40) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p41](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-41) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p42](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-42)
+
+[Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint18_source_extracts.json) · [Расчёты](../../datasets/sprint18_recalculations.csv).
+
 <!-- HUMAN NOTES -->

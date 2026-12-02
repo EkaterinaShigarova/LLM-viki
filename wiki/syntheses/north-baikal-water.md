@@ -72,4 +72,16 @@
 
 [Подробный конспект](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
 
+## Север2019–2020: направления численности и массы зависят от сезона
+
+В июньских районных средних Северного Байкала отношение2020/2019 для фитопланктона равно6294,600/2381,103≈2,64356 по численности и518,269/705,580≈0,73453 по биомассе. Для общего зоопланктона июня отношения22,021/23,531≈0,93583 и503,22/391,93≈1,28395, сентября23,698/22,775≈1,04053 и257,20/296,83≈0,86649. Это разные сезонные контрасты опубликованных агрегатов110км²; полная идентичность станций, горизонтов, протоколов и весов не установлена. Нельзя заменить их общим ростом или снижением продуктивности, массой отдельной особи или трендом всего озера. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p41](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-41) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p42](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-42) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p41](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-41) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p42](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-42)
+
+[Подробный конспект](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint18_source_extracts.json) · [Расчёты](../../datasets/sprint18_recalculations.csv).
+
+## Бактериальное сравнение чувствительно к выбору публикационной версии
+
+Для июньских гетеротрофов Северного Байкала2020/2019 отношение1149/399≈2,87970 опирается на таблицу2019;1149/254≈4,52362 —на её прозу. Таблица2020 вновь печатает399 за2019, но не объясняет254 и не является официальным исправлением. Сезонный северный зоопланктон2020 также сохраняет конфликт:23,698/22,021≈1,07615 по числу и257,20/503,22≈0,51111 по массе против фразы об увеличении массы вдвое. Арифметика проверяет направление опубликованных значений, но не устанавливает причину расхождения или достоверность первичных проб. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p39](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-39) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p40](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-40) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p39](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-39) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p42](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-42)
+
+[Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint18_source_extracts.json) · [Расчёты](../../datasets/sprint18_recalculations.csv).
+
 <!-- HUMAN NOTES -->

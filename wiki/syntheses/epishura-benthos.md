@@ -140,4 +140,10 @@
 
 [Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/selenga-shallows-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
 
+## КОС2019–2020: противоположные изменения контроля и фона не доказывают эффект
+
+Мартовские средние бентоса КОС2020/2019 дают4233/10831≈0,39082 по числу и3,52/9,63≈0,36552 по массе на контрольном участке; на фоне6330/4160≈1,52163 и5,94/4,28≈1,38785. При одинаковом Петерсене0,025м² изменились глубины:контроль19–146→40–141м,фон35–80→20–109м. Неизвестны станционные веса и неопределённости. Поэтому разнонаправленные районные агрегаты не являются стандартизированной оценкой воздействия сброса или результативности очистки и не описывают весь Байкал. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p38](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-38) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p39](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-39) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p38](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-38) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p39](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-39)
+
+[Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/kos-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint18_source_extracts.json) · [Расчёты](../../datasets/sprint18_recalculations.csv).
+
 <!-- HUMAN NOTES -->

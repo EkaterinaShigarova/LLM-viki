@@ -5870,11 +5870,26 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "КОС: заголовок PDF35 до северного заголовка39, включая всю повёрнутую таблицу36 и фоновый бентос39. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint18_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "КОС: заголовок PDF35 до северного заголовка39, включая всю повёрнутую таблицу36 и фоновый бентос39. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint18_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/north-baikal-hydrobiology.md",
-      "sha256": "2f93bc046bd30b7553b9014fc012fb9b24a132a26ef403c8eb3eab2ab92e3531",
+      "sha256": "aacb5ddca3c1653ac3fb4898b39ae544b4918fde7a8f28368834984f92c412cc",
       "title": "2019: Северный Байкал — Петерсен, реперы и версии бактериальных средних",
       "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
       "source_sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
@@ -5938,6 +5953,32 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Северный заголовок39 до Селенгинского заголовка43, включая таблицу40 и весь заключительный бентос43. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint18_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Северный заголовок39 до Селенгинского заголовка43, включая таблицу40 и весь заключительный бентос43. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint18_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/north-baikal-hydrobiology.md",
+            "sha256": "2f93bc046bd30b7553b9014fc012fb9b24a132a26ef403c8eb3eab2ab92e3531",
+            "path": "data/wiki_updates/versions/2f93bc046bd30b7553b9014fc012fb9b24a132a26ef403c8eb3eab2ab92e3531.md"
+          },
+          "reason": "Добавлен воспроизводимый анализ проверенных опубликованных агрегатов; прежний источниковый текст сохранён."
+        }
       ]
     },
     {
@@ -6005,11 +6046,26 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "КОС: заголовок35 после геохимических выводов до северного заголовка39; вся таблица36. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint18_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "КОС: заголовок35 после геохимических выводов до северного заголовка39; вся таблица36. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint18_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/north-baikal-hydrobiology.md",
-      "sha256": "74ec80a7f92c18ed44d1247fb8d4bf8a96ca88375428f225777f5cbfba588cfd",
+      "sha256": "81e732f57ecf27ea8f99bf7ce8ddc255877a0f53021dea28ce61517e1bf65280",
       "title": "2020: Северный Байкал — Ван-Вин, смешанные единицы и сезон массы",
       "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
       "source_sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
@@ -6073,6 +6129,32 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Северный заголовок39 до Селенгинского заголовка43; таблица40 и окончание41, весь северный текст. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint18_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Северный заголовок39 до Селенгинского заголовка43; таблица40 и окончание41, весь северный текст. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint18_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/north-baikal-hydrobiology.md",
+            "sha256": "74ec80a7f92c18ed44d1247fb8d4bf8a96ca88375428f225777f5cbfba588cfd",
+            "path": "data/wiki_updates/versions/74ec80a7f92c18ed44d1247fb8d4bf8a96ca88375428f225777f5cbfba588cfd.md"
+          },
+          "reason": "Добавлен воспроизводимый анализ проверенных опубликованных агрегатов; прежний источниковый текст сохранён."
+        }
       ]
     },
     {
@@ -6491,6 +6573,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Малое море: заголовок45 после селенгинского бентоса до Выводов46. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint18_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Малое море: заголовок45 после селенгинского бентоса до Выводов46. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint18_note_audit.json"
+        }
       ]
     },
     {
@@ -6541,6 +6638,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Все четыре районных пункта Выводов46–47 до конца четвёртого пункта; не новые пробы. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint18_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Все четыре районных пункта Выводов46–47 до конца четвёртого пункта; не новые пробы. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint18_note_audit.json"
+        }
       ]
     },
     {
@@ -6586,6 +6698,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Малое море: заголовок45 после селенгинского бентоса до конца страницы45; Выводы46 отдельно. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint18_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Малое море: заголовок45 после селенгинского бентоса до конца страницы45; Выводы46 отдельно. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint18_note_audit.json"
+        }
       ]
     },
     {
@@ -6636,6 +6763,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Все четыре районных пункта Выводов46–47 до1.1.1.5 на47. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint18_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Все четыре районных пункта Выводов46–47 до1.1.1.5 на47. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint18_note_audit.json"
+        }
       ]
     },
     {
@@ -6944,11 +7086,26 @@
         "Атмосферный мониторинг",
         "Интервалы осреднения",
         "Нормативы и сопоставимость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Вводная сеть1.2.6 на153 и весь центральный подраздел153–154 до заголовкаБЭЗ154. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint18_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Вводная сеть1.2.6 на153 и весь центральный подраздел153–154 до заголовкаБЭЗ154. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint18_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/air-buffer-influence-zones.md",
-      "sha256": "53c202598c973e6e54d984578f111260d60734d71610595158088a965c724a35",
+      "sha256": "03f9589850a087975663b57d36c123161f91d7940de8a5e4215263778aec88d2",
       "title": "2019: воздух БЭЗ и ЭЗАВ — станции, месячные случаи и выводы",
       "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
       "source_sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
@@ -7000,6 +7157,32 @@
         "Атмосферный мониторинг",
         "Интервалы осреднения",
         "Нормативы и сопоставимость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "БЭЗ154 до ЭЗАВ155, затем весь ЭЗАВ и все три Вывода156; конец последнего пункта156. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint18_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "БЭЗ154 до ЭЗАВ155, затем весь ЭЗАВ и все три Вывода156; конец последнего пункта156. Локальный блок проверен полностью; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint18_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/air-buffer-influence-zones.md",
+            "sha256": "53c202598c973e6e54d984578f111260d60734d71610595158088a965c724a35",
+            "path": "data/wiki_updates/versions/53c202598c973e6e54d984578f111260d60734d71610595158088a965c724a35.md"
+          },
+          "reason": "Неподтверждённая станционная детализация32 атмосферных случаев заменена точной единицей опубликованного перечня; исходный полный текст сохранён."
+        }
       ]
     },
     {

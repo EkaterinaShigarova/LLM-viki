@@ -133,4 +133,10 @@
 
 [Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/air-buffer-zone.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
 
+## Верифицированный фрагмент и единый экологический тренд — разные результаты
+
+Проверка локальных гидробиологических блоков2019–2020 даёт воспроизводимые разнонаправленные отношения численности и массы, но сохраняет неопределённость станционных весов, смену глубин и донного пробоотборника. Проверка атмосферного перечня2019 уточняет единицу32 случаев без реконструкции отсутствующих станций. Эти результаты повышают проверяемость ограниченного корпуса; они не устанавливают причинной связи воздуха с планктоном, воздействия БАМ или КОС на всё озеро и динамики кормовой обеспеченности омуля. Внешние журналы и независимая научная рецензия остаются отдельными источниками доверия. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p155](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-155) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p39](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-39) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p42](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-42)
+
+[Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint18_source_extracts.json) · [Расчёты](../../datasets/sprint18_recalculations.csv).
+
 <!-- HUMAN NOTES -->
