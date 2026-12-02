@@ -1585,6 +1585,12 @@
 
 - [Спринт13: проверка корпуса и новые источниковые результаты](../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
 - [Единое содержание11 документов](../datasets/document_contents.json) · [Покрытие744 пунктов](../datasets/sprint13_section_coverage.csv) · [Очередь127 конспектов](../datasets/sprint13_review_queue.csv).
+## Проверенная партия спринта14
+
+[Исследование и ограничения](../docs/SPRINT_14_DEEP_VERIFICATION_AND_KNOWLEDGE_EXPANSION.md) · [Актуальное покрытие](../datasets/sprint14_section_coverage.csv) · [Очередь107конспектов](../datasets/sprint14_review_queue.csv) · [Цепочки доказательств](../datasets/sprint14_evidence_chain.csv).
+
+Текущее состояние:174конспекта/546затронутых страниц,49статей/684выбранных утверждения,38полных диапазонов. Проверены20старых конспектов,17дополнены;2новые открытые проблемы сохранены. Рисунок2022PDF18 учитывается отдельно от соседнего гидрохимического текста. Пересечение страниц не подтверждает полноту.
+
 <!-- CURATED LINKS END -->
 
 <!-- HUMAN NOTES -->

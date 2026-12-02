@@ -149,4 +149,10 @@
 
 [Результаты, исходные ячейки и ограничения](../../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
 
+## История табличных версий меняет вывод о сопоставимости
+
+Полная сверка годовых строк девяти уровенных таблиц 2015–2023 выявила шесть переходов между соседними доступными публикациями с различающимися числами для одного года и статистики. Месячная разность 2001 меняется 86→87→86 см, 2007 — 56→58→56 см; суточная разность 2015 — 44→56 см при тех же крайних отметках; месячный минимум 2019 — 455,48→456,48 м ТО. Это изменения публикационных версий, а не изменения среды в прошедшем году. Они не признаны документированными исправлениями: официальные errata и первичные ряды отсутствуют. Все варианты, месяцы и спорные даты сохранены; тренд по произвольно выбранной версии не вычисляется. [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p14](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-14) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p14](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-14) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p14](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-14) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p16](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-16)
+
+[Подробный конспект](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/hydrology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint14_source_tables.json) · [Расчёты](../../datasets/sprint14_arithmetic_checks.csv).
+
 <!-- HUMAN NOTES -->

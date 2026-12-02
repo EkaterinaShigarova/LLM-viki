@@ -71,4 +71,10 @@
 
 Старый вопрос 2015 о ранней/поздней весне разных подразделов остаётся открытым. Эти три описания не доказывают охлаждение Байкала или изменение биологических сезонов. [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p164](../sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-164) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p172](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-172) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p182](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-182) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p183](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-183)
 
+## Сезонные аномалии при неизвестной базе нормы
+
+В 2022 иркутский фрагмент БПТ описан как близкий к средним многолетним годовым значениям, при январском превышении на 1–4 °С и апрельско-майской аномалии +1–3 °С. Для июля в зоне атмосферного влияния и августа на всей территории указана отрицательная аномалия 1–3 °С. Переход через +10 °С на большей части территории пришёлся на середину мая, на побережье на первую половину июня. Эти разные периоды/территории не усредняются в самодельную годовую аномалию; базовые годы, станции и пространственные веса не раскрыты. [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p172](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-172)
+
+[Подробный конспект](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/air-temperature.md) · [Источниковые таблицы и ограничения](../../datasets/sprint14_source_tables.json) · [Расчёты](../../datasets/sprint14_arithmetic_checks.csv).
+
 <!-- HUMAN NOTES -->

@@ -1117,7 +1117,8 @@
         "protected-areas-management-03",
         "protected-areas-management-04",
         "protected-areas-management-05",
-        "pressure23-protected-areas-management"
+        "pressure23-protected-areas-management",
+        "sprint14-reserve2023"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -1126,8 +1127,8 @@
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Существенные смысловые блоки перечислены в реестре; методические ограничения отделены от наблюдаемых фактов. Научная рецензия требуется. Дополнено проверенным блоком главы 1.3 за 2023.",
-      "body_sha256": "cca85df905ddc54833db14cdd688297807e616b7edfbb4b80cff1842f99d0544",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
+      "body_sha256": "17f393eab1f9f380bc372644500bf772aaff171100ae2fe27db2071d5baa3503",
       "open_questions": [
         "Установить уникальность посетителей и неизменность учётных объектов; оценивать состояние природы отдельно от административной активности."
       ],
@@ -1148,6 +1149,26 @@
           "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
           "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
           "page": 75
+        }
+      ],
+      "review_history": [
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/protected-areas-management.md",
+            "sha256": "bca9ee5553d1826560e08e1004754d49b3c529cc970afdad816609a69ad20d75",
+            "path": "data/wiki_updates/versions/bca9ee5553d1826560e08e1004754d49b3c529cc970afdad816609a69ad20d75.md"
+          },
+          "previous_body_sha256": "cca85df905ddc54833db14cdd688297807e616b7edfbb4b80cff1842f99d0544",
+          "previous_claim_ids": [
+            "protected-areas-management-01",
+            "protected-areas-management-02",
+            "protected-areas-management-03",
+            "protected-areas-management-04",
+            "protected-areas-management-05",
+            "pressure23-protected-areas-management"
+          ],
+          "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -5189,7 +5210,8 @@
         "pressure23-air-pollution",
         "sprint05-air-pollution-01",
         "sprint05-air-pollution-02",
-        "sprint13-road2015-scope"
+        "sprint13-road2015-scope",
+        "sprint14-road2022"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -5201,10 +5223,11 @@
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
         "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
         "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
-        "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023"
+        "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e"
       },
-      "coverage": "Сохранены прежние утверждения; добавлены конкретные проверенные блоки спринта13.",
-      "body_sha256": "63b44383e9f2f956e220afc770a4d96e6637f39a78a3764b7fdbfa2fddc32161",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
+      "body_sha256": "a2538e8da12a70535cc04f36d1850be65604889ec6ba527526eacd2ebf61ed71",
       "open_questions": [
         "Проверить состав источников предприятий, методы учёта и связь выбросов с измеренными концентрациями.",
         "Охват сети и интервалы нормативов атмосферного мониторинга 2024 года",
@@ -5384,6 +5407,16 @@
           "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
           "report_year": 2015,
           "page": 233
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "page": 227
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "page": 228
         }
       ],
       "review_history": [
@@ -5597,6 +5630,49 @@
             "sprint05-air-pollution-02"
           ],
           "scope": "Спринт13: проверка старых конспектов и новые экзогенные процессы."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/air-pollution.md",
+            "sha256": "172e2848d4b3d7d138c97d4b01a6812ee7a9552d5c315ea3e76ca3f40f541671",
+            "path": "data/wiki_updates/versions/172e2848d4b3d7d138c97d4b01a6812ee7a9552d5c315ea3e76ca3f40f541671.md"
+          },
+          "previous_body_sha256": "63b44383e9f2f956e220afc770a4d96e6637f39a78a3764b7fdbfa2fddc32161",
+          "previous_claim_ids": [
+            "air-pollution-01",
+            "air-pollution-02",
+            "air-pollution-03",
+            "air-pollution-04",
+            "air-pollution-05",
+            "night-air2024_complete-20261109-01",
+            "night-air2024_complete-20261109-02",
+            "night-air2024_complete-20261109-03",
+            "night-air2024_complete-20261109-04",
+            "night-air2024_complete-20261109-05",
+            "night-air2024_complete-20261109-06",
+            "night-air2019_complete-20261109-01",
+            "night-air2019_complete-20261109-02",
+            "night-air2019_complete-20261109-03",
+            "air2018-air-pollution-01",
+            "air2018-air-pollution-02",
+            "air2018-air-pollution-03",
+            "air2020-air-pollution-01",
+            "air2020-air-pollution-02",
+            "air2020-air-pollution-03",
+            "air2020-air-pollution-04",
+            "air2023-air-pollution-01",
+            "air2023-air-pollution-02",
+            "air2023-air-pollution-03",
+            "air2023-air-pollution-04",
+            "air2023-air-pollution-05",
+            "soz25-air-pollution-stations",
+            "pressure23-air-pollution",
+            "sprint05-air-pollution-01",
+            "sprint05-air-pollution-02",
+            "sprint13-road2015-scope"
+          ],
+          "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -6547,7 +6623,8 @@
         "sprint07-shore-01",
         "sprint07-shore-02",
         "sprint07-shore-03",
-        "sprint13-hydro-ending"
+        "sprint13-hydro-ending",
+        "sprint14-hydro-revisions"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -6563,8 +6640,8 @@
         "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
-      "coverage": "Сохранены прежние утверждения; добавлены конкретные проверенные блоки спринта13.",
-      "body_sha256": "08092ec4dfe5a10424c8a1e864f036e7bdcacd8f8327ea8e5d583de171146ec1",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
+      "body_sha256": "dc583440c5929a4f34c667d6c37355d8f085f0be86d222d669ff14ad74d90791",
       "open_questions": [
         "Запросить первичный уровенный ряд и уточнение нормы: напечатанные 0,5 м расходятся с арифметическими 0,05 м."
       ],
@@ -6621,6 +6698,26 @@
           "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
           "report_year": 2024,
           "page": 14
+        },
+        {
+          "source_id": "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ",
+          "sha256": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
+          "page": 14
+        },
+        {
+          "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+          "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+          "page": 14
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "page": 14
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 16
         }
       ],
       "review_history": [
@@ -6738,6 +6835,44 @@
             "sprint07-shore-03"
           ],
           "scope": "Спринт13: проверка старых конспектов и новые экзогенные процессы."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/water-level-regulation.md",
+            "sha256": "2bcacd3183db75ec7895efdee01e3146fe687f5419855187eb2f2065c5c42616",
+            "path": "data/wiki_updates/versions/2bcacd3183db75ec7895efdee01e3146fe687f5419855187eb2f2065c5c42616.md"
+          },
+          "previous_body_sha256": "08092ec4dfe5a10424c8a1e864f036e7bdcacd8f8327ea8e5d583de171146ec1",
+          "previous_claim_ids": [
+            "water-level-regulation-01",
+            "water-level-regulation-02",
+            "water-level-regulation-03",
+            "water-level-regulation-04",
+            "water-level-regulation-05",
+            "hydrology-20261104-09",
+            "hydrology-20261104-10",
+            "hydrology-20261104-11",
+            "hydrology-20261104-12",
+            "hydrology2-20261104-01",
+            "hydrology2-20261104-02",
+            "hydrology2-20261104-03",
+            "hydrology2-20261104-04",
+            "hydrology2-20261104-05",
+            "hydrology2-20261104-06",
+            "hydrology2-20261104-07",
+            "cascade2023-regime",
+            "cascade2023-inflow",
+            "cascade2023-levels",
+            "cascade2023-limits",
+            "cascade2023-posts",
+            "cascade2023-conclusions",
+            "sprint07-shore-01",
+            "sprint07-shore-02",
+            "sprint07-shore-03",
+            "sprint13-hydro-ending"
+          ],
+          "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -6831,17 +6966,18 @@
         "ports-and-petroleum-knowledge-20261104-3",
         "night-south_ports_conclusions2023-20261109-01",
         "pressure23-ports-and-petroleum",
-        "sprint13-ports2016-full"
+        "sprint13-ports2016-full",
+        "sprint14-ports2021"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Сохранены прежние утверждения; добавлены конкретные проверенные блоки спринта13.",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки.",
         "Култук—Слюдянка2023: август против сентября и отличие портовой станции"
       ],
-      "body_sha256": "a48f09bcdf7b0ad58579c53ccf69cff0172e1db872ee289148634b018d34bed1",
+      "body_sha256": "5cc9978257a18f76a275c37c4b94289cc76eddf3415aea6366805a19a70bfe90",
       "source_revisions": {
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
@@ -6883,6 +7019,24 @@
             "pressure23-ports-and-petroleum"
           ],
           "scope": "Спринт13: проверка старых конспектов и новые экзогенные процессы."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/ports-and-petroleum.md",
+            "sha256": "f1d5029f0e7b58037f58c65c70c9065379b26062e2e2e9c3812ca6d11fff2bba",
+            "path": "data/wiki_updates/versions/f1d5029f0e7b58037f58c65c70c9065379b26062e2e2e9c3812ca6d11fff2bba.md"
+          },
+          "previous_body_sha256": "a48f09bcdf7b0ad58579c53ccf69cff0172e1db872ee289148634b018d34bed1",
+          "previous_claim_ids": [
+            "ports-and-petroleum-knowledge-20261104-1",
+            "ports-and-petroleum-knowledge-20261104-2",
+            "ports-and-petroleum-knowledge-20261104-3",
+            "night-south_ports_conclusions2023-20261109-01",
+            "pressure23-ports-and-petroleum",
+            "sprint13-ports2016-full"
+          ],
+          "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
         }
       ],
       "reviewed_evidence": [
@@ -6915,6 +7069,16 @@
           "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
           "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
           "page": 62
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 28
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 29
         }
       ]
     },
@@ -6931,16 +7095,17 @@
         "pressure23-municipal-wastewater",
         "sprint08-kos-stage",
         "sprint08-kos-units",
-        "sprint09-kos-corroboration"
+        "sprint09-kos-corroboration",
+        "sprint14-municipal2021"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Сохранены прежние блоки и добавлены проверенные утверждения спринта 9.",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки."
       ],
-      "body_sha256": "892f5630ecf625e68c65c7969b7be6edd1b6be601e7949f485ac223ffbfaf6f3",
+      "body_sha256": "adfd6dd758c9477957ed300fe1368cc7b06137fa46e9a9f1541ee8e651605264",
       "source_revisions": {
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
@@ -6991,6 +7156,27 @@
             "sprint08-kos-units"
           ],
           "scope": "Спринт 9, пообъектная сверка."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/municipal-wastewater.md",
+            "sha256": "28245cdceea50a2e639cfc3cbaefdf0e948fe028410a7f4d6182adb3bae1ed06",
+            "path": "data/wiki_updates/versions/28245cdceea50a2e639cfc3cbaefdf0e948fe028410a7f4d6182adb3bae1ed06.md"
+          },
+          "previous_body_sha256": "892f5630ecf625e68c65c7969b7be6edd1b6be601e7949f485ac223ffbfaf6f3",
+          "previous_claim_ids": [
+            "municipal-wastewater-knowledge-20261104-1",
+            "municipal-wastewater-knowledge-20261104-2",
+            "municipal-wastewater-knowledge-20261104-3",
+            "municipal-wastewater-knowledge-20261104-4",
+            "municipal-wastewater-knowledge-20261104-5",
+            "pressure23-municipal-wastewater",
+            "sprint08-kos-stage",
+            "sprint08-kos-units",
+            "sprint09-kos-corroboration"
+          ],
+          "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
         }
       ],
       "reviewed_evidence": [
@@ -7029,6 +7215,21 @@
           "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
           "report_year": 2024,
           "page": 173
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 248
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 249
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 250
         }
       ]
     },
@@ -7041,16 +7242,17 @@
         "air-temperature-irkutsk-bpt-knowledge-20261104-2",
         "air-temperature-irkutsk-bpt-knowledge-20261104-3",
         "climate2023-air-temperature-irkutsk-bpt-01",
-        "climate2023-air-temperature-irkutsk-bpt-02"
+        "climate2023-air-temperature-irkutsk-bpt-02",
+        "sprint14-climate2022"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Прежние выбранные блоки сохранены;новые климатические блоки2023/сравнение2015/2022 сверены локально. Полная атомизация и научная рецензия не заявляются.",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки."
       ],
-      "body_sha256": "71d0a9a23b2d3cc7e9308b41fafd14160132bb47c29368271e0e1192dee6ecfd",
+      "body_sha256": "53fe5efd327d7ce3f84ee9711f89382a799265e8f5b8473db91df4992377dc07",
       "source_revisions": {
         "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
         "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
@@ -7073,6 +7275,23 @@
             "air-temperature-irkutsk-bpt-knowledge-20261104-3"
           ],
           "scope": "Добавлен весь климатический раздел2023 с сохранением прежних блоков/HUMAN NOTES."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/air-temperature-irkutsk-bpt.md",
+            "sha256": "df24c088cba138c452b37ada4f2f9478ef34178da8e6b50c7173370cedbe735f",
+            "path": "data/wiki_updates/versions/df24c088cba138c452b37ada4f2f9478ef34178da8e6b50c7173370cedbe735f.md"
+          },
+          "previous_body_sha256": "71d0a9a23b2d3cc7e9308b41fafd14160132bb47c29368271e0e1192dee6ecfd",
+          "previous_claim_ids": [
+            "air-temperature-irkutsk-bpt-knowledge-20261104-1",
+            "air-temperature-irkutsk-bpt-knowledge-20261104-2",
+            "air-temperature-irkutsk-bpt-knowledge-20261104-3",
+            "climate2023-air-temperature-irkutsk-bpt-01",
+            "climate2023-air-temperature-irkutsk-bpt-02"
+          ],
+          "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
         }
       ],
       "reviewed_evidence": [
@@ -7099,6 +7318,11 @@
           "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
           "report_year": 2022,
           "page": 172
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "page": 172
         }
       ]
     },
@@ -7112,16 +7336,17 @@
         "ship-wastewater-reception-knowledge-20261104-3",
         "ship-wastewater-reception-knowledge-20261104-4",
         "pressure23-ship-wastewater-reception",
-        "sprint05-ship-wastewater-reception-01"
+        "sprint05-ship-wastewater-reception-01",
+        "sprint14-ship2018"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Выбранные источниковые блоки, связанные с подробными конспектами; не полная атомизация статьи и не научная экспертиза. Дополнено проверенным блоком главы 1.3 за 2023.",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки."
       ],
-      "body_sha256": "62f69ea0506c59e34eb3a5659e13b1cf00411d01e7041bc47d5cad569f26c0d4",
+      "body_sha256": "27704c462b2db06588ea9239ad705519ddfb90b96f0bba81115017f1fbdcb2b4",
       "source_revisions": {
         "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
         "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
@@ -7147,6 +7372,36 @@
             "pressure23-ship-wastewater-reception"
           ],
           "scope": "Добавлены сопоставления и сверки спринта 5."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/ship-wastewater-reception.md",
+            "sha256": "5753f4987ceb061902992de6e0746b6ab9558a974f06eb8a5e4a3ce6ac129d5b",
+            "path": "data/wiki_updates/versions/5753f4987ceb061902992de6e0746b6ab9558a974f06eb8a5e4a3ce6ac129d5b.md"
+          },
+          "previous_body_sha256": "62f69ea0506c59e34eb3a5659e13b1cf00411d01e7041bc47d5cad569f26c0d4",
+          "previous_claim_ids": [
+            "ship-wastewater-reception-knowledge-20261104-1",
+            "ship-wastewater-reception-knowledge-20261104-2",
+            "ship-wastewater-reception-knowledge-20261104-3",
+            "ship-wastewater-reception-knowledge-20261104-4",
+            "pressure23-ship-wastewater-reception",
+            "sprint05-ship-wastewater-reception-01"
+          ],
+          "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
+        }
+      ],
+      "reviewed_evidence": [
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "page": 224
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "page": 225
         }
       ]
     },
@@ -7160,16 +7415,17 @@
         "hunting-resources-irkutsk-bpt-knowledge-20261104-3",
         "hunting-resources-irkutsk-bpt-knowledge-20261104-4",
         "pressure23-hunting-resources-irkutsk-bpt",
-        "sprint13-hunting2015-full"
+        "sprint13-hunting2015-full",
+        "sprint14-hunting2022"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Сохранены прежние утверждения; добавлены конкретные проверенные блоки спринта13.",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки."
       ],
-      "body_sha256": "7f2f15069a2a857f69521d97bf411a798f03473b84d84a7513b655ce21b3a084",
+      "body_sha256": "8430798f428017902673be51d6be915593be3bea199970a3b347194f03c34958",
       "source_revisions": {
         "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
         "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
@@ -7193,6 +7449,24 @@
             "pressure23-hunting-resources-irkutsk-bpt"
           ],
           "scope": "Спринт13: проверка старых конспектов и новые экзогенные процессы."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/hunting-resources-irkutsk-bpt.md",
+            "sha256": "9ea9fe9cb6f9eec0c02cc457978c0772052f9b29fc4e354732f8b615e15645c8",
+            "path": "data/wiki_updates/versions/9ea9fe9cb6f9eec0c02cc457978c0772052f9b29fc4e354732f8b615e15645c8.md"
+          },
+          "previous_body_sha256": "7f2f15069a2a857f69521d97bf411a798f03473b84d84a7513b655ce21b3a084",
+          "previous_claim_ids": [
+            "hunting-resources-irkutsk-bpt-knowledge-20261104-1",
+            "hunting-resources-irkutsk-bpt-knowledge-20261104-2",
+            "hunting-resources-irkutsk-bpt-knowledge-20261104-3",
+            "hunting-resources-irkutsk-bpt-knowledge-20261104-4",
+            "pressure23-hunting-resources-irkutsk-bpt",
+            "sprint13-hunting2015-full"
+          ],
+          "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
         }
       ],
       "reviewed_evidence": [
@@ -7201,6 +7475,11 @@
           "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
           "report_year": 2015,
           "page": 205
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "page": 199
         }
       ]
     },
@@ -7505,7 +7784,7 @@
       "reviewed_at": "2026-12-01",
       "human_confirmation": null,
       "scientific_review_required": true,
-      "body_sha256": "c258b78a7951f251a18cf307850f9282c4b0e4ebe45da29e513ba8820d8a2dab",
+      "body_sha256": "ff846fa4856d716b60c8ec21a1195dcb7cd3a6d55a596a6c3826d4580a4dc3b8",
       "claim_ids": [
         "hydrology3-20261104-10",
         "hydrology3-20261104-11",
@@ -7519,7 +7798,8 @@
         "snow2023-atmospheric-deposition-03",
         "snow2023-atmospheric-deposition-04",
         "sprint11-snowmethod",
-        "sprint11-snowmetal"
+        "sprint11-snowmetal",
+        "sprint14-deposition-grid"
       ],
       "source_revisions": {
         "official-b4e3fcfe0e41e26ea03b": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
@@ -7527,7 +7807,7 @@
         "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Сохранены прежние утверждения и добавлены проверенные материалы спринта11.",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
       "review_method": "Native-текст и оригинальные изображения; таблицы с продолжениями, арифметика и сопоставимость проверены агентом.",
       "review_history": [
         {
@@ -7607,6 +7887,31 @@
             "snow2023-atmospheric-deposition-04"
           ],
           "scope": "Спринт11: новое полное чтение подразделов и межгодовая проверка."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/atmospheric-deposition.md",
+            "sha256": "09b1f1a0083d7173028c640ba3a0e57c60bdd7633942e725a26a364e16fdbfa8",
+            "path": "data/wiki_updates/versions/09b1f1a0083d7173028c640ba3a0e57c60bdd7633942e725a26a364e16fdbfa8.md"
+          },
+          "previous_body_sha256": "c258b78a7951f251a18cf307850f9282c4b0e4ebe45da29e513ba8820d8a2dab",
+          "previous_claim_ids": [
+            "hydrology3-20261104-10",
+            "hydrology3-20261104-11",
+            "hydrology3-20261104-12",
+            "hydrology3-20261104-13",
+            "hydrology3-20261104-14",
+            "air2020-atmospheric-deposition-01",
+            "air2023-atmospheric-deposition-01",
+            "snow2023-atmospheric-deposition-01",
+            "snow2023-atmospheric-deposition-02",
+            "snow2023-atmospheric-deposition-03",
+            "snow2023-atmospheric-deposition-04",
+            "sprint11-snowmethod",
+            "sprint11-snowmetal"
+          ],
+          "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
         }
       ],
       "reviewed_evidence": [
@@ -7723,6 +8028,21 @@
           "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
           "report_year": 2024,
           "page": 152
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "page": 156
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "page": 157
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "page": 158
         }
       ]
     },
@@ -10912,7 +11232,8 @@
         "sprint10-integrated-14",
         "sprint12-integrated-ground",
         "sprint12-integrated-norm",
-        "sprint13-egp-integrated"
+        "sprint13-egp-integrated",
+        "sprint14-integrated14"
       ],
       "source_revisions": {
         "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
@@ -11244,10 +11565,30 @@
           "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
           "report_year": 2024,
           "page": 118
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 27
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 250
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "page": 199
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "page": 156
         }
       ],
-      "coverage": "Сохранены прежние утверждения; добавлены конкретные проверенные блоки спринта13.",
-      "body_sha256": "50767cd0add36e129b6bb1d238d627cd79efa063b78fa4b715f349546b3d3986",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
+      "body_sha256": "bef7df66b5e9e23cf6c196c95a57794485c59b6a11178703a17c3ca5c3ee9395",
       "review_history": [
         {
           "at": "2026-12-02",
@@ -11303,6 +11644,35 @@
             "sprint12-integrated-norm"
           ],
           "scope": "Спринт13: проверка старых конспектов и новые экзогенные процессы."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/integrated-environmental-state-baikal-2015-2025.md",
+            "sha256": "8a4cdf88e90294a1de5c51d99fb80a8e45958f1a9e4f3df082b6fdd952c0236b",
+            "path": "data/wiki_updates/versions/8a4cdf88e90294a1de5c51d99fb80a8e45958f1a9e4f3df082b6fdd952c0236b.md"
+          },
+          "previous_body_sha256": "50767cd0add36e129b6bb1d238d627cd79efa063b78fa4b715f349546b3d3986",
+          "previous_claim_ids": [
+            "sprint10-integrated-01",
+            "sprint10-integrated-02",
+            "sprint10-integrated-03",
+            "sprint10-integrated-04",
+            "sprint10-integrated-05",
+            "sprint10-integrated-06",
+            "sprint10-integrated-07",
+            "sprint10-integrated-08",
+            "sprint10-integrated-09",
+            "sprint10-integrated-10",
+            "sprint10-integrated-11",
+            "sprint10-integrated-12",
+            "sprint10-integrated-13",
+            "sprint10-integrated-14",
+            "sprint12-integrated-ground",
+            "sprint12-integrated-norm",
+            "sprint13-egp-integrated"
+          ],
+          "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
         }
       ],
       "review_method": "Native-текст, оригинальные изображения, таблицы и ограничения проверены агентом."
@@ -18517,6 +18887,53 @@
       ],
       "conclusion": "Опубликованные альтернативы сохранены; первичных данных для исправления нет.",
       "next_step": "Нужна исходная статистическая таблица для общего итога; не восстанавливать дробную часть по сумме других строк.",
+      "primary_source_required": true
+    },
+    {
+      "id": "sprint14-ship2018-total",
+      "title": "Самотлор2018: сумма315,90+12,80 против итога303,10",
+      "status": "unresolved_source",
+      "claim_ids": [
+        "sprint14-ship2018"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 225,
+          "quote": "Государственный доклад\n\nи/или льяльной с содержанием нефти и нефтепродуктов 15 % и более – 323,51 т (в 2021 г. –\n290,86 т), в том числе от стороннего флота – 8,51 т. Количество сданной загрязненной во-\nды приведено в табл. 1.3.7.1.2.\n                                                              Таблица 1.3.7.1.2\n  Количество сданной загрязненной хозбытовой и подсланевой воды на очистку, т\n    Источник        2013    2014    2015    2016    2017    2018    2019    2020    2021    2022\nАО «ВСРП»               621,3     780,1    564,55    535,9     579,7    698,50    738,15    321,30    863,75     956,85\nв   т. ч.  нефтесодер-\nжащих вод                324,25    304,15    248,55    279,4     239,7    315,90    217,85    85,64    283,15     315,00\nОт стороннего флота     66,45     60,71     42,45     64,92     80,41    166,40    110,24    87,49     87,82      78,89\nв   т. ч.  нефтесодер-\nжащих вод                 31,45     12,20     11,13     22,73     14,30     12,80     12,22     14,34     7,71       8,51\nВСЕГО                   687,75    840,81    607,00    600,82    660,11    864,90    848,39    408,79    951,57   1 035,74\nв  т. ч.  нефтесодер-\nжащих вод               355,70    316,35    259,68    302,13    254     303,10    230,07    99,98    290,86     323,51\n\n   Ф е д е р а л ь н о е  б ю д ж е т н о е уч р е ж д е н и е «А д м и н и с т р а ц и я Б а й к а -\nл о - А н г а р с к о г о б а с с е й н а в н ут р е н н и х  в о д н ы х п ут е й »  ( Ф Б У «А д м и -\nн и с т р а ц и я Б а й к а л о - А н г а р с к о г о б а с с е й н а »)  в навигацию 2022 года на озере\nБайкал, Иркутском водохранилище, р. Селенге осуществляло свои функции по содержанию и\nобеспечению безопасности судоходства на водных путях общей протяженностью 2 568 км,\nв том числе 2 414 км с гарантированными габаритами судового хода и освещаемой обстанов-\nкой, 154 км с гарантированными габаритами судового хода и неосвещаемой обстановкой.\n    Для выполнения государственного задания по содержанию внутренних водных путей\nБайкальской природной территории ФБУ «Администрация Байкало-Ангарского бассейна»\nимеет филиал – Байкало-Селенгинский район водных путей и судоходства (БСРВПиС).\n     Установка средств навигационного оборудования (СНО) производится согласно\nсхеме расстановки, исходя из условий обеспечения безопасности судоходства. Сроки дей-\nствия СНО гарантированных габаритов судовых ходов представлены в табл. 1.3.7.1.3.\n\n                                                              Таблица 1.3.7.1.3\n   Сроки действия средств навигационного оборудования в навигацию 2022 года\n           по Байкало-Селенгинскому району водных путей и судоходства\n      Наименование       Протяжен-      Дата          Дата      Продолжитель-\n       водного пути          ность, км     открытия     закрытия      ность, дней\n    Участки внутренних водных путей с гарантированными габаритами судовых ходов\n                          и освещаемой обстановкой\n Озеро Байкал                 2 353        01 июня       10 ноября          163\n Бар р. Селенги                  1          01 июня       10 октября         132\n Бар р. Баргузин                 1          01 июня       01 октября         123\n Бар р. Турки                    1          01 июня       10 ноября          163\n Иркутское водохранилище\n (перекат Исток, левый,           6           15 мая        10 ноября          180\n правый)\n Иркутское водохранилище       52          15 мая       20 октября         159\n    Участки внутренних водных путей с гарантированными габаритами судовых ходов\n                         и неосвещаемой обстановкой\n р. Селенга                     154          10 мая       10 октября         154\n\n    Поддержание судоходных условий и гарантированных габаритов судовых ходов\nна водных путях бассейна обеспечивалось проведением комплекса путевых работ, вклю-\nчающих в себя русловые изыскания, траление, установку и содержание СНО, дноуглубле-\nние. Работы проводились с использованием имеющихся технических средств.\n    Объемы путевых работ на навигацию 2022 года приняты, исходя из результатов про-\nведенных исследований водных путей в 2021 году, а также прогноза развития гидрологи-\nческой ситуации и сроков работы транспортного флота.\n\n\n                                         224"
+        }
+      ],
+      "conclusion": "Оба опубликованных сообщения сохранены. Арифметическая/текстовая сверка не определяет исправленное значение.",
+      "next_step": "Нужны журналы приёма2018 и исходная ведомость; не исправлять итог предположением.",
+      "primary_source_required": true
+    },
+    {
+      "id": "sprint14-discharge2021-scope",
+      "title": "Массы района БЦБК и соседняя железнодорожная проза;НСПАВ2020",
+      "status": "unresolved_source",
+      "claim_ids": [
+        "sprint14-municipal2021"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "report_year": 2021,
+          "page": 248,
+          "quote": "    В 2021 году со сточными водами в бассейн озера Байкал поступили такие загрязняющие\nвещества, как БПКполн. – 4,02 т (в 2020 г. – 7,5 т), сульфат-анион – 40,86 т (в 2020 г. – 62,79 т),\nхлорид-анион – 34,61 (в 2020 г. – 35,6 т), взвешенные вещества – 5,96 т (2020 г. – 10,07 т),\nнефтепродукты – 0,02 т (2020 г. – 0,04 т), нитрат-анион – 57,07 т (2020 г. – 58,82 т), нитрит-\nанион – 0,5 т (2020 г. – 0,32 т), фосфаты – 1,45 т (2020 г. – 0,66 т), АСПАВ – 0,06 т (2020 г. – 0),\nНСПАВ – 0 (2020 г. – 0,7 т), аммоний-ион – 0,76 т (2020 г. – 0,7 т), ХПК – 23,36 т\n(2020 г. – 32,18 т), алюминий – 0,06 т (2020 г. – 1,12 т).\n     Сводные показатели антропогенного воздействия предприятий железнодорожного транс-\nпорта БПТ за 2021 год представлены в табл. 1.3.11.2.\n                                                              Таблица 1.3.11.2\n\n  Показатели антропогенного воздействия стационарных источников предприятий\n железнодорожного транспорта в центральной и буферной экологических зонах БПТ\n                                      за 2021 год\n\n                            Центральная экологическая зона        Буферная\n  Наименование показателя   500-метровая     прочие      всего    экологическая   Итого\n                              водоохр. зона   территории   ЦЭЗ         зона\n Объемы выбросов, тыс. т           0,022           0,083        0,105          0,357          0,462\n Объемы отходов, тыс. т            1,705           1,892        3,597         14,356        17,953\n\n    На структурных подразделениях филиалов ОАО «РЖД», расположенных в границах\nВСЖД, в 2021 году эксплуатировались локальные и канализационные очистные сооружения,\nпыле-, газо- и водоочистное оборудование, реализовывалась программа раздельного сбора обходов.\n    В 2021 году в сравнении с 2020 годом на БПТ достигнуто уменьшение выбросов в атмо-\nсферу на 0,3 % и снижение образования отходов от подразделений железнодорожного транс-\nпорта на 0,6 %. Начиная с 2006 года отмечается тенденция к снижению антропогенного воздей-\nствия предприятий железнодорожного транспорта на ЦЭЗ и БЭЗ БПТ.\n    Район Байкальского ЦБК\n     Байкальский целлюлозно-бумажный комбинат, запущенный в эксплуатацию в 1966 году,\nявлялся единственным промышленным предприятием, сбрасывающим свои стоки непосред-\nственно в озеро Байкал. В 2013 году Правительством Российской Федерации было принято\nрешение о закрытии ОАО «Байкальский ЦБК». С 14.09.2013 основная производственная дея-\nтельность по выпуску сульфатной вискозной целлюлозы прекращена. Начиная с этой даты на\nкомбинате функционировали только социально значимые объекты ТЭЦ.\n     Начиная с 01.12.2014 года сброс сточных вод ОАО «Байкальский ЦБК», хозяйственно-\nбытовых сточных вод населения, организаций и предприятий г. Байкальска осуществляет\nМУП «Канализационные очистные сооружения Байкальского муниципального образования»,\nна эксплуатацию которого были переданы пруд-аэратор, рассеивающий выпуск и другие со-\nоружения, ранее принадлежавшие ОАО «Байкальский ЦБК».\n    Выбросы загрязняющих веществ в атмосферу. После остановки основного произ-\nводства в 2013 году более 99 % валовых выбросов от объектов ОАО «Байкальский ЦБК»\nсоставляли выбросы ТЭЦ. В 2014 году имущественный комплекс ТЭЦ ОАО «Байкальский\nЦБК» для осуществления хозяйственной деятельности передан ООО «Теплоснабжение»\nг. Байкальска.\n    Основные источники загрязнений, расположенные на Байкальской природной\nтерритории, охарактеризованы в табл. 1.3.11.3.\n     Водопотребление и сброс сточных вод. Пользование водным объектом – озером\nБайкал – в целях сброса сточных вод МУП «Канализационные очистные сооружения Бай-\nкальского муниципального образования» осуществляется на основании решения о предо-\nставлении водного объекта в пользование, зарегистрированного в Государственном вод-\nном реестре 15.10.2021 № 38-16.01.01.001-О-РСБХ-Т-2021-05355/00 сроком действия по\n\n\n                                     247"
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "report_year": 2021,
+          "page": 250,
+          "quote": "надшламовых вод, поступающих из карт-накопителей на локальные очистные сооружения\n(ЛОС), в рамках проведения подрядчиком пуско-наладочных работ оборудования ЛОС.\n\n                                                              Таблица 1.3.11.4\n\n           Динамика сброса загрязняющих веществ в 2017–2021 гг.\n                  в озеро Байкал в районе Байкальского ЦБК\n\n                                           Годы                        Изменения\n№   Загрязняющие вещества                                   2017       2018       2019       2020       2021     2021 г. к 2020 г.\n    Сброшено сточных вод,\n 1                                  1,34       1,32       1,56       1,87       2,08          +0,21\n    млн м3\n 2   БПКполн., т                     12,11       9,16       7,27       7,50       4,02          –3,48\n 3  Взвешенные вещества, т       16,63      14,52      11,91      10,07       5,96          –4,11\n 4  Нефтепродукты, т              0,04       0,03       0,03       0,04       0,02          –0,02\n 5  Нитрат-анион, т               58,21      69,94      66,14      58,82      57,07         –1,75\n 6  СПАВ, т                       0,14       0,15      –*       –*       –*           –\n 7  НСПАВ, т                  –        –        0,09*      0,07*      0*           –0,07\n 8 АСПАВ                    –        –        –        –          0,06           +0,06\n 9  Сульфат-анион, т              65,66      82,57      63,35      62,79      40,86         –21,93\n 10  Хлорид-анион, т               34,94      33,57      37,78      35,60      34,61         –0,99\n 11 Алюминий, т                   0,73       0,41       1,62       1,12       0,06          –1,06\n 12 ХПК, т                        38,62      26,34      38,94      32,18      23,36         –8,82\n 13  Азот-аммонийный, т            0,67       0,16      –*       –*       –*          –*\n 14 Аммоний-ион, т              –        –        0,36*      0,70*      0,76*         +0,06\n 15 Фосфаты, т                     0,82       1,06       0,51       0,66       1,45          +0,79\n 16  Нитрит-анион, т                0,23       0,22       0,23       0,32       0,49          +0,17\nПримечание. * В связи с внесением изменений от 14.11.2019 в приказ Росстата от 19.10.2009 № 230\n«Об утверждении статистического инструментария для организации Росводресурсами федерального стати-\nстического наблюдения об использовании воды» и утверждением нового приказа Росстата от 27.12.2019\n№ 815 «Об утверждении формы федерального статистического наблюдения с указаниями по ее заполнению\nдля организации Федеральным агентством водных ресурсов федерального статистического наблюдения об\nиспользовании воды» из отчета за 2019 год.\n\n     Сведения об экологических платежах, поступивших от предприятий, осуществляю-\nщих деятельность в районе Байкальского ЦБК в 2021 году, представлены в табл. 1.3.11.5.\n\n                                                              Таблица 1.3.11.5\n\n             Экологические платежи, поступившие от предприятий,\n     осуществляющих деятельность в районе Байкальского ЦБК в 2021 году\n\n         Наименование экологических платежей               Сумма, тыс. руб.\nПлата за выбросы загрязняющих веществ в атмосферный воздух\n                                                                   16 763,84\nстационарными объектами\nПлата за сбросы загрязняющих веществ в водные объекты                 48 357,34\nПлата за размещение отходов производства и потребления                 8 517,42\n\n    В период осуществления ФГУП «ФЭО» первоочередных мероприятий по пониже-\nнию уровня надшламовых вод в картах-накопителях полигонов (август – октябрь 2021 го-\nда) Росприроднадзором организованы и проведены выездные обследования акватории\nозера Байкал с привлечением экспертной организации, в рамках которых проводился мо-\nниторинг качественного состава природных вод в районе влияния сточных вод, сбрасыва-\nемых с очистных сооружений МУП «КОС Байкальского муниципального образования», в\nцелях недопущения загрязнения водного объекта.\n\n\n\n                                      249"
+        }
+      ],
+      "conclusion": "Оба опубликованных сообщения сохранены. Арифметическая/текстовая сверка не определяет исправленное значение.",
+      "next_step": "Нужны формы2-ТП и пояснение составителей о секторе и0,7/0,07т; совпадение чисел не доказывает общую выборку.",
       "primary_source_required": true
     }
   ],

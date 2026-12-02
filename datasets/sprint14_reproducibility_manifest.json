@@ -1,0 +1,844 @@
+{
+  "sprint": 14,
+  "audit_date": "2026-12-02",
+  "user_timezone": "Asia/Irkutsk",
+  "baseline_commit": "00fdbe18c8368c0829aed2d710d718fdfa384d23",
+  "branch": "feat/baikal-llm-wiki",
+  "scope": "20-note source-verified batch; not full corpus verification or independent scientific expert review.",
+  "runtime": {
+    "python": "3.12.14",
+    "PyMuPDF": "1.26.6",
+    "matplotlib": "3.10.8"
+  },
+  "original_sources": [
+    {
+      "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+      "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+      "bytes": 388310570,
+      "pages": 372,
+      "document_year": 2015,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+      "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+      "bytes": 100524952,
+      "pages": 374,
+      "document_year": 2022,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+      "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+      "bytes": 19594529,
+      "pages": 414,
+      "document_year": 2023,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "bytes": 30433910,
+      "pages": 353,
+      "document_year": 2024,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+      "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+      "bytes": 14878852,
+      "pages": 348,
+      "document_year": 2019,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+      "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+      "bytes": 12640593,
+      "pages": 361,
+      "document_year": 2020,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+      "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+      "bytes": 25328698,
+      "pages": 372,
+      "document_year": 2021,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "source_id": "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ",
+      "sha256": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
+      "bytes": 8079399,
+      "pages": 342,
+      "document_year": 2018,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
+      "sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+      "bytes": 237121292,
+      "pages": 341,
+      "document_year": 2017,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+      "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+      "bytes": 103039770,
+      "pages": 374,
+      "document_year": 2016,
+      "authenticity": "mirror_unverified"
+    },
+    {
+      "source_id": "official-b4e3fcfe0e41e26ea03b",
+      "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+      "bytes": 16075454,
+      "pages": 227,
+      "document_year": 2025,
+      "authenticity": "official_verified"
+    }
+  ],
+  "preservation": {
+    "previous_archives_unchanged": 96,
+    "human_notes_suffixes_unchanged": 90,
+    "observation_files_unchanged": 2,
+    "canonical_csv_files_unchanged": 4,
+    "canonical_rows_preserved": 6413,
+    "observations_preserved": 168,
+    "current_archives": 123,
+    "changed_texts_with_full_archives": {
+      "notes": [
+        {
+          "path": "wiki/notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/ports.md",
+          "previous_sha256": "be6e997e00201831cd4b7c769d54adc8b780f0b2db1ae99e5fe6777349ac196f",
+          "full_previous_version": "data/wiki_updates/versions/be6e997e00201831cd4b7c769d54adc8b780f0b2db1ae99e5fe6777349ac196f.md"
+        },
+        {
+          "path": "wiki/notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/municipal-water.md",
+          "previous_sha256": "984ecba3b64ed029a8cf684f3fafcf0448c4e1169630551a3368b3a13b048fd5",
+          "full_previous_version": "data/wiki_updates/versions/984ecba3b64ed029a8cf684f3fafcf0448c4e1169630551a3368b3a13b048fd5.md"
+        },
+        {
+          "path": "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/air-temperature.md",
+          "previous_sha256": "2d4602ae3954947b42e7c76499c42953ddec87b7e6ba4eab1753f946689f0fe3",
+          "full_previous_version": "data/wiki_updates/versions/2d4602ae3954947b42e7c76499c42953ddec87b7e6ba4eab1753f946689f0fe3.md"
+        },
+        {
+          "path": "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/ship-water.md",
+          "previous_sha256": "1bdc9abcefc738b4be014dbcaa4017b3ab7e51ded5842e4406d1c8d22581de13",
+          "full_previous_version": "data/wiki_updates/versions/1bdc9abcefc738b4be014dbcaa4017b3ab7e51ded5842e4406d1c8d22581de13.md"
+        },
+        {
+          "path": "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hunting.md",
+          "previous_sha256": "1a9b4afc43e0763866d038017795599a947880aeee1c898f3e87c533720f4610",
+          "full_previous_version": "data/wiki_updates/versions/1a9b4afc43e0763866d038017795599a947880aeee1c898f3e87c533720f4610.md"
+        },
+        {
+          "path": "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/road-statistics.md",
+          "previous_sha256": "7c2e9c5fcf69967be27e7b1c8ebecd736d57921643e1b5aac0238949d3e136a1",
+          "full_previous_version": "data/wiki_updates/versions/7c2e9c5fcf69967be27e7b1c8ebecd736d57921643e1b5aac0238949d3e136a1.md"
+        },
+        {
+          "path": "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/protected-area-tourism.md",
+          "previous_sha256": "ceae369937de1156b59bf26556c56bc524a6de3f55eafb29bc1eecb7377ac6d1",
+          "full_previous_version": "data/wiki_updates/versions/ceae369937de1156b59bf26556c56bc524a6de3f55eafb29bc1eecb7377ac6d1.md"
+        },
+        {
+          "path": "wiki/notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/hydrology.md",
+          "previous_sha256": "9b73901a19aff8646dacd2df5407dff1b0c8051f7bf9b128dc55af0fbaa1bebe",
+          "full_previous_version": "data/wiki_updates/versions/9b73901a19aff8646dacd2df5407dff1b0c8051f7bf9b128dc55af0fbaa1bebe.md"
+        },
+        {
+          "path": "wiki/notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/hydrology.md",
+          "previous_sha256": "31f5bf0d3c5490d324867596211816b0777fca20b0a09207c8bc614c9feb51ec",
+          "full_previous_version": "data/wiki_updates/versions/31f5bf0d3c5490d324867596211816b0777fca20b0a09207c8bc614c9feb51ec.md"
+        },
+        {
+          "path": "wiki/notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/hydrology.md",
+          "previous_sha256": "7a78c8d259b023b276c65e74296bb3c3f681530adafbd7c0fa47f97e7d30deb8",
+          "full_previous_version": "data/wiki_updates/versions/7a78c8d259b023b276c65e74296bb3c3f681530adafbd7c0fa47f97e7d30deb8.md"
+        },
+        {
+          "path": "wiki/notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/hydrology.md",
+          "previous_sha256": "38f922aabea4a8215619de0ae1fffe38fcbc322b2f17a68a3a5e73837ea53f98",
+          "full_previous_version": "data/wiki_updates/versions/38f922aabea4a8215619de0ae1fffe38fcbc322b2f17a68a3a5e73837ea53f98.md"
+        },
+        {
+          "path": "wiki/notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/hydrology.md",
+          "previous_sha256": "67e1da1981039fb2ebe043b1840e868481479397aae7fa52327854e43c11c9eb",
+          "full_previous_version": "data/wiki_updates/versions/67e1da1981039fb2ebe043b1840e868481479397aae7fa52327854e43c11c9eb.md"
+        },
+        {
+          "path": "wiki/notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/hydrology.md",
+          "previous_sha256": "722758aaad63256a7181fe8ee59978913bb521cad57b02a06f4523aeea02502a",
+          "full_previous_version": "data/wiki_updates/versions/722758aaad63256a7181fe8ee59978913bb521cad57b02a06f4523aeea02502a.md"
+        },
+        {
+          "path": "wiki/notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/hydrology.md",
+          "previous_sha256": "ebe154ac3ae45b2171eabdfa88780980ab39ad3f8dd19cc07804ef679f94d1a4",
+          "full_previous_version": "data/wiki_updates/versions/ebe154ac3ae45b2171eabdfa88780980ab39ad3f8dd19cc07804ef679f94d1a4.md"
+        },
+        {
+          "path": "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hydrology.md",
+          "previous_sha256": "ac9fb4128823e40539a1b7f728443e63a4fe90755c9bd7d0aea470df4e942a68",
+          "full_previous_version": "data/wiki_updates/versions/ac9fb4128823e40539a1b7f728443e63a4fe90755c9bd7d0aea470df4e942a68.md"
+        },
+        {
+          "path": "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hydrology.md",
+          "previous_sha256": "4e32dc3014089cff26b95d063cd63b44f999fc003567d9a79e4eb03d648b4194",
+          "full_previous_version": "data/wiki_updates/versions/4e32dc3014089cff26b95d063cd63b44f999fc003567d9a79e4eb03d648b4194.md"
+        },
+        {
+          "path": "wiki/notes/official-b4e3fcfe0e41e26ea03b/atmospheric-deposition.md",
+          "previous_sha256": "16e2b424b808e7f725de0d1a2909f0405d9ed5dfeb2846013a69757975e57d89",
+          "full_previous_version": "data/wiki_updates/versions/16e2b424b808e7f725de0d1a2909f0405d9ed5dfeb2846013a69757975e57d89.md"
+        }
+      ],
+      "articles": [
+        {
+          "path": "wiki/syntheses/air-pollution.md",
+          "previous_sha256": "172e2848d4b3d7d138c97d4b01a6812ee7a9552d5c315ea3e76ca3f40f541671",
+          "full_previous_version": "data/wiki_updates/versions/172e2848d4b3d7d138c97d4b01a6812ee7a9552d5c315ea3e76ca3f40f541671.md"
+        },
+        {
+          "path": "wiki/syntheses/air-temperature-irkutsk-bpt.md",
+          "previous_sha256": "df24c088cba138c452b37ada4f2f9478ef34178da8e6b50c7173370cedbe735f",
+          "full_previous_version": "data/wiki_updates/versions/df24c088cba138c452b37ada4f2f9478ef34178da8e6b50c7173370cedbe735f.md"
+        },
+        {
+          "path": "wiki/syntheses/atmospheric-deposition.md",
+          "previous_sha256": "09b1f1a0083d7173028c640ba3a0e57c60bdd7633942e725a26a364e16fdbfa8",
+          "full_previous_version": "data/wiki_updates/versions/09b1f1a0083d7173028c640ba3a0e57c60bdd7633942e725a26a364e16fdbfa8.md"
+        },
+        {
+          "path": "wiki/syntheses/hunting-resources-irkutsk-bpt.md",
+          "previous_sha256": "9ea9fe9cb6f9eec0c02cc457978c0772052f9b29fc4e354732f8b615e15645c8",
+          "full_previous_version": "data/wiki_updates/versions/9ea9fe9cb6f9eec0c02cc457978c0772052f9b29fc4e354732f8b615e15645c8.md"
+        },
+        {
+          "path": "wiki/syntheses/municipal-wastewater.md",
+          "previous_sha256": "28245cdceea50a2e639cfc3cbaefdf0e948fe028410a7f4d6182adb3bae1ed06",
+          "full_previous_version": "data/wiki_updates/versions/28245cdceea50a2e639cfc3cbaefdf0e948fe028410a7f4d6182adb3bae1ed06.md"
+        },
+        {
+          "path": "wiki/syntheses/ports-and-petroleum.md",
+          "previous_sha256": "f1d5029f0e7b58037f58c65c70c9065379b26062e2e2e9c3812ca6d11fff2bba",
+          "full_previous_version": "data/wiki_updates/versions/f1d5029f0e7b58037f58c65c70c9065379b26062e2e2e9c3812ca6d11fff2bba.md"
+        },
+        {
+          "path": "wiki/syntheses/protected-areas-management.md",
+          "previous_sha256": "bca9ee5553d1826560e08e1004754d49b3c529cc970afdad816609a69ad20d75",
+          "full_previous_version": "data/wiki_updates/versions/bca9ee5553d1826560e08e1004754d49b3c529cc970afdad816609a69ad20d75.md"
+        },
+        {
+          "path": "wiki/syntheses/ship-wastewater-reception.md",
+          "previous_sha256": "5753f4987ceb061902992de6e0746b6ab9558a974f06eb8a5e4a3ce6ac129d5b",
+          "full_previous_version": "data/wiki_updates/versions/5753f4987ceb061902992de6e0746b6ab9558a974f06eb8a5e4a3ce6ac129d5b.md"
+        },
+        {
+          "path": "wiki/syntheses/water-level-regulation.md",
+          "previous_sha256": "2bcacd3183db75ec7895efdee01e3146fe687f5419855187eb2f2065c5c42616",
+          "full_previous_version": "data/wiki_updates/versions/2bcacd3183db75ec7895efdee01e3146fe687f5419855187eb2f2065c5c42616.md"
+        },
+        {
+          "path": "wiki/syntheses/integrated-environmental-state-baikal-2015-2025.md",
+          "previous_sha256": "8a4cdf88e90294a1de5c51d99fb80a8e45958f1a9e4f3df082b6fdd952c0236b",
+          "full_previous_version": "data/wiki_updates/versions/8a4cdf88e90294a1de5c51d99fb80a8e45958f1a9e4f3df082b6fdd952c0236b.md"
+        }
+      ]
+    }
+  },
+  "before": {
+    "notes": 174,
+    "touched_pages": 543,
+    "articles": 49,
+    "selected_claims": 674,
+    "explicit_complete_ranges": 27,
+    "pending_old_notes": 127,
+    "local_checkpoint_pages": 630
+  },
+  "after": {
+    "notes": 174,
+    "touched_pages": 546,
+    "articles": 49,
+    "selected_claims": 684,
+    "explicit_complete_ranges": 38,
+    "pending_old_notes": 107,
+    "local_checkpoint_pages": 632
+  },
+  "research": {
+    "notes_checked": 20,
+    "notes_supplemented": 17,
+    "notes_unchanged": 3,
+    "new_notes": 0,
+    "complete_decisions": 11,
+    "partial_decisions": 9,
+    "substantive_pages": 67,
+    "boundary_only_pages": 5,
+    "visual_pages": 72,
+    "numbered_tables": 18,
+    "visual_elements": 28,
+    "table_fragments_and_printed_figure_grids": 25,
+    "structural_table_rows": 633,
+    "hydrology_publication_values": 1026,
+    "atmospheric_publication_values": 270,
+    "prose_publication_values": 21,
+    "total_semantic_publication_values": 1317,
+    "arithmetic_checks": 439,
+    "comparability_decisions": 36,
+    "new_figures": 1,
+    "new_claims": 10,
+    "new_open_source_issues": 2,
+    "contents_entries_unchanged": 740
+  },
+  "tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "run": 119,
+    "passed": 118,
+    "skipped": 1,
+    "failed": 0,
+    "skipped_test": "test_raster_recognition",
+    "reason": "Tesseract rus model is not installed",
+    "note": "Native source pages did not require OCR; no tests disabled."
+  },
+  "quality_checks": {
+    "lint": {
+      "command": "python -m baikal lint",
+      "result": {
+        "errors": [],
+        "warnings": [
+          "year 2003: no title-verified processed source",
+          "year 2004: no title-verified processed source",
+          "year 2005: no title-verified processed source",
+          "year 2006: no title-verified processed source",
+          "year 2007: no title-verified processed source",
+          "year 2008: no title-verified processed source",
+          "year 2009: no title-verified processed source",
+          "year 2010: no title-verified processed source",
+          "year 2011: no title-verified processed source",
+          "year 2012: no title-verified processed source",
+          "year 2013: no title-verified processed source",
+          "year 2014: no title-verified processed source",
+          "year 2026: no title-verified processed source"
+        ],
+        "pages": 268,
+        "observations": 168
+      }
+    },
+    "science": {
+      "command": "PYTHONPATH=. python scripts/check_scientific_data.py --require-local",
+      "result": {
+        "scientific_data": {
+          "errors": [],
+          "unique_source_excerpts": 239,
+          "checked_local_excerpts": 239,
+          "source_pdf_checksums": 11,
+          "source_fact_cards": 17,
+          "expert_review": false
+        },
+        "article_claims": {
+          "errors": [],
+          "warnings": [],
+          "articles_reviewed": 49,
+          "claims_reviewed": 684,
+          "evidence_references": 1799,
+          "checked_local_references": 1799,
+          "articles_pending": 0
+        },
+        "encyclopedia": {
+          "articles": 49,
+          "article_page_references": 1080,
+          "unique_source_pages": 503,
+          "documents": 11,
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "citation_occurrences": 1933,
+          "checked_local_references": 1080,
+          "errors": []
+        },
+        "retained_drafts_and_candidates": {
+          "errors": [],
+          "drafts": 2,
+          "source_excerpts": 18,
+          "checked_local_excerpts": 18,
+          "pdf_checksums_checked": 8,
+          "editorial_candidates": 3,
+          "evidence_blocks": 11,
+          "curated_quantities": 21,
+          "historical_reviews_on_changed_article": 4,
+          "published": false,
+          "expert_review": false
+        }
+      }
+    },
+    "knowledge": {
+      "command": "PYTHONPATH=. python scripts/check_knowledge.py --require-local",
+      "result": {
+        "notes": {
+          "errors": [],
+          "notes": 174,
+          "documents_with_notes": 11,
+          "distinct_physical_pages_with_notes": 546,
+          "checked_local_note_references": 659,
+          "full_document_completeness_established": false,
+          "expert_review": false
+        },
+        "wiki": {
+          "errors": [],
+          "warnings": [
+            "year 2003: no title-verified processed source",
+            "year 2004: no title-verified processed source",
+            "year 2005: no title-verified processed source",
+            "year 2006: no title-verified processed source",
+            "year 2007: no title-verified processed source",
+            "year 2008: no title-verified processed source",
+            "year 2009: no title-verified processed source",
+            "year 2010: no title-verified processed source",
+            "year 2011: no title-verified processed source",
+            "year 2012: no title-verified processed source",
+            "year 2013: no title-verified processed source",
+            "year 2014: no title-verified processed source",
+            "year 2026: no title-verified processed source"
+          ],
+          "pages": 268,
+          "observations": 168
+        }
+      }
+    },
+    "evidence": {
+      "command": "PYTHONPATH=. python scripts/verify_evidence.py",
+      "result": {
+        "reviewed_rows": 168,
+        "checked_against_local_pages": 168,
+        "unavailable_pages": 0,
+        "errors": []
+      }
+    }
+  },
+  "strict_build": {
+    "command": "PYTHONPATH=. python scripts/build_sprint14.py --require-local",
+    "passed": true,
+    "checks": "Original PDF hashes/bytes/pages, exact page contexts, grid versions, year/column order, exact printed figure sequences and source evidence."
+  },
+  "reproduction": {
+    "datasets": {
+      "files": [
+        "sprint14_arithmetic_checks.csv",
+        "sprint14_atmospheric_deposition.csv",
+        "sprint14_comparability.csv",
+        "sprint14_evidence_chain.csv",
+        "sprint14_hydrology_versions.csv",
+        "sprint14_note_audit.csv",
+        "sprint14_prose_records.csv",
+        "sprint14_review_queue.csv",
+        "sprint14_section_coverage.csv",
+        "sprint14_series_inventory.csv",
+        "sprint14_table_rows.csv",
+        "sprint14_visual_inventory.csv"
+      ],
+      "byte_identical": true
+    },
+    "figures": {
+      "files": [
+        "metadata.json",
+        "station-deposition-2017-2025.png"
+      ],
+      "byte_identical": true
+    },
+    "counts": {
+      "notes_checked": 20,
+      "notes_pending": 107,
+      "table_fragments_and_figure_grids": 25,
+      "table_rows": 633,
+      "hydrology_publication_values": 1026,
+      "deposition_values": 270,
+      "arithmetic_checks": 439,
+      "comparisons": 36
+    }
+  },
+  "curated_input_policy": "sprint14_source_tables.json and sprint14_note_audit.json are source-checked curated inputs, not machine-generated scientific conclusions. Their checksums and derived output regeneration are separate.",
+  "code_versions": {
+    "scripts/build_sprint14.py": "5225a581ab741202e07715aeea288894c39f20784efde489a846ef7f9c275ad2",
+    "scripts/build_sprint14_figures.py": "9a158e8f5c898a69944826fceade2761020ce2ec7a974f03eec742955e562116",
+    "scripts/build_knowledge.py": "5543d4dffc8135bc552b598f75cf4b4358e874cfbfee53fdd6d92aea961e2e2d",
+    "scripts/build_sprint11_coverage.py": "6ce21e9cfb0875d6df701182272b4a8f60907c3a085eab543da68774d2858e02",
+    "scripts/build_sprint12_data.py": "4c03c0369c3d5566933e910dc975422213259ba44d980d82ca2ef59ea1612fed",
+    "scripts/build_sprint13.py": "7dcbe3a7f2fdc3d9fdb8d26a4bf1f81b1ada985ab2b785ca0fd4fedd3027d0f6",
+    "scripts/build_multiyear_data.py": "8cfdd13126afc8a0a1c893556d8f0b0dfdc07687d57722c474b151f4480cc36b",
+    "tests/test_sprint13.py": "cf1b9412083b4f3eed197263630d337d2ae8a87a78537f8487c3e6e015c482e9",
+    "tests/test_sprint14.py": "3486183c48bb0b68a0ac5248e071c916fb22cbd7e6b374e32a43082a28451e79",
+    "baikal/knowledge.py": "7372f08435c9fa2434f25f9611f9add6ee0b45094f71a7dfb3865e19454d19a3"
+  },
+  "changed_and_new_file_checksums": {
+    "PLAN.md": {
+      "sha256": "15d2306d1ada56c1a15d6a9f8fca11cfb22758c66af0fcd824f1a9246417a8c0",
+      "bytes": 7893
+    },
+    "PROGRESS.md": {
+      "sha256": "9170bb743a7c33d4f76b8d386386411e591a2d272cb0a864cca5463baf20de92",
+      "bytes": 97688
+    },
+    "README.md": {
+      "sha256": "ee13e758a55908c26b83fb5b6b1b259a07b3259bf27304e9f61a6df809b327ad",
+      "bytes": 11655
+    },
+    "config/encyclopedia.json": {
+      "sha256": "42aba4d9b9b71a56dada92b88164b55077250a0db997ed6f5eaedcd181e5dd90",
+      "bytes": 342560
+    },
+    "config/sprint14_baseline.json": {
+      "sha256": "60f9f0e28a51e2ec5922a84a48c81e54b955afd6341f10aa7fe2529ae52a4ec6",
+      "bytes": 59443
+    },
+    "datasets/article_provenance.json": {
+      "sha256": "864fa216a48da023d90c833b41780ef7923d1acecc34baee45b8571a2b554ecd",
+      "bytes": 227184
+    },
+    "datasets/coverage_matrix.csv": {
+      "sha256": "756c38096d9d3e5da2d5fac7c08f62ff134a8c47dd3cb2a112239af966f22830",
+      "bytes": 255486
+    },
+    "datasets/encyclopedia_evidence.json": {
+      "sha256": "efda46ae69be02a6bafec55559f65eabc7a56d4366911fcb7110de4dafa0ab2f",
+      "bytes": 6075708
+    },
+    "datasets/knowledge_notes.json": {
+      "sha256": "3ecdf815ad32ccb79dc3159e29fb44fd4b713c51f5dbfdfd74f0e3454ee55885",
+      "bytes": 3052712
+    },
+    "datasets/scientific_review.json": {
+      "sha256": "ead70977e42ca22774e1086ecf6ba19793db5d3e7ab9694726bc1bf3506967cb",
+      "bytes": 2823196
+    },
+    "datasets/scientific_review_claims.json": {
+      "sha256": "08789963c17479776dbb5b93617c9a84c4dd933f4aeea6fc27748846344d4824",
+      "bytes": 11198605
+    },
+    "datasets/sprint11_coverage_decisions.csv": {
+      "sha256": "b9e8317d62ffb44ff1d1f6bed819ed79d03f4b14ff289597607f16bb7c57b928",
+      "bytes": 132838
+    },
+    "datasets/sprint11_coverage_matrix.csv": {
+      "sha256": "3d263610b710ae0aef1ece439e071cd9cf782727d0b2075539346021d4e3f45a",
+      "bytes": 288547
+    },
+    "datasets/sprint11_note_scope_audit.csv": {
+      "sha256": "410e7ea1ceeafa07dc1eb99dd2dc90a6deea3ba535590a427e5e5009801d4a14",
+      "bytes": 98193
+    },
+    "datasets/sprint12_coverage_matrix.csv": {
+      "sha256": "e8b59ec80a405d41a648c235ff472f6d4a7a351f19b4f81516f7374e363fcac7",
+      "bytes": 277219
+    },
+    "datasets/sprint12_note_scope_audit.csv": {
+      "sha256": "e465a9cde8a8b14fb58e6d7e49c933f9315a7cbcd3b72fd65bdc0fb4e0af1e6f",
+      "bytes": 73882
+    },
+    "datasets/sprint12_old_note_review_queue.csv": {
+      "sha256": "1ca048872931d94d4f8bb752617e92343588451b96d8d7a6308ffc949a93b2b3",
+      "bytes": 50215
+    },
+    "datasets/sprint13_article_audit.csv": {
+      "sha256": "cc8e4619d9faa296a74bedef3c5131d8b96dbc1f564775b6001d09c57d337774",
+      "bytes": 50045
+    },
+    "datasets/sprint13_conflict_inventory.csv": {
+      "sha256": "4af6c6b32e0e586f5a022a9b3796918efacc2bfd7cb2d3d7d841b763064974bb",
+      "bytes": 126715
+    },
+    "datasets/sprint13_domain_coverage.csv": {
+      "sha256": "a0d6d86ff9dabd754fd276a6ebfd6cd0f94575d1c0406f2e4e584d1c4f424f45",
+      "bytes": 49380
+    },
+    "datasets/sprint13_review_queue.csv": {
+      "sha256": "8c21668c96257d87ed75d5ae03a3602ca040555bc9fc9bffa5f610e4ec9e3006",
+      "bytes": 50362
+    },
+    "datasets/sprint13_section_coverage.csv": {
+      "sha256": "64c12668070abfc445be52b8857ce1591b922b55cdb5d4ef3afe489a822897bf",
+      "bytes": 560759
+    },
+    "datasets/sprint14_arithmetic_checks.csv": {
+      "sha256": "360232031765263c8027a31a87b623a6631e5f8fe3bea1d529464c6d954f5599",
+      "bytes": 145993
+    },
+    "datasets/sprint14_atmospheric_deposition.csv": {
+      "sha256": "73bfd91cfd9fbf3317b7cfcd1ab2b44f27668c22b4bfa5d5c13f3ffc5e712466",
+      "bytes": 121899
+    },
+    "datasets/sprint14_comparability.csv": {
+      "sha256": "755d1b839afee45fbcf632809a389af106c22a521dbe8645cfd9bb50627c742d",
+      "bytes": 23705
+    },
+    "datasets/sprint14_evidence_chain.csv": {
+      "sha256": "56308945504825e55629ec3a371adc467d8e2656cd33ad18c2c1a7f07dd566a2",
+      "bytes": 14088
+    },
+    "datasets/sprint14_hydrology_versions.csv": {
+      "sha256": "58cecfde713107e750e87d611cb2d16c058216994c3288ef91c2f382d81b2da4",
+      "bytes": 427445
+    },
+    "datasets/sprint14_note_audit.csv": {
+      "sha256": "cf2351e91c184c910d1904457085cf642a60341f1b057cc05f2af602791c2ee7",
+      "bytes": 418969
+    },
+    "datasets/sprint14_note_audit.json": {
+      "sha256": "ef101f21d5fb55473d50f03a01d1d81013706d49704b16f238eb047fe224dfed",
+      "bytes": 436040
+    },
+    "datasets/sprint14_prose_records.csv": {
+      "sha256": "4d2e11f032cd59b2f94da15416adf12978ea80689452411b49c796b0746c79f6",
+      "bytes": 170935
+    },
+    "datasets/sprint14_review_queue.csv": {
+      "sha256": "98ba88778aaec0e52a5ffeca3e0d7b8873a66bbd2dd234fe7d4e9e0e519e2ad1",
+      "bytes": 25479
+    },
+    "datasets/sprint14_section_coverage.csv": {
+      "sha256": "82d6b9d4af44f050e8f55f3a1a6176137d024e15c299a4204b9aa1eca3e516bf",
+      "bytes": 563072
+    },
+    "datasets/sprint14_series_inventory.csv": {
+      "sha256": "a02bb91b9cdaeafe90075b4973fc252d2e21ee6de64af57e38425ce5ff725775",
+      "bytes": 7805
+    },
+    "datasets/sprint14_source_tables.json": {
+      "sha256": "37e6e5d450459ed8cabde4b2d1eacc5c22a5bfc9985107e75d06dbe5bcf892a7",
+      "bytes": 652643
+    },
+    "datasets/sprint14_table_rows.csv": {
+      "sha256": "6e124579bcb621bbbc559022999c80cfaebbb02a16cda3a50960e747f106f54b",
+      "bytes": 224166
+    },
+    "datasets/sprint14_visual_inventory.csv": {
+      "sha256": "71a25998de327a8fb94bd24a5fff678e9ad22e1f0b3ed146b5769f7a3e34353e",
+      "bytes": 19864
+    },
+    "docs/LLM_VIKI_COMPLETION_CRITERIA.md": {
+      "sha256": "f1cd4774530d444057e76d2d8c384c9df859769d74d91ce53902909aea41aa9f",
+      "bytes": 25918
+    },
+    "docs/REMAINING.md": {
+      "sha256": "58b1944bb4a3c833816133fb46ba2ed18c066d68c6ae251c763874d510f91d40",
+      "bytes": 65125
+    },
+    "docs/SPRINT_14_DEEP_VERIFICATION_AND_KNOWLEDGE_EXPANSION.md": {
+      "sha256": "756c1fecd61301e2014a13a9e8aa4e6a75fb2113487f0dda752d67988c9d3f25",
+      "bytes": 32485
+    },
+    "docs/USER_GUIDE.md": {
+      "sha256": "ea6793b81ed5d77d4cd44c7bfe65776d66c79c40178c1de9858b0e5ce0cafe12",
+      "bytes": 50296
+    },
+    "docs/figures/sprint14/metadata.json": {
+      "sha256": "0904b1cbda48d637025377fa29132eae406f2fe3363d7aa30285e26627850f27",
+      "bytes": 782
+    },
+    "docs/figures/sprint14/station-deposition-2017-2025.png": {
+      "sha256": "e91f1f9230e8f85ce76dd2c9c3071a448e2afbbd3f6927724a296f71e583b8e1",
+      "bytes": 194891
+    },
+    "scripts/build_sprint14.py": {
+      "sha256": "5225a581ab741202e07715aeea288894c39f20784efde489a846ef7f9c275ad2",
+      "bytes": 21601
+    },
+    "scripts/build_sprint14_figures.py": {
+      "sha256": "9a158e8f5c898a69944826fceade2761020ce2ec7a974f03eec742955e562116",
+      "bytes": 2983
+    },
+    "tests/test_sprint13.py": {
+      "sha256": "cf1b9412083b4f3eed197263630d337d2ae8a87a78537f8487c3e6e015c482e9",
+      "bytes": 10836
+    },
+    "tests/test_sprint14.py": {
+      "sha256": "3486183c48bb0b68a0ac5248e071c916fb22cbd7e6b374e32a43082a28451e79",
+      "bytes": 6918
+    },
+    "wiki/LOG.md": {
+      "sha256": "e06404f8fe3a30458fb7d267fa1b8a45a8934199cf6ba41e2a1c104bd912f896",
+      "bytes": 47315
+    },
+    "wiki/catalog.md": {
+      "sha256": "64432f022f462f1787d85fd7ed3dcf5eb2f10a2e97926ab57c6023d06a77a374",
+      "bytes": 180279
+    },
+    "wiki/coverage.md": {
+      "sha256": "97b6cd7acf2dfc1ecb72737a42db74d89d0b206cb56cd766964038fc3ee08eb2",
+      "bytes": 8700
+    },
+    "wiki/index.md": {
+      "sha256": "a1a37316e1b1eee77fcb049f07b9c7c36d6ca746dc055b288f48ac3dfdc33a82",
+      "bytes": 16883
+    },
+    "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hydrology.md": {
+      "sha256": "e3d8e32e1556e12b061d778336871015ede722d8e40c52e4c1337caf73cd2a0e",
+      "bytes": 14578
+    },
+    "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/index.md": {
+      "sha256": "ff1337a92afd9745d9047be6bba24b679e2ba30a0f9778bbeb03cdb3c26509e7",
+      "bytes": 32821
+    },
+    "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/protected-area-tourism.md": {
+      "sha256": "b3ad73844c798c09a0c23250bff49ebe98076a002be265d7819024a44504167c",
+      "bytes": 6198
+    },
+    "wiki/notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/hydrology.md": {
+      "sha256": "a95072e2345597e7af73d8dacd0bc01f099766106692fbd0459667e9ab295bca",
+      "bytes": 16283
+    },
+    "wiki/notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/index.md": {
+      "sha256": "3ff73a8a584a73ffe2eba976402e66a013d000c28cb1f9be669aacdedebee760",
+      "bytes": 19943
+    },
+    "wiki/notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/hydrology.md": {
+      "sha256": "c7abf83de4f3c97fab50cd347b6cdc434443ea723e23d444f520903c02b2a0e5",
+      "bytes": 13302
+    },
+    "wiki/notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/index.md": {
+      "sha256": "c60f31a23dac470fc06ea335d7ca1c2bd7c19d98a0d829f0b5476275f23fa283",
+      "bytes": 17887
+    },
+    "wiki/notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/hydrology.md": {
+      "sha256": "7a9b35b4fbf7875185e4952822a553db6afe86fbbb4db71d829fc175d2ee7b40",
+      "bytes": 12156
+    },
+    "wiki/notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/index.md": {
+      "sha256": "421d1412d1d631bacdd66df69874c472fad9001eea52aa0905a960d64f3d144a",
+      "bytes": 20154
+    },
+    "wiki/notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/hydrology.md": {
+      "sha256": "a19c63457225a349835f988882ddca5faf7397372fa946e8ce7095a5ef6e22a0",
+      "bytes": 12415
+    },
+    "wiki/notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/index.md": {
+      "sha256": "037347109f99db22643dc97f109bf57b1bb28d0075ee0264108f77efb02819f5",
+      "bytes": 19216
+    },
+    "wiki/notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/hydrology.md": {
+      "sha256": "cb3d1365dfa3860e2be7bd994dda03121cc9537dab38a02ccf5fbcd743c72b78",
+      "bytes": 12719
+    },
+    "wiki/notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/index.md": {
+      "sha256": "dc28eb8d061ea4df9132f8bb707a4a06c2439446fe8ce8469496cc9d92d6b3ba",
+      "bytes": 16863
+    },
+    "wiki/notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/hydrology.md": {
+      "sha256": "73441162ad707e18d2a266aaa837b19475feff9c60b9c67a41dfa90835966afd",
+      "bytes": 12463
+    },
+    "wiki/notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/index.md": {
+      "sha256": "14f51b53fab96e16b311f915b823bd7169fe89bdc8fb8c77f71d23788d4e95e7",
+      "bytes": 16903
+    },
+    "wiki/notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/hydrology.md": {
+      "sha256": "b5b64c9c48912e0664164c56d6fe41597fb66af3d8f1f63e090b674e1e871cbf",
+      "bytes": 12113
+    },
+    "wiki/notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/index.md": {
+      "sha256": "e7f61f544ac7d0d5ac20aa334c4b924ddcd8a236fdc5681f1414b116cd924f53",
+      "bytes": 20174
+    },
+    "wiki/notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/municipal-water.md": {
+      "sha256": "e66c8d39b5526a276ca816c2546fc8f3c9506caab0edf3de8e76a41f4edbf81d",
+      "bytes": 8190
+    },
+    "wiki/notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/ports.md": {
+      "sha256": "11a5437b5d107dc2883a66d63ef3195aa0721a56ecd039d41ba39eab34d4f20b",
+      "bytes": 8311
+    },
+    "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/air-temperature.md": {
+      "sha256": "811e4af9ee4f236c5fdab81f5a04f6184b55fa3fe48bdac490aea7ec403ce239",
+      "bytes": 6650
+    },
+    "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hunting.md": {
+      "sha256": "4594073f862749633fc86dc31d497ea8125c4398da6f2219ef327afc72528ec9",
+      "bytes": 6671
+    },
+    "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hydrology.md": {
+      "sha256": "b2f53912f92171536e107b8a5614244314986c0b4e4c9058c0c1bd285cd78388",
+      "bytes": 11892
+    },
+    "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/index.md": {
+      "sha256": "a69b3d797ca9565515d619b7e4d6fdd30d12cdc5df48d3180e7b1207d8529b7a",
+      "bytes": 21219
+    },
+    "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/road-statistics.md": {
+      "sha256": "72246bb139cb150baf88906d225a12c9ce9e1535274ae8534d21f4d74646a215",
+      "bytes": 7573
+    },
+    "wiki/notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/ship-water.md": {
+      "sha256": "46e031f89dabd86207b8a4448b17b650485ac1d27f41a76a9943c0cdb11fdfc1",
+      "bytes": 7490
+    },
+    "wiki/notes/official-b4e3fcfe0e41e26ea03b/atmospheric-deposition.md": {
+      "sha256": "9450b005c35a40fa597cd8b6b7f3b1da6f1cd1fb4623a232f947e2cf771f6930",
+      "bytes": 14430
+    },
+    "wiki/notes/official-b4e3fcfe0e41e26ea03b/index.md": {
+      "sha256": "94747bd0111f14b1e93839d1ddaa94fcf5a38eab5b0820b724a3ec13a9979fe3",
+      "bytes": 23440
+    },
+    "wiki/questions.md": {
+      "sha256": "aeadb5d22a00a6789d0435185c942d9fd5108927be46c24597cc1569f75f0c36",
+      "bytes": 125255
+    },
+    "wiki/syntheses/air-pollution.md": {
+      "sha256": "4a63b0b41dfa5d5d4e3f00f77f2566f0c64e6529a309e6cf4ef38390cb718b6b",
+      "bytes": 40012
+    },
+    "wiki/syntheses/air-temperature-irkutsk-bpt.md": {
+      "sha256": "ea27cace2b4d3f462150d0993f968229e1b7591981c1b579f43eab7c53cc3aea",
+      "bytes": 17260
+    },
+    "wiki/syntheses/atmospheric-deposition.md": {
+      "sha256": "ecee6f35c283216c52021a95a1679912b187c3794ef725f40fd5a54548fecd3c",
+      "bytes": 27350
+    },
+    "wiki/syntheses/hunting-resources-irkutsk-bpt.md": {
+      "sha256": "fd1a611c4d267171d9d0b883e22aaaec82bac57d06aee671312f980f02d2a809",
+      "bytes": 12395
+    },
+    "wiki/syntheses/integrated-environmental-state-baikal-2015-2025.md": {
+      "sha256": "06b58d7e6bcb36c75e88178e106332f1a82ed819b5eb534f9ce157311a61a30a",
+      "bytes": 20442
+    },
+    "wiki/syntheses/municipal-wastewater.md": {
+      "sha256": "7502660e6a1f3c5c8e35f1930e0811b878416905fd94f4ab1f876b0daf858b5f",
+      "bytes": 19705
+    },
+    "wiki/syntheses/ports-and-petroleum.md": {
+      "sha256": "bee714246d01d9f88716ff5bced97cc21fa0e64db6acd174ef13885193eec5ea",
+      "bytes": 18273
+    },
+    "wiki/syntheses/protected-areas-management.md": {
+      "sha256": "fa9b5d10dad2b827e94ef67120bb37d59daf2ebbdc8bf3fa250db509bc1b1eae",
+      "bytes": 8150
+    },
+    "wiki/syntheses/ship-wastewater-reception.md": {
+      "sha256": "280fe4a98e71cff661fcb9035e19cff04f1c54a9b57803642534d30b0459151a",
+      "bytes": 11678
+    },
+    "wiki/syntheses/water-level-regulation.md": {
+      "sha256": "90f34c443f68ae9411b1afaf7938e4a61a81fe6a06309135ed284596258d596e",
+      "bytes": 41055
+    }
+  },
+  "checksum_exclusions": {
+    "datasets/sprint14_reproducibility_manifest.json": "Self checksum cannot be embedded in the same file.",
+    "datasets/multiyear_dataset_registry.json": "Generated inventory includes this manifest checksum; excluded to avoid a checksum dependency cycle."
+  },
+  "publication": "Final commit SHA and remote confirmation are reported after commit/push; no self-referential commit ID is asserted here."
+}

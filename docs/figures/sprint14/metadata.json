@@ -1,0 +1,19 @@
+{
+  "input_csv": "datasets/sprint14_atmospheric_deposition.csv",
+  "input_sha256": "73bfd91cfd9fbf3317b7cfcd1ab2b44f27668c22b4bfa5d5c13f3ffc5e712466",
+  "selected_indicator": "Сумма мин.,орг. и ТРВ",
+  "points": 45,
+  "unit": "т/(км²·год)",
+  "observation_years": [
+    2017,
+    2025
+  ],
+  "document_year": 2025,
+  "source_pdf_pages": [
+    157,
+    158
+  ],
+  "method": "Plot exact printed annual totals for each named station. No imputed years, curve digitisation, spatial averaging or fitted trend.",
+  "limitations": "One retrospective publication; original sampling frequency, uncertainties, station representativity and full aggregation method are unspecified.",
+  "figure_sha256": "e91f1f9230e8f85ce76dd2c9c3071a448e2afbbd3f6927724a296f71e583b8e1"
+}

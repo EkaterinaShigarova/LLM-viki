@@ -84,4 +84,10 @@
 
 [Результаты, исходные ячейки и ограничения](../../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
 
+## Пространственная неоднородность поверхностных портовых наблюдений
+
+Продолжение портового фрагмента 2021 показывает разнонаправленную динамику веществ: в Култуке средние органический/общий фосфор выше 2020 в 3,5/2,6 раза, тогда как взвесь ниже в 11 раз; в Большом Голоустном кремний выше в 3,9 раза, общий фосфор ниже в 5,0; в порту Байкал кремний выше в 3,0, нефтепродукты ниже в 3,0. Диапазон pH пяти портовых акваторий 7,05–8,23 относится к поверхностным пробам разных календарей. Это не единый индекс загрязнения и не количественное разделение берегового/судового вклада. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p27](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-27) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p28](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-28) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p29](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-29)
+
+[Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/ports.md) · [Источниковые таблицы и ограничения](../../datasets/sprint14_source_tables.json) · [Расчёты](../../datasets/sprint14_arithmetic_checks.csv).
+
 <!-- HUMAN NOTES -->

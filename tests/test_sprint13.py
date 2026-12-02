@@ -155,7 +155,11 @@ class Sprint13Verification(unittest.TestCase):
                 self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)
         for name,digest in base['human_notes'].items():
             self.assertEqual(hashlib.sha256((ROOT/name).read_bytes().partition(b'<!-- HUMAN NOTES -->')[2]).hexdigest(),digest,name)
-        modified=set(json.loads((ROOT/'datasets/sprint13_note_audit.json').read_text())['modified_note_paths'])
+        # Later source-verified sprints may extend a note; every changed old text
+        # must still have its full archive and an explicit recorded audit.
+        modified=set()
+        for audit_path in (ROOT/'datasets').glob('sprint*_note_audit.json'):
+            modified.update(json.loads(audit_path.read_text()).get('modified_note_paths',[]))
         for name,digest in {**base['notes'],**base['articles']}.items():
             if hashlib.sha256((ROOT/name).read_bytes()).hexdigest()!=digest:
                 self.assertTrue((ROOT/'data/wiki_updates/versions'/f'{digest}.md').is_file(),name)

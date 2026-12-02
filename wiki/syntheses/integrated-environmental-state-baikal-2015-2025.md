@@ -109,4 +109,10 @@
 
 [Результаты, исходные ячейки и ограничения](../../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
 
+## Что дают новые проверенные связи
+
+Новая сверка связывает источниковые цепочки, но не устанавливает общую причинную модель. У Байкальска рост объёма коммунального сброса 2020→2021 сосуществует со снижением БПКполн./взвеси и ростом массы фосфатов; портовые отношения концентраций 2021 относятся к другой акватории и неодинаковому сезонному отбору. Атмосферные т/(км²·год) пяти станций 2017–2025 нельзя объединить с тоннами коммунального сброса или концентрациями озёрной воды без пространственного охвата, состава и методики баланса. Изменения численности видов также нельзя объяснить одним уровнем озера без синхронных локальных рядов. Проверяемы отдельные агрегаты и несовместимости, а причинные связи остаются гипотезами. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p27](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-27) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p250](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-250) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p199](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-199) [official-b4e3fcfe0e41e26ea03b:p156](../sources/official-b4e3fcfe0e41e26ea03b.md#page-156)
+
+[Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/municipal-water.md) · [Источниковые таблицы и ограничения](../../datasets/sprint14_source_tables.json) · [Расчёты](../../datasets/sprint14_arithmetic_checks.csv).
+
 <!-- HUMAN NOTES -->
