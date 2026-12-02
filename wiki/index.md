@@ -130,7 +130,7 @@
 - [Спринт11: новые исследования и границы](../docs/SPRINT_11_VERIFIED_COVERAGE_EXPANSION.md).
 
 - [Спринт 12: подземные воды, радиация и климатические базы](../docs/SPRINT_12_GROUNDWATER_RADIATION_RESEARCH.md).
-- [Актуальное покрытие:23 complete;107 partial;240 indexed_only;43 not_applicable](../datasets/sprint12_coverage_matrix.csv).
+- [Историческая навигация спринта12:23 complete;107 partial;240 indexed_only;43 not_applicable](../datasets/sprint12_coverage_matrix.csv).
 
 - [Спринт13: проверка корпуса и новые источниковые результаты](../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
 - [Единое содержание11 документов](../datasets/document_contents.json) · [Покрытие744 пунктов](../datasets/sprint13_section_coverage.csv) · [Очередь127 конспектов](../datasets/sprint13_review_queue.csv).
@@ -138,7 +138,14 @@
 
 [Исследование и ограничения](../docs/SPRINT_14_DEEP_VERIFICATION_AND_KNOWLEDGE_EXPANSION.md) · [Актуальное покрытие](../datasets/sprint14_section_coverage.csv) · [Очередь107конспектов](../datasets/sprint14_review_queue.csv) · [Цепочки доказательств](../datasets/sprint14_evidence_chain.csv).
 
-Текущее состояние:174конспекта/546затронутых страниц,49статей/684выбранных утверждения,38полных диапазонов. Проверены20старых конспектов,17дополнены;2новые открытые проблемы сохранены. Рисунок2022PDF18 учитывается отдельно от соседнего гидрохимического текста. Пересечение страниц не подтверждает полноту.
+Историческое состояние после спринта14:174конспекта/546затронутых страниц,49статей/684выбранных утверждения,38полных диапазонов. Проверены20старых конспектов,17дополнены;2новые открытые проблемы сохранены. Рисунок2022PDF18 учитывается отдельно от соседнего гидрохимического текста. Пересечение страниц не подтверждает полноту.
+
+
+### Актуальное состояние после спринта15
+
+174 конспекта/546 затронутых страниц; 49 статей/692 выбранных утверждения. У конспектов41 complete,55 partial,78 uncertain; навигационные744 строки имеют41 complete,79 partial,138 uncertain,486 indexed_only. Это разные уровни учёта. Наличие страницы/файла не означает полного чтения.
+
+[Исследование](../docs/SPRINT_15_SCIENTIFIC_VERIFICATION_AND_INTEGRATION.md) · [Аудит29](../datasets/sprint15_note_audit.csv) · [Очередь78](../datasets/sprint15_review_queue.csv) · [Проверенные цепочки](../datasets/sprint15_evidence_chain.csv) · [Конечный срез1.0](../docs/LLM_VIKI_1_0_SCOPE.md) · [График сезонных контрастов](../docs/figures/sprint15/phytoplankton-seasonal-contrasts.svg).
 
 <!-- CURATED LINKS END -->
 

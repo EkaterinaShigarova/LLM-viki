@@ -80,6 +80,14 @@ def build(root=ROOT, output=None, require_local=False):
                 page = load(root / 'data/processed' / r['source_sha256'] / 'pages' / f'{e["page"]:04}.json')
                 if not e['quote'] or e['quote'] not in page['text']:
                     raise ValueError('Audit evidence absent from original page')
+            if r['new_status'] == 'complete':
+                import fitz
+                with fitz.open(root / 'data/raw' / (r['source_sha256'] + '.pdf')) as pdf:
+                    for field, page_number in [('start_marker', boundary['start_page']),
+                                                ('end_marker', boundary['end_page'])]:
+                        original = ' '.join(pdf[page_number - 1].get_text(sort=False).split())
+                        if ' '.join(boundary[field].split()) not in original:
+                            raise ValueError('Complete text boundary absent from original PDF')
     write(output, 'sprint15_note_audit.csv', audit)
     write(output, 'sprint15_review_queue.csv', [r for r in prior if r['note_path'] not in reviewed])
     visuals = []
@@ -136,8 +144,12 @@ def build(root=ROOT, output=None, require_local=False):
                                 source_ids=[r['source_id'] for r in inputs],
                                 source_sha256=[r['source_sha256'] for r in inputs],
                                 physical_pages=[r['physical_page'] for r in inputs],
+                                document_years=[r['document_year'] for r in inputs],
                                 periods=[r['observation_period'] for r in inputs],
                                 territories=[r['territory'] for r in inputs],
+                                indicators=[r['indicator'] for r in inputs],
+                                values_original=[r['value_original'] for r in inputs],
+                                methods=[r['method'] for r in inputs],
                                 units=[r['unit'] for r in inputs], statistics=[r['statistic'] for r in inputs],
                                 status=status, reason=reason))
 
@@ -236,6 +248,30 @@ def build(root=ROOT, output=None, require_local=False):
                               if v['source_id']==n['source_id'] and v['physical_page'] in r['checked_pages']],
                           limitation='Matching article/source/page locators, not proof that each claim covers the entire note or that every page paragraph was checked.'))
     write(output, 'sprint15_evidence_chain.csv', chain)
+    # A finite candidate-release inventory. Keeping a legacy file is not admitting it
+    # to the source-checked slice; unresolved notes remain explicitly conditional.
+    scopes = {r['note_path']: r for r in read_csv(root / 'datasets/sprint11_note_scope_audit.csv')}
+    release = []
+    for path, n in sorted(notes.items()):
+        status = scopes[path]['subsection_completeness']
+        release.append(dict(kind='note', path='wiki/'+path, section=n['section'], file_sha256=n['sha256'],
+                            source_ids=[n['source_id']], source_sha256=[n['source_sha256']],
+                            document_years=[n['report_year']], physical_pages=n['pages'], scope_status=status,
+                            inclusion='conditional_legacy_reference' if status=='uncertain' else 'bounded_source_checked_content',
+                            limitation='Entire document not implied. For uncertain: finish source review or explicitly exclude from verified release slice; retain file/history.'))
+    review = load(root / 'datasets/scientific_review.json')['articles']
+    provenance = load(root / 'datasets/article_provenance.json')
+    for path, article in sorted(review.items()):
+        # Older reviews legitimately register locators in the common provenance
+        # registry rather than an optional reviewed_evidence field.
+        locators = provenance[path]
+        release.append(dict(kind='article', path='wiki/'+path, section='thematic_synthesis', file_sha256=digest(root/'wiki'/path),
+                            source_ids=sorted({e['source_id'] for e in locators}),
+                            source_sha256=sorted({e['sha256'] for e in locators}), document_years=sorted({sources[e['source_id']]['report_year'] for e in locators}),
+                            physical_pages=[dict(source_id=e['source_id'],page=e['page']) for e in locators],
+                            scope_status=article['status'], inclusion='selected_claims_source_checked_synthesis',
+                            limitation='Selected registered assertions checked; not a claim that every paragraph/all years have been independently reviewed. Scientific specialist review remains separate.'))
+    write(output, 'sprint15_release_scope.csv', release)
     return dict(notes_checked=len(audit), notes_pending=len(prior)-len(audit),
                 complete=sum(r['new_status']=='complete' for r in audit), publication_records=len(records),
                 calculations=len(calculations), comparisons=len(comparisons), plot_points=len(contrasts))
