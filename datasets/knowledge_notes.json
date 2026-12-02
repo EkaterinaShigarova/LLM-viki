@@ -3918,7 +3918,7 @@
     },
     {
       "path": "notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/small-sea-hydrobiology.md",
-      "sha256": "df4b704b22372be1edd6da4311c8a742bd9ae9aac81ea46cdb66c71de286ffdf",
+      "sha256": "79006d6ce766ade9310ff9f4c9be25033c200266bade3d80cd3172630d62c39a",
       "title": "2022: Малое море — полный гидробиологический подраздел и таблица",
       "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
       "source_sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
@@ -3969,6 +3969,32 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Весь блок Малого Моря от заголовка PDF51 до Выводов PDF53; таблица1.1.1.4.4. Часть1.1.1.4.",
+        "audit": "datasets/sprint16_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь блок Малого Моря от заголовка PDF51 до Выводов PDF53; таблица1.1.1.4.4. Часть1.1.1.4.",
+          "audit": "datasets/sprint16_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/small-sea-hydrobiology.md",
+            "sha256": "df4b704b22372be1edd6da4311c8a742bd9ae9aac81ea46cdb66c71de286ffdf",
+            "path": "data/wiki_updates/versions/df4b704b22372be1edd6da4311c8a742bd9ae9aac81ea46cdb66c71de286ffdf.md"
+          },
+          "reason": "Спринт16: добавлены воспроизводимые сезонные контрасты/явный знаменатель; первоначальные числа и весь прежний текст сохранены."
+        }
       ]
     },
     {
@@ -4021,6 +4047,24 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "reviewed_section": {
+        "number": "4.2.4",
+        "start_page": 163,
+        "end_page": 164,
+        "start_marker": "4.2.4. Гидробиологические наблюдения на озере",
+        "end_marker": "4.2.5. Характеристика выноса",
+        "reviewed_at": "2026-12-02",
+        "scope": "Целиком4.2.4: от заголовка после рисунка4.24 PDF163 до4.2.5 PDF164. Рисунок4.24 и таблица4.6 относятся к соседним разделам, исключены."
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "complete",
+          "reason": "Целиком4.2.4: от заголовка после рисунка4.24 PDF163 до4.2.5 PDF164. Рисунок4.24 и таблица4.6 относятся к соседним разделам, исключены.",
+          "audit": "datasets/sprint16_note_audit.json"
+        }
       ]
     },
     {
@@ -4240,7 +4284,7 @@
     },
     {
       "path": "notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/north-baikal-hydrobiology.md",
-      "sha256": "57bd2afdb71be097f4c74bf97dce36be0b1ecbe2589a34398a919b69b19473d4",
+      "sha256": "78ab6259050063a56524ab835d25b6bed4352b0386b5746996ce8e93a88195e4",
       "title": "2022: Северный Байкал — сезонные сообщества и полная таблица",
       "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
       "source_sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
@@ -4303,6 +4347,32 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Весь северный блок от заголовка PDF46 до Селенгинского мелководья PDF49; вся таблица1.1.1.4.2 и продолжения. Часть1.1.1.4.",
+        "audit": "datasets/sprint16_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь северный блок от заголовка PDF46 до Селенгинского мелководья PDF49; вся таблица1.1.1.4.2 и продолжения. Часть1.1.1.4.",
+          "audit": "datasets/sprint16_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/north-baikal-hydrobiology.md",
+            "sha256": "57bd2afdb71be097f4c74bf97dce36be0b1ecbe2589a34398a919b69b19473d4",
+            "path": "data/wiki_updates/versions/57bd2afdb71be097f4c74bf97dce36be0b1ecbe2589a34398a919b69b19473d4.md"
+          },
+          "reason": "Спринт16: добавлены воспроизводимые сезонные контрасты/явный знаменатель; первоначальные числа и весь прежний текст сохранены."
+        }
       ]
     },
     {
@@ -4363,11 +4433,26 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Весь блок Селенгинского мелководья от заголовка PDF49 до Малого Моря PDF51; таблица1.1.1.4.3. Часть1.1.1.4.",
+        "audit": "datasets/sprint16_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь блок Селенгинского мелководья от заголовка PDF49 до Малого Моря PDF51; таблица1.1.1.4.3. Часть1.1.1.4.",
+          "audit": "datasets/sprint16_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/kos-hydrobiology.md",
-      "sha256": "323418f6448a90365c902fb196db74e887f6042a40a81c88e247ee80c6d08142",
+      "sha256": "eb5ff2a8557de5a438fe760ec352eb16441fbccdc08a58535e862ccc3278d1d7",
       "title": "2022: КОС Байкальска — методы, вся таблица и биологические сообщества",
       "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
       "source_sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
@@ -4428,6 +4513,32 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Вводная программа и весь ненумерованный блок КОС PDF43 до северного заголовка PDF46; вся таблица1.1.1.4.1. Часть родителя1.1.1.4.",
+        "audit": "datasets/sprint16_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Вводная программа и весь ненумерованный блок КОС PDF43 до северного заголовка PDF46; вся таблица1.1.1.4.1. Часть родителя1.1.1.4.",
+          "audit": "datasets/sprint16_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/kos-hydrobiology.md",
+            "sha256": "323418f6448a90365c902fb196db74e887f6042a40a81c88e247ee80c6d08142",
+            "path": "data/wiki_updates/versions/323418f6448a90365c902fb196db74e887f6042a40a81c88e247ee80c6d08142.md"
+          },
+          "reason": "Спринт16: добавлены воспроизводимые сезонные контрасты/явный знаменатель; первоначальные числа и весь прежний текст сохранены."
+        }
       ]
     },
     {
@@ -4479,6 +4590,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Все десять Выводов PDF53–54 до1.1.1.5; подробные районные блоки проверены отдельно. Часть1.1.1.4.",
+        "audit": "datasets/sprint16_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Все десять Выводов PDF53–54 до1.1.1.5; подробные районные блоки проверены отдельно. Часть1.1.1.4.",
+          "audit": "datasets/sprint16_note_audit.json"
+        }
       ]
     },
     {
@@ -4542,7 +4668,7 @@
     },
     {
       "path": "notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/north-baikal-hydrobiology.md",
-      "sha256": "a65aef879c34030004745a95b47ac06a2ab1fe80ee35660f1e33872f302b8bda",
+      "sha256": "23f548981fef1d641cc938149ae0e7bf276eb3748e965ff5239e62b6272e4ee0",
       "title": "2017: Северный Байкал — методы, сообщества и несогласованные записи",
       "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
       "source_sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
@@ -4605,6 +4731,32 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Весь северный блок PDF33 до заголовка Селенгинского мелководья PDF36, включая таблицу1.1.1.4.2 и продолжения; не весь1.1.1.4.",
+        "audit": "datasets/sprint16_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь северный блок PDF33 до заголовка Селенгинского мелководья PDF36, включая таблицу1.1.1.4.2 и продолжения; не весь1.1.1.4.",
+          "audit": "datasets/sprint16_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/north-baikal-hydrobiology.md",
+            "sha256": "a65aef879c34030004745a95b47ac06a2ab1fe80ee35660f1e33872f302b8bda",
+            "path": "data/wiki_updates/versions/a65aef879c34030004745a95b47ac06a2ab1fe80ee35660f1e33872f302b8bda.md"
+          },
+          "reason": "Спринт16: добавлены воспроизводимые сезонные контрасты/явный знаменатель; первоначальные числа и весь прежний текст сохранены."
+        }
       ]
     },
     {
@@ -4663,6 +4815,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Весь Селенгинский блок от заголовка внизу PDF36 до конца PDF38; таблица1.1.1.4.3; выводы39 отдельно. Часть1.1.1.4.",
+        "audit": "datasets/sprint16_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь Селенгинский блок от заголовка внизу PDF36 до конца PDF38; таблица1.1.1.4.3; выводы39 отдельно. Часть1.1.1.4.",
+          "audit": "datasets/sprint16_note_audit.json"
+        }
       ]
     },
     {
@@ -4703,6 +4870,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Все Выводы1.1.1.4 на PDF39, три пункта; не повторные независимые измерения. Часть1.1.1.4.",
+        "audit": "datasets/sprint16_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Все Выводы1.1.1.4 на PDF39, три пункта; не повторные независимые измерения. Часть1.1.1.4.",
+          "audit": "datasets/sprint16_note_audit.json"
+        }
       ]
     },
     {
@@ -4761,6 +4943,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Весь Селенгинский блок от заголовка внизу PDF42 до последнего абзаца PDF44; вся таблица1.1.1.4.3 с обратным порядком колонок2018/2017. Родитель1.1.1.4 остаётся partial.",
+        "audit": "datasets/sprint16_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь Селенгинский блок от заголовка внизу PDF42 до последнего абзаца PDF44; вся таблица1.1.1.4.3 с обратным порядком колонок2018/2017. Родитель1.1.1.4 остаётся partial.",
+          "audit": "datasets/sprint16_note_audit.json"
+        }
       ]
     },
     {

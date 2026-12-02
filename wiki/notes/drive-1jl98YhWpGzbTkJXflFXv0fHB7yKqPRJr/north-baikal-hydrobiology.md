@@ -109,3 +109,9 @@
 - [hydrobiological-monitoring-methods](../../syntheses/hydrobiological-monitoring-methods.md)
 
 [Индекс документа](index.md) · [Покрытие](../../coverage.md)
+
+## Частота Spirogyra с явным знаменателем
+
+Из15 положительных проб среди21 сентябрьской зоопланктонной пробы получается15/21×100≈71,42857%. Знаменатель — пробы данной съёмки; не площадь, масса, число всех станций или самостоятельные пространственные реплики. Повторение в выводах39 не добавляет21 новую пробу. Для сравнения с67% в2022 нужны общий объём выборки и соответствие станции/орудия/усилия; тренд не вычислен. [drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p35](../../sources/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr.md#page-35)
+
+[Источниковые версии и определения](../../../datasets/sprint16_publication_records.csv) · [Формулы](../../../datasets/sprint16_recalculations.csv) · [Сопоставимость](../../../datasets/sprint16_comparability.csv). Вычисления Wiki, не новые независимые измерения.

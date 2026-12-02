@@ -94,3 +94,9 @@
 - [hydrobiological-monitoring-methods](../../syntheses/hydrobiological-monitoring-methods.md)
 
 [Индекс документа](index.md) · [Покрытие](../../coverage.md)
+
+## Воспроизводимый сезонный контраст эпишуры
+
+По текстовым районным средним отношение август/июнь численности эпишуры5/12≈0,41667, биомассы132/51≈2,58824. Направления противоположны. Это отношение опубликованных средних, не индивидуальная масса рачка и не общий зоопланктон других районов; веса станций, размерная структура и согласованность проб неизвестны. [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p45](../../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-45)
+
+[Источниковые версии и определения](../../../datasets/sprint16_publication_records.csv) · [Формулы](../../../datasets/sprint16_recalculations.csv) · [Сопоставимость](../../../datasets/sprint16_comparability.csv). Вычисления Wiki, не новые независимые измерения.

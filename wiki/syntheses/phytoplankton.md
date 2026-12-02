@@ -151,4 +151,10 @@
 
 [Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/under-ice-phytoplankton.md) · [Источниковые таблицы и ограничения](../../datasets/sprint15_source_extracts.json) · [Расчёты](../../datasets/sprint15_recalculations.csv).
 
+## Сезонный контраст зависит от района и показателя
+
+В2022 на Северном Байкале табличные средние фитопланктона дают сентябрь/июнь473/2255≈0,20976 по численности и52/928≈0,05603 по биомассе. На Малом Море соответствующие отношения4074/1114≈3,65709 и1031/733≈1,40655. Это противоположные пространственные сезонные картины; объединённое сообщение о снижении всех гидробионтов не заменяет четыре конкретных сравнения. Северная сентябрьская численность474 в прозе сохранена рядом с473 в таблице: расчёт явно использует табличную версию. Из этих агрегатов нельзя получить единую сезонную скорость изменения экосистемы или долю вклада каждого района. [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p47](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-47) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p48](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-48) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p51](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-51) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p53](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-53)
+
+[Подробный конспект](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/small-sea-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint16_source_extracts.json) · [Расчёты](../../datasets/sprint16_recalculations.csv).
+
 <!-- HUMAN NOTES -->

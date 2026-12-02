@@ -133,4 +133,10 @@
 
 Полные таблицы 1.1.1.4.2–4 сохранены в трёх CSV с исходными периодами, пространственными колонками, единицами и тире. Северные 2020/2021 имеют разные летние обозначения, Малое море — сентябрьские колонки; размерностная проблема бентоса Малого моря сохранена без пересчёта. Отсутствие результата не ноль, числитель диапазона не отдельное наблюдение, знаменатель среднее не сумма. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p49](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-49) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p52](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-52) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p53](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-53) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p55](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-55)
 
+## Максимумы2025 и районные средние2022: запрет автоматического продолжения ряда
+
+Полностью проверенный4.2.4 обзора2025 начинается после рисунка4.24 наPDF163 и заканчивается перед4.2.5 наPDF164; соседние химические рисунок и таблица4.6 не входят в гидробиологический блок. Для Малого Моря числа11/266 весной и46/1269 осенью относятся к локальным максимумам зоопланктона в центральной и южной частях, в тыс.экз/м³ и мг/м³. Их нельзя делить на районные средние2022(6/77 и29/156) для оценки межгодовой динамики. Совпадение месяца и единицы не устраняет различие статистического агрегата, станции и неизвестных орудий/горизонтов. Поэтому четыре пары максимум2025/среднее2022 зарегистрированы как not comparable без расчёта отношений. [official-b4e3fcfe0e41e26ea03b:p163](../sources/official-b4e3fcfe0e41e26ea03b.md#page-163) [official-b4e3fcfe0e41e26ea03b:p164](../sources/official-b4e3fcfe0e41e26ea03b.md#page-164) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p51](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-51)
+
+[Подробный конспект](../notes/official-b4e3fcfe0e41e26ea03b/hydrobiological-communities.md) · [Источниковые таблицы и ограничения](../../datasets/sprint16_source_extracts.json) · [Расчёты](../../datasets/sprint16_recalculations.csv).
+
 <!-- HUMAN NOTES -->

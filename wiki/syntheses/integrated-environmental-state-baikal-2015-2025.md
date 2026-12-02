@@ -121,4 +121,10 @@
 
 [Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/baikal-omul.md) · [Источниковые таблицы и ограничения](../../datasets/sprint15_source_extracts.json) · [Расчёты](../../datasets/sprint15_recalculations.csv).
 
+## Гидробиологическая неоднородность и пределы междисциплинарной интеграции
+
+Проверенные сезонные пары2022 показывают различие процессов описания: на севере число зоопланктона увеличивается к сентябрю при уменьшении его биомассы; у КОС число эпишуры уменьшается к августу при увеличении её биомассы; фитопланктонные средние севера и Малого Моря меняются в противоположных сезонных направлениях. Это свидетельство неоднородности опубликованных агрегатов, а не доказанная согласованная перестройка всей экосистемы. Сопоставление с рыбными запасами требует совместных станций, горизонтов, календаря, размерного и таксономического состава, первичных проб и метода оценки запасов. Обзор2025 с локальными максимумами не восполняет эти связи; кормовая причинная цепочка до омуля не установлена. [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p45](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-45) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p47](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-47) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p51](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-51) [official-b4e3fcfe0e41e26ea03b:p164](../sources/official-b4e3fcfe0e41e26ea03b.md#page-164)
+
+[Подробный конспект](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hydrobiology-conclusions.md) · [Источниковые таблицы и ограничения](../../datasets/sprint16_source_extracts.json) · [Расчёты](../../datasets/sprint16_recalculations.csv).
+
 <!-- HUMAN NOTES -->

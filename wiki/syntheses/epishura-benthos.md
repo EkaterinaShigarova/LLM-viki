@@ -128,4 +128,10 @@
 
 [Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/temperature-point-1.md) · [Источниковые таблицы и ограничения](../../datasets/sprint15_source_extracts.json) · [Расчёты](../../datasets/sprint15_recalculations.csv).
 
+## Численность и биомасса: разные сезонные направления
+
+Для Северного Байкала2022 из таблицы1.1.1.4.2 отношение сентябрь/июнь общей численности зоопланктона равно14/11,5≈1,21739, биомассы144,5/215≈0,67209. Для эпишуры КОС2022 по тексту отношение август/июнь численности5/12≈0,41667, биомассы132/51≈2,58824. Направления внутри каждой пары противоположны, но сами пары описывают разные районы и таксономический охват. Отношение районных средних нельзя считать индивидуальной массой рачка: неизвестны веса станций, размерная структура и согласованность проб. Это описательная сезонная арифметика, без теста значимости, годового тренда или причинной связи с запасами омуля. [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p45](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-45) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p47](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-47) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p49](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-49)
+
+[Подробный конспект](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint16_source_extracts.json) · [Расчёты](../../datasets/sprint16_recalculations.csv).
+
 <!-- HUMAN NOTES -->

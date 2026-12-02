@@ -100,4 +100,10 @@
 
 Пункты 2–5 общих выводов 2021 обобщают районные наблюдения. Повтор северных и селенгинских находок не является независимой дополнительной съёмкой; авторское увеличение количества к концу вегетации не задаёт единого измеренного ряда биомассы водоросли. [Все пять выводов](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/hydrobiology-conclusions.md). [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p55](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-55)
 
+## Проверяемая частота находок с известным знаменателем
+
+Для северобайкальской сентябрьской съёмки2017 опубликовано15 положительных зоопланктонных проб из21: воспроизводимая частота15/21×100≈71,42857%. Повторение этих чисел в общих выводах не является второй выборкой. Процент не означает долю площади Байкала, биомассы или всех станций. Июньская «половина» без общего числа проб и67% северных зоопланктонных проб2022 не дают надёжной оценки межгодового изменения распространения: необходимо соответствие станций, объёмов, орудий и усилия отбора. Арифметическая воспроизводимость одной частоты не заменяет такую методическую проверку. [drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p35](../sources/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr.md#page-35) [drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p39](../sources/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr.md#page-39) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p48](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-48)
+
+[Подробный конспект](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint16_source_extracts.json) · [Расчёты](../../datasets/sprint16_recalculations.csv).
+
 <!-- HUMAN NOTES -->

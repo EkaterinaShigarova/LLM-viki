@@ -78,7 +78,8 @@ class Sprint15Verification(unittest.TestCase):
         for name, checksum in baseline['human_notes'].items():
             suffix = (ROOT / name).read_bytes().partition(b'<!-- HUMAN NOTES -->')[2]
             self.assertEqual(hashlib.sha256(suffix).hexdigest(), checksum, name)
-        known = set(json.loads((ROOT / 'datasets/sprint15_note_audit.json').read_text())['modified_note_paths'])
+        known = {p for audit in (ROOT / 'datasets').glob('sprint*_note_audit.json')
+                 for p in json.loads(audit.read_text()).get('modified_note_paths', [])}
         for group in ['notes', 'articles']:
             for name, checksum in baseline[group].items():
                 if hashlib.sha256((ROOT / name).read_bytes()).hexdigest() != checksum:
