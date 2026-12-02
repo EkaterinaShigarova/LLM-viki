@@ -139,4 +139,10 @@
 
 [Подробный конспект](../notes/official-b4e3fcfe0e41e26ea03b/hydrobiological-communities.md) · [Источниковые таблицы и ограничения](../../datasets/sprint16_source_extracts.json) · [Расчёты](../../datasets/sprint16_recalculations.csv).
 
+## Совпадение чисел и совпадение единиц — разные проверки
+
+Для восьми селенгинских метрик в трёх парах публикаций(2018→2019,2019→2020,2022→2023) проверены24 ретроспективные строки. Числовые пределы и средние повторяются во всех24; в22 совпадает также печатная единица. В2023 для прошлогоднего бентоса напечатанотыc.экз/м² вместоэкз/м² исходного2022; для донных гетеротрофов добавлено уточнение влажного ила. Совпадающие числа не подтверждают правильную размерность и не создают новые независимые наблюдения. В выбранных блоках2019/2020/2023 нет редакционного разрешения18027/10827 за2017; повтор63 для бактерий2018 не объясняет626,83 прежней прозы. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p43](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-43) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p43](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-43) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p55](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-55)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/selenga-shallows-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
+
 <!-- HUMAN NOTES -->

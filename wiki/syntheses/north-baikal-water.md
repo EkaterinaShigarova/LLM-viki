@@ -66,4 +66,10 @@
 
 Северные конспекты [2017](../notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/north-baikal-hydrobiology.md), [2020](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/north-baikal-hydrobiology.md), [2022](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/north-baikal-hydrobiology.md) и [2023](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/north-baikal-hydrobiology.md) описывают собственные донные методы и разные пространственные программы. Пробел 2021 не интерполируется между ними; июнь–июль не заменяется июнем. Для общего ряда нужны станции, глубины, даты и веса средних. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p48](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-48)
 
+## Масштаб сезонного изменения зависит от версии средних
+
+Северный Байкал2018: таблица даёт июль567 и сентябрь123 кл/мл, проза254 и182 кл/мл. Отношения сентябрь/июль≈0,21693 и≈0,71654 отражают различную величину снижения. Неизвестны включение устьевых проб и веса; выбор одной версии не обоснован. Летняя программа/проза описывает июль, часть табличных гидробиологических строк подписана июнем. Эти разночтения препятствуют автоматическому склеиванию2017–2023; повторение в Выводах не независимое измерение. [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p39](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-39) [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p40](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-40) [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p41](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-41) [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p45](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-45)
+
+[Подробный конспект](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
+
 <!-- HUMAN NOTES -->

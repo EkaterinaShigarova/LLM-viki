@@ -59,3 +59,10 @@ Spirogyra летом — западное побережье, север от Т
 - [hydrobiological-monitoring-methods](../../syntheses/hydrobiological-monitoring-methods.md)
 
 [Индекс документа](index.md) · [Покрытие](../../coverage.md)
+
+## Чувствительность сезонной кратности к публикационной версии
+
+Для гетеротрофов северного бактериопланктона отношение сентябрь/июль по таблице123/567≈0,21693, по прозе182/254≈0,71654. Обе версии описывают уменьшение, но дают существенно разные масштабы. Неизвестны включение речных устьев, веса и правила усреднения; отношения не объединены. Повтор254/182 в Выводах не создаёт независимого подтверждения. [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p40](../../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-40)
+
+[Источниковые версии](../../../datasets/sprint17_publication_records.csv) · [Расчёты](../../../datasets/sprint17_recalculations.csv) · [Повторные публикации](../../../datasets/sprint17_republication_checks.csv) · [Сопоставимость](../../../datasets/sprint17_comparability.csv). Это вычисления Wiki по опубликованным агрегатам, не новые пробы.
+ [Таблица, drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p39](../../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-39)

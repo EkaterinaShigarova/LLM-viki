@@ -127,4 +127,10 @@
 
 [Подробный конспект](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hydrobiology-conclusions.md) · [Источниковые таблицы и ограничения](../../datasets/sprint16_source_extracts.json) · [Расчёты](../../datasets/sprint16_recalculations.csv).
 
+## Два ограничения интеграции: состав биологических агрегатов и охват отчётности
+
+Селенгинские агрегаты2019–2020 демонстрируют разные направления численности и биомассы, однако неизвестные веса/методы ограничивают экологический вывод. В атмосферной отчётности всей Бурятии отношение массы125,3/108,127≈1,15882(рост≈15,88%) сопровождается изменением числа предприятий1387→1484(≈6,99%). Это разные знаменатели; изменение сети не позволяет выделить его долю в приросте массы или оценить эффект природоохранных мер. Республиканская масса не становится показателем толькоБПТ, а масса выбросов —концентрацией воздуха. Причинные связи между воздухом, планктоном и состоянием всего озера по этим агрегатам не установлены. [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p44](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-44) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p145](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-145)
+
+[Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/air-buffer-zone.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
+
 <!-- HUMAN NOTES -->

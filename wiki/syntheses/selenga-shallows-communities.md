@@ -111,4 +111,10 @@ Spirogyra2018 найдена в **9 из 12 бентосных проб**, в з
 
 [Подробный конспект](../notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/selenga-shallows-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint16_source_extracts.json) · [Расчёты](../../datasets/sprint16_recalculations.csv).
 
+## Средние2019–2020 дают разные направления по числу и массе
+
+Селенгинское мелководье2019–2020: отношение опубликованных средних численности фитопланктона881/1737,455≈0,50706, биомассы550/220,782≈2,49115. У зоопланктона31,906/24,332≈1,31128 и100,84/215,15≈0,46870. Во всех случаях речь о сентябрьских районных агрегатах12 станций, но идентичность станций, горизонтов, весов и протоколов не установлена. Для фитопланктона2020 использованы табличные средние; максимум массы источник связывает с крупными клетками Spirogyra в конкретной пробе. Это не доказанная причина изменения районного среднего и не оценка массы отдельной клетки. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p44](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-44) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p45](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-45) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p43](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-43) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p44](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-44)
+
+[Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/selenga-shallows-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
+
 <!-- HUMAN NOTES -->

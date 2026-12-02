@@ -133,4 +133,16 @@
 
 [Подробный конспект](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/road-statistics.md) · [Источниковые таблицы и ограничения](../../datasets/sprint14_source_tables.json) · [Расчёты](../../datasets/sprint14_arithmetic_checks.csv).
 
+## Период осреднения важнее общего заголовка максимумов
+
+В ЦЭЗ2024 максимум среднемесячного бенз(а)пирена Слюдянки7,2 сравнивается сПДКс.с.; в ЭЗАВ максимум среднемесячного Черемхова39,4 —сПДКс.г. по буквальной записи источника. Программа различает годовые средние, суточные и разовые нормативы; числовых значений обоих нормативов здесь нет. Поэтому коэффициенты не переводятся вмг/м³ и не образуют межзональное ранжирование39,4/7,2. Пять эпизодовВЗ вБЭЗ(четыре20мин,один40мин) также не являются14 станционно-месячными превышениями бенз(а)пирена. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p139](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-139) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p140](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-140) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p141](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-141) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p144](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-144) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p145](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-145)
+
+[Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/air-buffer-zone.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
+
+## Календарь опубликованного перечня месячных превышений
+
+Все14 перечисленных за2024 превышений среднемесячным бенз(а)пиреном10ПДКс.с. приходятся наоктябрь–март: январь3,февраль2,март1,октябрь1,ноябрь2,декабрь5. Улан-Удэ представлен8 случаями наПНЗ1/2/6,Селенгинск4,Петровск-Забайкальский2. Это календарь выбранного опубликованного перечня, а не частота превышений среди всех наблюдений: число отборов и полнота станционного календаря неизвестны. Отсутствие иных месяцев в списке не обозначено нулевой концентрацией или доказанным отсутствием загрязнения. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p145](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-145)
+
+[Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/air-buffer-zone.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
+
 <!-- HUMAN NOTES -->

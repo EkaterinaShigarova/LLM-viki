@@ -134,4 +134,10 @@
 
 [Подробный конспект](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint16_source_extracts.json) · [Расчёты](../../datasets/sprint16_recalculations.csv).
 
+## Бентос2019–2020: направление изменения массы отличается от численности
+
+Для Селенгинского мелководья отношение текстовых средних бентоса2020/2019 равно19137/27297≈0,70107 по численности и40,54/31,35≈1,29314 по массе. Орудие2019 в локальном блоке не названо;2020 —Ван-Вин0,08м² с17,6–74м. Текст2020 сохраняется отдельно от таблицы с19,1 под подписьюэкз/м². Поэтому арифметика не исправляет таблицу, не доказывает единый межгодовой тренд и не превращается в среднюю массу организма. У общего зоопланктона показатели относятся всем группам, а не только эпишуре. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p45](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-45) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p43](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-43) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p44](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-44)
+
+[Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/selenga-shallows-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
+
 <!-- HUMAN NOTES -->

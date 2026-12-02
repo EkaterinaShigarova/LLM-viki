@@ -5014,11 +5014,26 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Селенгинский заголовок PDF43 до Малого моря PDF45, таблица1.1.1.4.3; север сверху43 исключён. Полный локальный блок; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint17_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Селенгинский заголовок PDF43 до Малого моря PDF45, таблица1.1.1.4.3; север сверху43 исключён. Полный локальный блок; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint17_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/selenga-shallows-hydrobiology.md",
-      "sha256": "792e3d71f76d25f9e6daca86f7ad673a82e691a8aa221cb8f3d5918ae94d059f",
+      "sha256": "f980ae04424ebc0e579123529e61f1fa9721177ec2b423e9d72c598439001a8f",
       "title": "2020: Селенгинское мелководье — Ван-Вин, спирогира в биомассе и спорная размерность",
       "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
       "source_sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
@@ -5071,11 +5086,37 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Селенгинский заголовок PDF43 до Малого моря PDF45, включая продолжение бентоса; таблица1.1.1.4.3. Полный локальный блок; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint17_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Селенгинский заголовок PDF43 до Малого моря PDF45, включая продолжение бентоса; таблица1.1.1.4.3. Полный локальный блок; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint17_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/selenga-shallows-hydrobiology.md",
+            "sha256": "792e3d71f76d25f9e6daca86f7ad673a82e691a8aa221cb8f3d5918ae94d059f",
+            "path": "data/wiki_updates/versions/792e3d71f76d25f9e6daca86f7ad673a82e691a8aa221cb8f3d5918ae94d059f.md"
+          },
+          "reason": "Спринт17: новые воспроизводимые сопоставления; исходные данные/полный прежний текст сохранены."
+        }
       ]
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/selenga-shallows-hydrobiology.md",
-      "sha256": "730f3d3a3b2ea08a640d6b779b299c1860682252690a2d36f65b49d596756c16",
+      "sha256": "5c84f7381d00fbe64a54fd50df1ff193630673cc9b5248049a2cfdcb6f014d91",
       "title": "2023: Селенгинское мелководье — сообщества и уточняющая ретроспективная единица",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -5127,6 +5168,32 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Правый заголовок Селенги PDF53, относящаяся к нему выноска Spirogyra, весь54 и таблица/бентос55 до Малого моря. Полный локальный блок; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint17_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Правый заголовок Селенги PDF53, относящаяся к нему выноска Spirogyra, весь54 и таблица/бентос55 до Малого моря. Полный локальный блок; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint17_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/selenga-shallows-hydrobiology.md",
+            "sha256": "730f3d3a3b2ea08a640d6b779b299c1860682252690a2d36f65b49d596756c16",
+            "path": "data/wiki_updates/versions/730f3d3a3b2ea08a640d6b779b299c1860682252690a2d36f65b49d596756c16.md"
+          },
+          "reason": "Спринт17: новые воспроизводимые сопоставления; исходные данные/полный прежний текст сохранены."
+        }
       ]
     },
     {
@@ -5569,11 +5636,26 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Вводная программа и весь КОС PDF35 до северного заголовка39; повёрнутая таблица36, весь фоновой бентос. Полный локальный блок; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint17_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Вводная программа и весь КОС PDF35 до северного заголовка39; повёрнутая таблица36, весь фоновой бентос. Полный локальный блок; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint17_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/north-baikal-hydrobiology.md",
-      "sha256": "c2328e74cadcb077989475eb9ab4afacdf22f108c022851ab2096c5a68b41a32",
+      "sha256": "e7d80fe72c533c6f3574f6b79e8f24c43b6a5e8032dd01e32e2c62089a064992",
       "title": "2018: Северный Байкал — сообщества, станции и несогласованные средние",
       "source_id": "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ",
       "source_sha256": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
@@ -5631,6 +5713,32 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Северный заголовок39 до Селенгинского заголовка42; таблица39–40 с продолжением и весь текст групп. Полный локальный блок; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint17_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Северный заголовок39 до Селенгинского заголовка42; таблица39–40 с продолжением и весь текст групп. Полный локальный блок; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint17_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/north-baikal-hydrobiology.md",
+            "sha256": "c2328e74cadcb077989475eb9ab4afacdf22f108c022851ab2096c5a68b41a32",
+            "path": "data/wiki_updates/versions/c2328e74cadcb077989475eb9ab4afacdf22f108c022851ab2096c5a68b41a32.md"
+          },
+          "reason": "Спринт17: новые воспроизводимые сопоставления; исходные данные/полный прежний текст сохранены."
+        }
       ]
     },
     {
@@ -5679,6 +5787,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Все три территориальных Вывода PDF45–46; PDF47 только граница1.1.1.5. Полный локальный блок; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint17_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Все три территориальных Вывода PDF45–46; PDF47 только граница1.1.1.5. Полный локальный блок; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint17_note_audit.json"
+        }
       ]
     },
     {
@@ -6136,6 +6259,21 @@
         "Атмосферный мониторинг",
         "Концентрации и интервалы осреднения",
         "Выбросы и территория отчётности"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Вводный1.2.6 на139, ЦЭЗ140 и таблица1.2.6.1 на141 до ЭЗАВ; леса сверху139 исключены. Полный локальный блок; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint17_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Вводный1.2.6 на139, ЦЭЗ140 и таблица1.2.6.1 на141 до ЭЗАВ; леса сверху139 исключены. Полный локальный блок; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint17_note_audit.json"
+        }
       ]
     },
     {
@@ -6199,11 +6337,26 @@
         "Атмосферный мониторинг",
         "Концентрации и интервалы осреднения",
         "Выбросы и территория отчётности"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "ЭЗАВ141 до БЭЗ144; обе части таблицы1.2.6.2 на143–144. Полный локальный блок; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint17_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "ЭЗАВ141 до БЭЗ144; обе части таблицы1.2.6.2 на143–144. Полный локальный блок; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint17_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/air-buffer-zone.md",
-      "sha256": "c1fd065c06fa51ce27bf2c1e3c138f7e29623e146b67e9696f5fbc9f11921dec",
+      "sha256": "5dac26c72b992e1f8cfb6dad8dd5c514cdde9fcf6c481766bad67e5938683d43",
       "title": "Воздух БЭЗ: станции, эпизоды загрязнения и выбросы",
       "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
       "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
@@ -6261,6 +6414,32 @@
         "Атмосферный мониторинг",
         "Концентрации и интервалы осреднения",
         "Выбросы и территория отчётности"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "БЭЗ144 до1.2.7 на147; таблица1.2.6.3 и все зональные Выводы146–147; осадки исключены. Полный локальный блок; относительно нумерованного родителя partial.",
+        "audit": "datasets/sprint17_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "БЭЗ144 до1.2.7 на147; таблица1.2.6.3 и все зональные Выводы146–147; осадки исключены. Полный локальный блок; относительно нумерованного родителя partial.",
+          "audit": "datasets/sprint17_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/air-buffer-zone.md",
+            "sha256": "c1fd065c06fa51ce27bf2c1e3c138f7e29623e146b67e9696f5fbc9f11921dec",
+            "path": "data/wiki_updates/versions/c1fd065c06fa51ce27bf2c1e3c138f7e29623e146b67e9696f5fbc9f11921dec.md"
+          },
+          "reason": "Спринт17: новые воспроизводимые сопоставления; исходные данные/полный прежний текст сохранены."
+        }
       ]
     },
     {
