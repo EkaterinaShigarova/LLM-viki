@@ -27,6 +27,10 @@ def build(root=ROOT,output=None):
     fig.text(.05,.025,'Источники: доклад2017 PDF34; доклад2022 PDF45,47,51. Для эпишуры — текст, остальных — таблицы.\n'
              'Районные средние: веса станций и ошибки неизвестны. Разные панели имеют разные шкалы.\n'
              'Это описательные отношения сезонных съёмок, не межгодовой тренд, значимость или масса отдельного организма.',fontsize=9)
-    fig.tight_layout(rect=(0,.14,1,.95));fig.savefig(output/'hydrobiology-seasonal-contrasts.svg',metadata={'Date':None});plt.close(fig)
+    fig.tight_layout(rect=(0,.14,1,.95))
+    path=output/'hydrobiology-seasonal-contrasts.svg'
+    fig.savefig(path,metadata={'Date':None});plt.close(fig)
+    # Matplotlib emits trailing spaces in path data; canonicalise without changing geometry.
+    path.write_text('\n'.join(line.rstrip() for line in path.read_text().splitlines())+'\n')
 
 if __name__=='__main__':build()
