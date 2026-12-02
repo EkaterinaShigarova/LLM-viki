@@ -1,0 +1,478 @@
+{
+  "version": 1,
+  "reviewed_at": "2026-12-02",
+  "timezone": "Asia/Irkutsk",
+  "baseline_commit": "edd6ad32e537fcb5f40785156cdbdb74072a8206",
+  "scientific_block_commit": "2ffe45394c61ca76cf60e77155c33a72a4d44a67",
+  "final_commit_policy": "Finalisation commit contains this manifest; its own SHA is reported after commit and verified via git ls-remote. No recursive self-hash.",
+  "review_kind": "original_source_reading_by_agent_not_independent_scientific_peer_review",
+  "environment": {
+    "python": "3.12.14",
+    "pymupdf": "1.26.6",
+    "matplotlib": "3.10.8"
+  },
+  "originals": [
+    {
+      "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+      "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+      "bytes": 388310570,
+      "pages": 372,
+      "document_year": 2015
+    },
+    {
+      "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+      "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+      "bytes": 100524952,
+      "pages": 374,
+      "document_year": 2022
+    },
+    {
+      "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+      "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+      "bytes": 19594529,
+      "pages": 414,
+      "document_year": 2023
+    },
+    {
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "bytes": 30433910,
+      "pages": 353,
+      "document_year": 2024
+    },
+    {
+      "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+      "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+      "bytes": 14878852,
+      "pages": 348,
+      "document_year": 2019
+    },
+    {
+      "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+      "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+      "bytes": 12640593,
+      "pages": 361,
+      "document_year": 2020
+    },
+    {
+      "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+      "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+      "bytes": 25328698,
+      "pages": 372,
+      "document_year": 2021
+    },
+    {
+      "source_id": "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ",
+      "sha256": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
+      "bytes": 8079399,
+      "pages": 342,
+      "document_year": 2018
+    },
+    {
+      "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
+      "sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+      "bytes": 237121292,
+      "pages": 341,
+      "document_year": 2017
+    },
+    {
+      "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+      "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+      "bytes": 103039770,
+      "pages": 374,
+      "document_year": 2016
+    },
+    {
+      "source_id": "official-b4e3fcfe0e41e26ea03b",
+      "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+      "bytes": 16075454,
+      "pages": 227,
+      "document_year": 2025
+    }
+  ],
+  "script_sha256": {
+    "scripts/build_sprint17.py": "f98f2b6fc8486b87afd494dc7cc7d9a129656c17d5c9ff1fd767d41fcdbdcda8",
+    "scripts/build_sprint17_figures.py": "48374d6813349bbe031219068eb96ec073b1db8848fccdee1d9dc9472110d8ae",
+    "scripts/verify_sprint17_reproducibility.py": "046405c90152f194bca1a2a43e6b637d9175601d61721fb46bfa44e9ceb93540",
+    "tests/test_sprint17.py": "f4c7fd0d378cc06dc39052b4c898a62d05603dae5a18c1135d0ec6863d262647",
+    "scripts/build_knowledge.py": "5543d4dffc8135bc552b598f75cf4b4358e874cfbfee53fdd6d92aea961e2e2d",
+    "scripts/build_sprint11_coverage.py": "6ce21e9cfb0875d6df701182272b4a8f60907c3a085eab543da68774d2858e02",
+    "scripts/build_sprint12_data.py": "4c03c0369c3d5566933e910dc975422213259ba44d980d82ca2ef59ea1612fed",
+    "scripts/build_sprint13.py": "7dcbe3a7f2fdc3d9fdb8d26a4bf1f81b1ada985ab2b785ca0fd4fedd3027d0f6",
+    "scripts/build_sprint14.py": "5225a581ab741202e07715aeea288894c39f20784efde489a846ef7f9c275ad2",
+    "scripts/build_sprint15.py": "1cb07059f3f7836861915391cbcc0636d1e43c0b85d57e77e119cbc1abdd1f9c",
+    "scripts/build_sprint16.py": "cfc9009b86f91e5e864b0a599963f69baeb21a762144923c0b67d75eaf8d07da",
+    "scripts/build_multiyear_data.py": "8cfdd13126afc8a0a1c893556d8f0b0dfdc07687d57722c474b151f4480cc36b"
+  },
+  "input_file_sha256": {
+    "config/sources.json": "298e339a85f31668cd0668012119796f8be331436faafe185a11861e81e7aa51",
+    "config/sprint17_baseline.json": "7f5c39b7a1f9d28fc6797c7a75fa9b74a4a3dc284dfd97ed540542b9568dcc26",
+    "datasets/knowledge_notes.json": "cc647fd7ca9ee08bdb8cb458a8cfb17e333972384a34c095739f26cf7cf75899",
+    "datasets/scientific_review_claims.json": "7075fd37c8807126bc15517a1aac3a99cfbe62311130a5a4b0b8e9348a37e9dc",
+    "datasets/scientific_review.json": "c78c1dbaed5e6f8df5d0f999b30bbb55f01e25cc0b3dc6cfd832fcb1914ed240",
+    "datasets/article_provenance.json": "1c2de57ee129dcac389fcdf6c37e529b8b727a374733d040cdfa9ccc833b738c",
+    "datasets/sprint16_review_queue.csv": "376d847dd0353269d4accc82ed1e3235a136ffce7e90dd461d3b138ff9451fdc",
+    "datasets/sprint11_note_scope_audit.csv": "687a7465b1d95497dc4d845c8c335056f6498a21226b3d96defb4c2077bd9df7",
+    "datasets/sprint17_note_audit.json": "2d919f8abb21a983854d085f673730ec424d7be660bb2aacccc93a2bfd9bd600",
+    "datasets/sprint17_source_extracts.json": "3cdcf41cdaec8d2502e7c760769374c8a6519b2b531d4f42ca21bdb8c302f49a"
+  },
+  "output_file_sha256": {
+    "datasets/sprint17_bap_month_inventory.csv": "96830b84ffa817fa7079086aa1cd9177d33ccdfb2e205211c6966760a72a6596",
+    "datasets/sprint17_comparability.csv": "80797c04e2a300956692628e0c5065e567d09146957f8078921eb8a1f077c26c",
+    "datasets/sprint17_evidence_chain.csv": "d6fc11e78cb7627c0a17c26b2f98d3dfe71f52f64c6138ac0b927dcf38d01d06",
+    "datasets/sprint17_note_audit.csv": "1ddcdd1a61b46b9a8851eec23c2870682888baa692ddd26296ee5b45495de007",
+    "datasets/sprint17_note_audit.json": "2d919f8abb21a983854d085f673730ec424d7be660bb2aacccc93a2bfd9bd600",
+    "datasets/sprint17_publication_records.csv": "dba3e18b90df166e7ef8b3c0bc5c0b08e0b4aecf9bf6f312cf7f882b30ec0c37",
+    "datasets/sprint17_recalculations.csv": "accd785f3f4d89795c3794d6786719c33540829ba7c5a94afea952b2c8ffca9f",
+    "datasets/sprint17_republication_checks.csv": "4035dccbe5cead68bc31675fbc4f5954c80940e5c2e537dbc8491e1a82ec128c",
+    "datasets/sprint17_review_queue.csv": "4794b0c25476f7f2e6895aacdb7931a5292816399ae9e1f00103adcc95587074",
+    "datasets/sprint17_source_extracts.json": "3cdcf41cdaec8d2502e7c760769374c8a6519b2b531d4f42ca21bdb8c302f49a",
+    "datasets/sprint17_visual_inventory.csv": "85acab615a382ffc363909cebd37b0d7c349d0dc940b1d2f239741b67971b10d",
+    "docs/LLM_VIKI_1_0_SCOPE.md": "308cfc97f1072c014145a2eb7e1203dd7cb665718b2ce2c0655cc3977ede29fb",
+    "docs/SPRINT_17_MULTYEAR_HYDROBIOLOGY_AND_ATMOSPHERIC_VERIFICATION.md": "18cfbdee8d01fd3be1e7a2236730499b583947ac24cf5ae1b4d31bf4ebbf6fe1",
+    "docs/figures/sprint17/listed-bap-exceedance-calendar.svg": "793be94ff3bced33344673e28258d7c9eb52ff60c4c00750556a2fdc5222fcc2",
+    "docs/figures/sprint17/selenga-published-aggregate-contrasts.svg": "2348df22abc35d8e2f339700637c20285cff7013ad6640f97472f2e968af6a2d"
+  },
+  "counts": {
+    "notes_total": 174,
+    "notes_checked_in_sprint": 9,
+    "notes_supplemented": 4,
+    "notes_body_unchanged_in_batch": 5,
+    "new_notes": 0,
+    "articles_total": 49,
+    "articles_expanded": 6,
+    "new_articles": 0,
+    "physical_source_pages_read_in_bounded_scopes": 28,
+    "visual_pdf_pages_in_scopes": 28,
+    "boundary_only_pages": [
+      {
+        "document_year": 2018,
+        "physical_page": 47
+      }
+    ],
+    "original_documents_read": 5,
+    "original_documents_integrity_checked": 11,
+    "distinct_tables": 8,
+    "distinct_figures_in_scopes": 0,
+    "analytical_publication_inputs": 42,
+    "new_independent_measurements": 0,
+    "new_calculations": 11,
+    "new_comparability_decisions": 12,
+    "publication_version_checks": 24,
+    "new_figures": 2,
+    "notes_complete": 42,
+    "notes_partial": 73,
+    "notes_uncertain": 59,
+    "selected_claims": 706,
+    "claim_source_references": 1874,
+    "legacy_observations": 168,
+    "canonical_rows": 6413,
+    "local_archives": 170,
+    "human_notes": 90,
+    "candidate_release_files": 223,
+    "navigation_rows": 744,
+    "navigation_statuses": {
+      "indexed_only": 486,
+      "partial": 84,
+      "complete": 42,
+      "uncertain": 132
+    }
+  },
+  "checks": {
+    "lint": {
+      "errors": [],
+      "warnings": [
+        "year 2003: no title-verified processed source",
+        "year 2004: no title-verified processed source",
+        "year 2005: no title-verified processed source",
+        "year 2006: no title-verified processed source",
+        "year 2007: no title-verified processed source",
+        "year 2008: no title-verified processed source",
+        "year 2009: no title-verified processed source",
+        "year 2010: no title-verified processed source",
+        "year 2011: no title-verified processed source",
+        "year 2012: no title-verified processed source",
+        "year 2013: no title-verified processed source",
+        "year 2014: no title-verified processed source",
+        "year 2026: no title-verified processed source"
+      ],
+      "pages": 268,
+      "observations": 168
+    },
+    "science": {
+      "scientific_data": {
+        "errors": [],
+        "unique_source_excerpts": 239,
+        "checked_local_excerpts": 239,
+        "source_pdf_checksums": 11,
+        "source_fact_cards": 17,
+        "expert_review": false
+      },
+      "article_claims": {
+        "errors": [],
+        "warnings": [],
+        "articles_reviewed": 49,
+        "claims_reviewed": 706,
+        "evidence_references": 1874,
+        "checked_local_references": 1874,
+        "articles_pending": 0
+      },
+      "encyclopedia": {
+        "articles": 49,
+        "article_page_references": 1155,
+        "unique_source_pages": 503,
+        "documents": 11,
+        "years": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "citation_occurrences": 2008,
+        "checked_local_references": 1155,
+        "errors": []
+      },
+      "retained_drafts_and_candidates": {
+        "errors": [],
+        "drafts": 2,
+        "source_excerpts": 18,
+        "checked_local_excerpts": 18,
+        "pdf_checksums_checked": 8,
+        "editorial_candidates": 3,
+        "evidence_blocks": 11,
+        "curated_quantities": 21,
+        "historical_reviews_on_changed_article": 4,
+        "published": false,
+        "expert_review": false
+      }
+    },
+    "knowledge": {
+      "notes": {
+        "errors": [],
+        "notes": 174,
+        "documents_with_notes": 11,
+        "distinct_physical_pages_with_notes": 546,
+        "checked_local_note_references": 659,
+        "full_document_completeness_established": false,
+        "expert_review": false
+      },
+      "wiki": {
+        "errors": [],
+        "warnings": [
+          "year 2003: no title-verified processed source",
+          "year 2004: no title-verified processed source",
+          "year 2005: no title-verified processed source",
+          "year 2006: no title-verified processed source",
+          "year 2007: no title-verified processed source",
+          "year 2008: no title-verified processed source",
+          "year 2009: no title-verified processed source",
+          "year 2010: no title-verified processed source",
+          "year 2011: no title-verified processed source",
+          "year 2012: no title-verified processed source",
+          "year 2013: no title-verified processed source",
+          "year 2014: no title-verified processed source",
+          "year 2026: no title-verified processed source"
+        ],
+        "pages": 268,
+        "observations": 168
+      }
+    },
+    "evidence": {
+      "reviewed_rows": 168,
+      "checked_against_local_pages": 168,
+      "unavailable_pages": 0,
+      "errors": []
+    }
+  },
+  "unit_tests": {
+    "total": 134,
+    "passed": 133,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "skip_details": [
+      "test_raster_recognition (test_ocr.OCR.test_raster_recognition) ... skipped 'Tesseract rus model is not installed'"
+    ]
+  },
+  "reproduction": {
+    "method": "Two independent temporary directories plus worktree comparison; strict local original evidence. Hand-checked JSON inputs are preserved, not re-generated as scientific evidence.",
+    "result": {
+      "notes_checked": 9,
+      "notes_pending": 59,
+      "complete": 0,
+      "publication_records": 42,
+      "calculations": 11,
+      "comparisons": 12,
+      "republication_checks": 24,
+      "unique_pages": 28,
+      "tables": 8
+    },
+    "byte_identical_outputs": {
+      "datasets/sprint17_publication_records.csv": "dba3e18b90df166e7ef8b3c0bc5c0b08e0b4aecf9bf6f312cf7f882b30ec0c37",
+      "datasets/sprint17_republication_checks.csv": "4035dccbe5cead68bc31675fbc4f5954c80940e5c2e537dbc8491e1a82ec128c",
+      "datasets/sprint17_review_queue.csv": "4794b0c25476f7f2e6895aacdb7931a5292816399ae9e1f00103adcc95587074",
+      "datasets/sprint17_note_audit.csv": "1ddcdd1a61b46b9a8851eec23c2870682888baa692ddd26296ee5b45495de007",
+      "datasets/sprint17_recalculations.csv": "accd785f3f4d89795c3794d6786719c33540829ba7c5a94afea952b2c8ffca9f",
+      "datasets/sprint17_evidence_chain.csv": "d6fc11e78cb7627c0a17c26b2f98d3dfe71f52f64c6138ac0b927dcf38d01d06",
+      "datasets/sprint17_comparability.csv": "80797c04e2a300956692628e0c5065e567d09146957f8078921eb8a1f077c26c",
+      "datasets/sprint17_bap_month_inventory.csv": "96830b84ffa817fa7079086aa1cd9177d33ccdfb2e205211c6966760a72a6596",
+      "datasets/sprint17_visual_inventory.csv": "85acab615a382ffc363909cebd37b0d7c349d0dc940b1d2f239741b67971b10d",
+      "docs/figures/sprint17/listed-bap-exceedance-calendar.svg": "793be94ff3bced33344673e28258d7c9eb52ff60c4c00750556a2fdc5222fcc2",
+      "docs/figures/sprint17/selenga-published-aggregate-contrasts.svg": "2348df22abc35d8e2f339700637c20285cff7013ad6640f97472f2e968af6a2d"
+    },
+    "input_json_sha256": {
+      "datasets/sprint17_note_audit.json": "2d919f8abb21a983854d085f673730ec424d7be660bb2aacccc93a2bfd9bd600",
+      "datasets/sprint17_source_extracts.json": "3cdcf41cdaec8d2502e7c760769374c8a6519b2b531d4f42ca21bdb8c302f49a"
+    },
+    "preserved": {
+      "baseline_archives": 155,
+      "human_notes": 90,
+      "canonical": {
+        "datasets/multiyear_environmental_records.csv": "1ca4de04594d1c3c28dca8d41f3346cc5023b04c1f40befd89eceb180d95942f",
+        "datasets/multiyear_activity_statistics.csv": "5956940ff113a315b1edf739a3e569d8922eea998e9ecb9d12c7d302b6385280",
+        "datasets/multiyear_social_statistics.csv": "76246d1a67aafd00f039334b00ed05856bc7b5214d9b967776d61a314e23d9e3",
+        "datasets/multiyear_estimates.csv": "3ddba88afc2fcbcd5411e50072293bc6ae4bf1dc9a89d2d6ed11ae97409e53c7"
+      },
+      "observations": {
+        "datasets/observations.json": "5f97f74152f4446435c852ce9b3dfae659603138111068f862a6d6a830071c83",
+        "datasets/observations.csv": "5842e64eed4a5d8b588706359f7f821ae712302a55f9b630a6597cbf210587cb"
+      },
+      "modified_text_full_versions": {
+        "wiki/notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/selenga-shallows-hydrobiology.md": {
+          "before_sha256": "792e3d71f76d25f9e6daca86f7ad673a82e691a8aa221cb8f3d5918ae94d059f",
+          "after_sha256": "f980ae04424ebc0e579123529e61f1fa9721177ec2b423e9d72c598439001a8f",
+          "archive": "data/wiki_updates/versions/792e3d71f76d25f9e6daca86f7ad673a82e691a8aa221cb8f3d5918ae94d059f.md"
+        },
+        "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/selenga-shallows-hydrobiology.md": {
+          "before_sha256": "730f3d3a3b2ea08a640d6b779b299c1860682252690a2d36f65b49d596756c16",
+          "after_sha256": "5c84f7381d00fbe64a54fd50df1ff193630673cc9b5248049a2cfdcb6f014d91",
+          "archive": "data/wiki_updates/versions/730f3d3a3b2ea08a640d6b779b299c1860682252690a2d36f65b49d596756c16.md"
+        },
+        "wiki/notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/north-baikal-hydrobiology.md": {
+          "before_sha256": "c2328e74cadcb077989475eb9ab4afacdf22f108c022851ab2096c5a68b41a32",
+          "after_sha256": "e7d80fe72c533c6f3574f6b79e8f24c43b6a5e8032dd01e32e2c62089a064992",
+          "archive": "data/wiki_updates/versions/c2328e74cadcb077989475eb9ab4afacdf22f108c022851ab2096c5a68b41a32.md"
+        },
+        "wiki/notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/air-buffer-zone.md": {
+          "before_sha256": "c1fd065c06fa51ce27bf2c1e3c138f7e29623e146b67e9696f5fbc9f11921dec",
+          "after_sha256": "5dac26c72b992e1f8cfb6dad8dd5c514cdde9fcf6c481766bad67e5938683d43",
+          "archive": "data/wiki_updates/versions/c1fd065c06fa51ce27bf2c1e3c138f7e29623e146b67e9696f5fbc9f11921dec.md"
+        },
+        "wiki/syntheses/epishura-benthos.md": {
+          "before_sha256": "8203dd723523269d55bd26bb47d0a3e41384f90a564b170bb3112b37d0a0ba8b",
+          "after_sha256": "542ab9c803e63307a957db878a19c2e58e2c8d1ea61422117ea6afb74db9371f",
+          "archive": "data/wiki_updates/versions/8203dd723523269d55bd26bb47d0a3e41384f90a564b170bb3112b37d0a0ba8b.md"
+        },
+        "wiki/syntheses/air-pollution.md": {
+          "before_sha256": "4a63b0b41dfa5d5d4e3f00f77f2566f0c64e6529a309e6cf4ef38390cb718b6b",
+          "after_sha256": "2623be89458cd1f30b69a057a6a15ac54d57afc31873dccefb8b3d82f8088dbc",
+          "archive": "data/wiki_updates/versions/4a63b0b41dfa5d5d4e3f00f77f2566f0c64e6529a309e6cf4ef38390cb718b6b.md"
+        },
+        "wiki/syntheses/north-baikal-water.md": {
+          "before_sha256": "b6908d2151d1ec04c92c78e852b106565fd65a109869988ee704b3d5c85334ef",
+          "after_sha256": "0ae9b1dbebdcc89e4f72eae6f53ea65040641ecf5908bc441f458abb1c347c4c",
+          "archive": "data/wiki_updates/versions/b6908d2151d1ec04c92c78e852b106565fd65a109869988ee704b3d5c85334ef.md"
+        },
+        "wiki/syntheses/hydrobiological-monitoring-methods.md": {
+          "before_sha256": "3d5dbc8759520d12fbc919ceb9c749786ffa4aac69ae22578c71463f5eb19524",
+          "after_sha256": "6226a1a0352c7d015b6970205c5c039ef3e95a0f751f56f3d90c478c98e6d1db",
+          "archive": "data/wiki_updates/versions/3d5dbc8759520d12fbc919ceb9c749786ffa4aac69ae22578c71463f5eb19524.md"
+        },
+        "wiki/syntheses/selenga-shallows-communities.md": {
+          "before_sha256": "2f210ec536f0b7457db33ee47ae626b81c6e9dd3ae3326502d1316f67c45e1b5",
+          "after_sha256": "8def27fd8e6e8557b53218d3b7e33a77b12904ad50d21b7a2471ccbd379c3106",
+          "archive": "data/wiki_updates/versions/2f210ec536f0b7457db33ee47ae626b81c6e9dd3ae3326502d1316f67c45e1b5.md"
+        },
+        "wiki/syntheses/integrated-environmental-state-baikal-2015-2025.md": {
+          "before_sha256": "abf738cb01274cb38c102db80b6c038e2cbb31d4cb3f08a7d952d62f519198ed",
+          "after_sha256": "11c9159402b7d28940b22fb0d476d8cff51c9394052ab905490d940e0280dfab",
+          "archive": "data/wiki_updates/versions/abf738cb01274cb38c102db80b6c038e2cbb31d4cb3f08a7d952d62f519198ed.md"
+        }
+      }
+    }
+  },
+  "preservation": {
+    "baseline_archives": 155,
+    "human_notes": 90,
+    "canonical": {
+      "datasets/multiyear_environmental_records.csv": "1ca4de04594d1c3c28dca8d41f3346cc5023b04c1f40befd89eceb180d95942f",
+      "datasets/multiyear_activity_statistics.csv": "5956940ff113a315b1edf739a3e569d8922eea998e9ecb9d12c7d302b6385280",
+      "datasets/multiyear_social_statistics.csv": "76246d1a67aafd00f039334b00ed05856bc7b5214d9b967776d61a314e23d9e3",
+      "datasets/multiyear_estimates.csv": "3ddba88afc2fcbcd5411e50072293bc6ae4bf1dc9a89d2d6ed11ae97409e53c7"
+    },
+    "observations": {
+      "datasets/observations.json": "5f97f74152f4446435c852ce9b3dfae659603138111068f862a6d6a830071c83",
+      "datasets/observations.csv": "5842e64eed4a5d8b588706359f7f821ae712302a55f9b630a6597cbf210587cb"
+    },
+    "modified_text_full_versions": {
+      "wiki/notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/selenga-shallows-hydrobiology.md": {
+        "before_sha256": "792e3d71f76d25f9e6daca86f7ad673a82e691a8aa221cb8f3d5918ae94d059f",
+        "after_sha256": "f980ae04424ebc0e579123529e61f1fa9721177ec2b423e9d72c598439001a8f",
+        "archive": "data/wiki_updates/versions/792e3d71f76d25f9e6daca86f7ad673a82e691a8aa221cb8f3d5918ae94d059f.md"
+      },
+      "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/selenga-shallows-hydrobiology.md": {
+        "before_sha256": "730f3d3a3b2ea08a640d6b779b299c1860682252690a2d36f65b49d596756c16",
+        "after_sha256": "5c84f7381d00fbe64a54fd50df1ff193630673cc9b5248049a2cfdcb6f014d91",
+        "archive": "data/wiki_updates/versions/730f3d3a3b2ea08a640d6b779b299c1860682252690a2d36f65b49d596756c16.md"
+      },
+      "wiki/notes/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ/north-baikal-hydrobiology.md": {
+        "before_sha256": "c2328e74cadcb077989475eb9ab4afacdf22f108c022851ab2096c5a68b41a32",
+        "after_sha256": "e7d80fe72c533c6f3574f6b79e8f24c43b6a5e8032dd01e32e2c62089a064992",
+        "archive": "data/wiki_updates/versions/c2328e74cadcb077989475eb9ab4afacdf22f108c022851ab2096c5a68b41a32.md"
+      },
+      "wiki/notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/air-buffer-zone.md": {
+        "before_sha256": "c1fd065c06fa51ce27bf2c1e3c138f7e29623e146b67e9696f5fbc9f11921dec",
+        "after_sha256": "5dac26c72b992e1f8cfb6dad8dd5c514cdde9fcf6c481766bad67e5938683d43",
+        "archive": "data/wiki_updates/versions/c1fd065c06fa51ce27bf2c1e3c138f7e29623e146b67e9696f5fbc9f11921dec.md"
+      },
+      "wiki/syntheses/epishura-benthos.md": {
+        "before_sha256": "8203dd723523269d55bd26bb47d0a3e41384f90a564b170bb3112b37d0a0ba8b",
+        "after_sha256": "542ab9c803e63307a957db878a19c2e58e2c8d1ea61422117ea6afb74db9371f",
+        "archive": "data/wiki_updates/versions/8203dd723523269d55bd26bb47d0a3e41384f90a564b170bb3112b37d0a0ba8b.md"
+      },
+      "wiki/syntheses/air-pollution.md": {
+        "before_sha256": "4a63b0b41dfa5d5d4e3f00f77f2566f0c64e6529a309e6cf4ef38390cb718b6b",
+        "after_sha256": "2623be89458cd1f30b69a057a6a15ac54d57afc31873dccefb8b3d82f8088dbc",
+        "archive": "data/wiki_updates/versions/4a63b0b41dfa5d5d4e3f00f77f2566f0c64e6529a309e6cf4ef38390cb718b6b.md"
+      },
+      "wiki/syntheses/north-baikal-water.md": {
+        "before_sha256": "b6908d2151d1ec04c92c78e852b106565fd65a109869988ee704b3d5c85334ef",
+        "after_sha256": "0ae9b1dbebdcc89e4f72eae6f53ea65040641ecf5908bc441f458abb1c347c4c",
+        "archive": "data/wiki_updates/versions/b6908d2151d1ec04c92c78e852b106565fd65a109869988ee704b3d5c85334ef.md"
+      },
+      "wiki/syntheses/hydrobiological-monitoring-methods.md": {
+        "before_sha256": "3d5dbc8759520d12fbc919ceb9c749786ffa4aac69ae22578c71463f5eb19524",
+        "after_sha256": "6226a1a0352c7d015b6970205c5c039ef3e95a0f751f56f3d90c478c98e6d1db",
+        "archive": "data/wiki_updates/versions/3d5dbc8759520d12fbc919ceb9c749786ffa4aac69ae22578c71463f5eb19524.md"
+      },
+      "wiki/syntheses/selenga-shallows-communities.md": {
+        "before_sha256": "2f210ec536f0b7457db33ee47ae626b81c6e9dd3ae3326502d1316f67c45e1b5",
+        "after_sha256": "8def27fd8e6e8557b53218d3b7e33a77b12904ad50d21b7a2471ccbd379c3106",
+        "archive": "data/wiki_updates/versions/2f210ec536f0b7457db33ee47ae626b81c6e9dd3ae3326502d1316f67c45e1b5.md"
+      },
+      "wiki/syntheses/integrated-environmental-state-baikal-2015-2025.md": {
+        "before_sha256": "abf738cb01274cb38c102db80b6c038e2cbb31d4cb3f08a7d952d62f519198ed",
+        "after_sha256": "11c9159402b7d28940b22fb0d476d8cff51c9394052ab905490d940e0280dfab",
+        "archive": "data/wiki_updates/versions/abf738cb01274cb38c102db80b6c038e2cbb31d4cb3f08a7d952d62f519198ed.md"
+      }
+    }
+  },
+  "limitations": [
+    "Target15–20 notes not reached; nine finished original-source reviews,59 exact pending paths retained.",
+    "Analytical inputs select previously published aggregates/versions, not new independent observations or a second canonical database.",
+    "All nine individual notes remain partial relative to large numbered parents even though the declared local blocks were read completely.",
+    "Ten source mirrors remain unverified in origin;2025 is a different national-review document type.",
+    "All unresolved scientific source conflicts retained; no primary journals or official errata obtained.",
+    "Historical manifests snapshot their original commits; current derived views can legitimately change.",
+    "Multiyear dataset registry is rebuilt after this manifest and excluded from output hashes to avoid a checksum cycle.",
+    "One OCR test skipped for unavailable Tesseract rus; selected sources read natively.",
+    "Full source coverage, causal effects, independent scientific peer review and release1.0 are not claimed."
+  ]
+}
