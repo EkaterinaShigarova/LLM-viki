@@ -98,4 +98,15 @@
 
 [Новые конспекты, данные и ограничения спринта12](../../docs/SPRINT_12_GROUNDWATER_RADIATION_RESEARCH.md).
 
+## Геологические процессы в междисциплинарной картине
+
+Новые полные подразделы ЭГП 2023–2024 дополняют химическую и гидрологическую картину пообъектными площадями, глубинами и морфометрией. Связи подтопления с водоотведением и оползней с береговыми склонами описаны источниками; общего синхронного ряда уровня Байкала, осадков и смещений нет. Поэтому причинная корреляционная модель не построена. Несогласованность опубликованного прироста оползневой площади сохраняется, а изменения числа пунктов не трактуются как ухудшение или улучшение природной среды. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p128](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-128) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p117](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-117) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p118](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-118)
+
+## Проверенные конспекты спринта13
+
+- [2023: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/exogenous-processes-2023.md)
+- [2024: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/exogenous-processes-2024.md)
+
+[Результаты, исходные ячейки и ограничения](../../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
+
 <!-- HUMAN NOTES -->

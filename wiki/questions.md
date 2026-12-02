@@ -244,37 +244,37 @@ PDF165: 41,6 мкг/л → 32,9 мг/л названо снижением; Та�
 
 Сохранены оба года; нельзя выбрать базу роста без первичного ряда. Получить исходный ряд численности и пояснение к редакциям.
 
-[2023:PDF68](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-68) [2024:PDF66](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-66)
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p68](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-68) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p66](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-66)
 
 ### Учтённый вылов омуля 2023:90 или 80 т
 
 Обе подписи оригиналов сохранены; уточнение статистики или опечатка не установлены. Сверить ведомственную статистику 2023 и историю уточнений.
 
-[2023:PDF67](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-67) [2024:PDF66](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-66)
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p67](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-67) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p66](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-66)
 
 ### Несогласованные диапазоны ретроспективной биомассы омуля
 
 Вложенный период имеет меньшую нижнюю границу; возможный пересмотр/метод или ошибка не установлены. Проверить исходные годовые ряды, возрастной охват, метод и редакции оценок.
 
-[2015:PDF44](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-44) [2019:PDF50](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-50) [2024:PDF65](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-65)
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p44](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-44) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p50](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-50) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p65](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-65)
 
 ### Возрастное окно сравнительного роста омуля
 
 Различие формулировок не превращено в наблюдённую смену темпа роста. Сверить кривые роста, состав выборок и авторское пояснение.
 
-[2015:PDF42](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-42) [2019:PDF48](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-48) [2024:PDF63](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-63)
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p42](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-42) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p48](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-48) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p63](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-63)
 
 ### Неоднозначный субъект 75% созревающих в 8 лет
 
 Группа/пол последнего предложения не выбраны догадкой. Нужны таблицы половозрелости по полу, возрасту и МЭГ.
 
-[2023:PDF65](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-65) [2023:PDF66](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-66) [2024:PDF64](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-64)
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p65](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-65) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p66](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-66) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p64](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-64)
 
 ### Исторический максимум захода 9,4 и 7,6 млн
 
 Вероятно различается охват, но период для 9,4 не раскрыт; оба сообщения сохранены. Установить временной/речной охват исторических экстремумов; не подставлять 9,4 в 2003.
 
-[2015:PDF42](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-42) [2015:PDF43](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-43) [2019:PDF49](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-49) [2024:PDF63](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-63)
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p42](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-42) [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p43](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-43) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p49](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-49) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p63](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-63)
 
 [Все ограничения и границы чтения](../docs/OMUL_REVIEW.md).
 
@@ -282,7 +282,7 @@ PDF165: 41,6 мкг/л → 32,9 мг/л названо снижением; Та�
 
 Перестановка присутствует на оригинальном рисунке, не объясняется одной ошибкой извлечения. Оба сообщения сохранены; новый временной интервал не создан. Запросить редакционное пояснение к подписи и исходный массив графика.
 
-[2023:PDF64](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-64) [2023:PDF65](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-65).
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p64](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-64) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p65](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-65).
 
 ## Голомянки: аквариумная адаптация и кислородная гипотеза
 
@@ -290,25 +290,25 @@ PDF165: 41,6 мкг/л → 32,9 мг/л названо снижением; Та�
 
 Содержательное расхождение сохранено; без вида, режима, срока и критерия успеха не установлено, противоречат ли одинаковые опыты. Нужны первичные протоколы, виды/особи, даты, длительность, выживаемость и критерии адаптации.
 
-[2021:PDF302](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-302) [2022:PDF296](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-296)
+[drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p302](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-302) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p296](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-296)
 
 ### Неустановленный вид голомянки в транскриптомном анализе
 
 Нельзя автоматически приписать транскриптомную опору одному либо обоим названным в другом блоке видам. Получить идентификатор образца/библиотеки, вид, ткань, стадию развития и первичную публикацию.
 
-[2022:PDF296](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-296)
+[drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p296](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-296)
 
 ### Кислородно-гемоглобиновая гипотеза и отсутствующий в докладе прямой тест
 
 Причинная цепочка остаётся гипотезой; нехватка сведений в докладе не доказывает отсутствие эксперимента в первичных работах. Сверить давление/температуру/O2, план/повторы, функциональные измерения гемоглобина и вмешательства по первичным методам.
 
-[2022:PDF296](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-296)
+[drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p296](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-296)
 
 ### Разные наборы митогеномов, видов филогении и 36 особей
 
 Наборы не перечислены; их перекрытие неизвестно. Не исправлено 6 на 7,36 не присвоено физиологическому опыту. Получить список таксонов/образцов, матрицу филогении и номера NGS-библиотек.
 
-[2022:PDF296](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-296)
+[drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p296](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-296)
 
 [Источниковый разбор](../docs/GOLOMYANKA_REVIEW.md).
 
@@ -733,3 +733,14 @@ PDF187 доклада 2021 и таблица 1.3.1.2.1 на PDF198 доклад�
 - **Хилок 2019:1,3 названо ниже 1,1** Нужно редакционное уточнение сравнительного слова либо первичных чисел. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p168](sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-168)
 
 Прежние вопросы первичных снеговых проб, климатической базы и радиационных методик дополнены доказательствами,но не объявлены разрешёнными.
+
+<a id="sprint13"></a>
+## Спринт13: новые локализованные расхождения
+
+- **Площади оползней2023–2024 и опубликованный прирост0,0139** Нужны полигоны обоих участков, метод вычисления площади и состав агрегата прироста. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p129](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-129) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p130](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-130) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p117](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-117) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p117](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-117) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p117](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-117)
+
+- **Сульфаты истока Ангары2016:6,5–7,9 при среднем8,2** Нужны исходные анализы и редакционное уточнение таблицы1.1.1.2.3. [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p17](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-17)
+
+- **Общий пассажирский итог2014 в докладе2015:141,** Нужна исходная статистическая таблица для общего итога; не восстанавливать дробную часть по сумме других строк. [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p233](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-233)
+
+Нумерация1.2.3 в оглавлении и тексте2023 повторяется для земли и растительности; уникальные записи каталога сохраняют обе страницы, предполагаемая1.2.4 не подставлена.

@@ -100,4 +100,10 @@
 
 [Новые конспекты, данные и ограничения спринта12](../../docs/SPRINT_12_GROUNDWATER_RADIATION_RESEARCH.md).
 
+## Отсутствие катастрофы и наличие локального риска
+
+Отсутствие катастрофических последствий ЭГП в выводах 2023 и 2024 не означает отсутствия локальных угроз. Одновременно описаны активные оползни Ольхона, подтопление жилой застройки и локально высокая овражная эрозия. В 2024 Хонхолой имеет опубликованный средний прирост 24 м, а отдельные отвершки 22 и 83 м; габион защищает лишь привершинную часть одного оврага. Эти сообщения не являются измерением общего экологического состояния Байкала или эффективности всей природоохранной политики. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p133](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-133) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p119](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-119) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p119](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-119) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p120](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-120)
+
+[Результаты, исходные ячейки и ограничения](../../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
+
 <!-- HUMAN NOTES -->

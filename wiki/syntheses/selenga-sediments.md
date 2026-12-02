@@ -42,4 +42,14 @@
 
 [Сеть мониторинга донных отложений всего озера](bottom-sediment-monitoring.md) рассматривает остальные полигоны, литотипы и различие концентраций/расчётной площади. [Конспект обзора 2025](../notes/official-b4e3fcfe0e41e26ea03b/bottom-sediment-monitoring.md) сохраняет все таблицы и подписи; сравнение по годам требует методик и исходных профилей, а не пересчёта диапазонов в тренд.
 
+## Авандельта2019: полный табличный слой и разные среды
+
+Полная сверка таблиц 1.1.1.3.3/4 сохраняет 35 опубликованных ячеек авандельты 2019, включая два прочерка. Грунтовая вода выражена вмг/дм³, донные отложения — в процентах илимг/кг; доля ТГУ+ЛГК в органическом веществе — отдельный показатель. Двенадцать проб и глубины 23–58 м не распределены в формулировке по средам, поэтому число не удваивается. Материал выбранного полигона не подтверждает полноту всего раздела донных отложений. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p31](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-31) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p32](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-32) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p32](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-32)
+
+## Проверенные конспекты спринта13
+
+- [2019: съёмка авандельты Селенги и разделение двух сред](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/selenga-sediments.md)
+
+[Результаты, исходные ячейки и ограничения](../../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
+
 <!-- HUMAN NOTES -->

@@ -736,6 +736,7 @@
 [official-b4e3fcfe0e41e26ea03b:p168](sources/official-b4e3fcfe0e41e26ea03b.md#page-168) · доклад 2025.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p250](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-250) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p251](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-251) · доклад 2023.
+[drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p233](sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-233) · доклад 2015.
 
 <a id="visits"></a>
 ### Посещение и инфраструктура
@@ -755,6 +756,8 @@
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p236](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-236) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p237](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-237) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p238](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-238) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p130](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-130) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p117](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-117) · доклад 2024.
 
 <a id="sewage"></a>
 ### Коммунальная очистка
@@ -929,6 +932,13 @@
 [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p106](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-106) · доклад 2021.
 [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p107](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-107) · доклад 2021.
 [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p102](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-102) · доклад 2022.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p128](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-128) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p116](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-116) · доклад 2024.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p129](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-129) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p130](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-130) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p117](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-117) · доклад 2024.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p131](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-131) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p118](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-118) · доклад 2024.
 
 <a id="interpretation"></a>
 ### Сопоставимость и общая картина
@@ -1039,6 +1049,9 @@
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p245](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-245) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p246](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-246) · доклад 2023.
 [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p101](sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-101) · доклад 2022.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p133](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-133) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p119](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-119) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p120](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-120) · доклад 2024.
 
 
 <a id="climate"></a>
@@ -1194,6 +1207,12 @@
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p196](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-196) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p197](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-197) · доклад 2023.
 [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p198](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-198) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p274](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-274) · доклад 2023.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p275](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-275) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p234](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-234) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p236](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-236) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p235](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-235) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p14](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-14) · доклад 2024.
 
 - [Водный баланс: компоненты и полезный приток](syntheses/baikal-water-balance.md)
 
@@ -1284,6 +1303,7 @@
 [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p298](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-298) · доклад 2021.
 [official-b4e3fcfe0e41e26ea03b:p159](sources/official-b4e3fcfe0e41e26ea03b.md#page-159) · доклад 2025.
 [official-b4e3fcfe0e41e26ea03b:p160](sources/official-b4e3fcfe0e41e26ea03b.md#page-160) · доклад 2025.
+[drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p17](sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-17) · доклад 2016.
 
 
 <a id="anthropogenic-pressure"></a>
@@ -1534,6 +1554,9 @@
 [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p150](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-150) · доклад 2024.
 [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p288](sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-288) · доклад 2021.
 [official-b4e3fcfe0e41e26ea03b:p35](sources/official-b4e3fcfe0e41e26ea03b.md#page-35) · доклад 2025.
+[drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p128](sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-128) · доклад 2023.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p117](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-117) · доклад 2024.
+[drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p118](sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-118) · доклад 2024.
 
 ## Ограничения
 
@@ -1559,6 +1582,9 @@
 
 - [Спринт 12: подземные воды, радиация и климатические базы](../docs/SPRINT_12_GROUNDWATER_RADIATION_RESEARCH.md).
 - [Актуальное покрытие:23 complete;107 partial;240 indexed_only;43 not_applicable](../datasets/sprint12_coverage_matrix.csv).
+
+- [Спринт13: проверка корпуса и новые источниковые результаты](../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
+- [Единое содержание11 документов](../datasets/document_contents.json) · [Покрытие744 пунктов](../datasets/sprint13_section_coverage.csv) · [Очередь127 конспектов](../datasets/sprint13_review_queue.csv).
 <!-- CURATED LINKS END -->
 
 <!-- HUMAN NOTES -->

@@ -54,6 +54,8 @@
 - [2023: Экологические правонарушения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-violations.md) — доклад 2023.
 - [2023: Социальное положение населения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/social-context.md) — доклад 2023.
 - [2023: Общая оценка антропогенного воздействия](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md) — доклад 2023.
+- [2023: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/exogenous-processes-2023.md) — доклад 2023.
+- [2024: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/exogenous-processes-2024.md) — доклад 2024.
 
 ## БЭЗ
 
@@ -343,6 +345,8 @@
 - [2024: Экологическая экспертиза](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-review.md) — доклад 2024.
 - [2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) — доклад 2023.
 - [2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) — доклад 2024.
+- [2023: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/exogenous-processes-2023.md) — доклад 2023.
+- [2024: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/exogenous-processes-2024.md) — доклад 2024.
 
 ## Иркутская область целиком
 
@@ -533,6 +537,11 @@
 
 - [2021: температура, минерализация и главные ионы истока Ангары](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/angara-geochemistry.md) — доклад 2021.
 
+## Ольхон
+
+- [2023: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/exogenous-processes-2023.md) — доклад 2023.
+- [2024: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/exogenous-processes-2024.md) — доклад 2024.
+
 ## Петровск-Забайкальский
 
 - [Воздух БЭЗ: станции, эпизоды загрязнения и выбросы](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/air-buffer-zone.md) — доклад 2024.
@@ -628,6 +637,8 @@
 - [2024: Экологическая экспертиза](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/environmental-review.md) — доклад 2024.
 - [2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) — доклад 2023.
 - [2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) — доклад 2024.
+- [2023: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/exogenous-processes-2023.md) — доклад 2023.
+- [2024: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/exogenous-processes-2024.md) — доклад 2024.
 
 ## Россия
 

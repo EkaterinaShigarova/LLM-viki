@@ -94,6 +94,16 @@ def build(root=ROOT):
     from .wiki import write_page
     cfg=read_json(root/'config/sources.json')['sources'];entries=notes(root)
     inventory=read_json(root/'datasets/corpus_inventory.json',{'documents':[],'sections':[]})
+    contents=read_json(root/'datasets/document_contents.json',{'sections':[]})
+    if contents['sections']:
+        # The visual contents registry supersedes machine-detected navigation.
+        # It confirms printed entries, not complete reading or unverified ends.
+        inventory=dict(inventory,sections=[dict(source_id=r['source_id'],
+            section=r.get('body_section_number') or r['section_number_original'],
+            title=r['title'],start_page=r['start_pdf_page'],
+            candidate_end_page=r['candidate_end_pdf_page'])
+            for r in contents['sections'] if r['scope']=='scientific_section'
+            and r.get('start_pdf_page') and r.get('section_number_original')])
     w=root/'wiki';rows=[]
     cov=['# Покрытие исходного корпуса','',
          'Техническое извлечение, конспектирование, тематический синтез и экспертная проверка — разные стадии. '
@@ -108,8 +118,14 @@ def build(root=ROOT):
                f"[Страницы и оригинал](../../sources/{s['id']}.md)",'',
                'Конспекты ниже охватывают выбранные подразделы; остальные страницы ещё требуют содержательного чтения.','']
         for n in group:lines += [f"- [{n['title']}]({Path(n['path']).name}) — физические PDF-страницы {', '.join(map(str,n['pages']))}."]
-        lines += ['', '## Обнаруженные заголовки и открытые пробелы','',
-                  'Это машинно найденные заголовки, не гарантированное оглавление. Границы и полноту нужно проверить по документу.','']
+        if contents['sections']:
+            lines += ['', '## Содержание и исследованные границы','',
+                      'Основа навигации — визуально сверенное печатное оглавление и явно зарегистрированные подпункты. '
+                      'Непроверенные окончания остаются кандидатами, а наличие пункта не означает его чтения. '
+                      '[Полный каталог с приложениями и служебными материалами](../../../datasets/document_contents.json).','']
+        else:
+            lines += ['', '## Обнаруженные заголовки и открытые пробелы','',
+                      'Это машинно найденные заголовки, не гарантированное оглавление. Границы и полноту нужно проверить по документу.','']
         reviewed={(r['number'],r['start_page']):n for n in group if (r:=n.get('reviewed_section'))}
         ss=sorted([x for x in inventory['sections'] if x['source_id']==s['id']
                    and not DATE_AS_HEADING.fullmatch(x['section'])
@@ -124,14 +140,15 @@ def build(root=ROOT):
                            'title':note['section'],'start_page':start})
         ss.sort(key=lambda x:x['start_page'])
         for i,sec in enumerate(ss):
-            end=max(sec['start_page'],ss[i+1]['start_page']-1) if i+1<len(ss) else s['pages']
+            end=sec.get('candidate_end_page') or (max(sec['start_page'],ss[i+1]['start_page']-1) if i+1<len(ss) else s['pages'])
             ranges=s.get('wiki_page_ranges')
             in_scope=not ranges or any(a<=sec['start_page']<=b for a,b in ranges)
             stop=s.get('wiki_stop_before',{}).get(str(sec['start_page']))
             if stop and sec['title'].startswith(stop):in_scope=False
             scope='outside_configured_baikal_scope' if not in_scope else ('configured_baikal_range' if ranges else 'document_scope_unreviewed')
             exact=reviewed.get((sec['section'],sec['start_page'])) if in_scope else None
-            linked=[n for n in group if in_scope and 'reviewed_section' not in n
+            linked=[n for n in group if in_scope and ('reviewed_section' not in n
+                    or n['reviewed_section']['number'].startswith(sec['section']+'.'))
                     and sec['section'] not in n.get('excluded_sections', [])
                     and any(sec['start_page']<=p<=end for p in n['pages'])]
             articles=sorted({a for n in linked for a in n['articles']})
@@ -163,8 +180,8 @@ def build(root=ROOT):
     writer=csv.DictWriter(output,fieldnames=fields,lineterminator='\n');writer.writeheader();writer.writerows(rows)
     atomic_text(root/'datasets/coverage_matrix.csv',output.getvalue())
     cov+=['','[Машиночитаемая матрица](../datasets/coverage_matrix.csv) различает проверенные границы и предполагаемые диапазоны разделов; '
-          'пересечение страниц с конспектом — навигационный сигнал, не подтверждение полноты. '
-          'Некоторые заголовки не распознаются; за пределами известных диапазонов также остаются пробелы.','',
+          'пересечение страниц с конспектом — навигационный сигнал, не подтверждение полноты. '+
+          ('Печатные оглавления бывают сокращёнными; глубокие подпункты и непроверенные окончания остаются явными пробелами.' if contents['sections'] else 'Некоторые заголовки не распознаются; за пределами известных диапазонов также остаются пробелы.'),'',
           'Столбец технического извлечения показывает историческое состояние реестра. Локальный кэш может содержать меньше страниц.','',
           '[Нерешённые вопросы](questions.md) · [Приоритеты](../docs/REMAINING.md) · [История покрытия](../PROGRESS.md)']
     write_page(w/'coverage.md','\n'.join(cov)+'\n')

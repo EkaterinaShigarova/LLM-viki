@@ -139,4 +139,14 @@
 
 [Конспект 2023](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) · [Конспект 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) · [Опубликованные значения](../../datasets/sprint07_water_resources_monitoring.csv) · [Гидрохимический учёт](water-quality-evidence.md).
 
+## Закрыта граница гидрологического конспекта2024
+
+Полный гидрологический подраздел 2024 заканчивается тремя выводами наPDF14, перед 1.1.1.2. Доклад оценивает условия полезного притока как благоприятные, относит среднегодовой уровень к средней водности и сообщает о недостижении предельных значений по постановлению№234. Это авторская оценка периода. Она не доказывает эффективности всех режимов регулирования и не заменяет проверку применимости правовых режимов; числовые расхождения ретроспективной таблицы сохранены. [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p14](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-14)
+
+## Проверенные конспекты спринта13
+
+- [2024: уровень, водный баланс и весенние ледовые явления](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/hydrology.md)
+
+[Результаты, исходные ячейки и ограничения](../../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
+
 <!-- HUMAN NOTES -->

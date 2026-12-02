@@ -50,4 +50,14 @@
 
 [Сводный разбор главы](anthropogenic-pressure-baikal.md).
 
+## Иркутский фрагмент2015: дополнительные видовые тройки
+
+Для кабарги наPDF205 доклада 2015 приведены численность 14521, лимит 511 и добыча 398 особей; для косули 34120/1877/1275; для лося 9565/259/94. Численность относится к 2015, лимит и добыча — сезону 2014–2015, а лосиная оценка названа послепромысловой. Кормообеспеченность копытных и зайцев оценена высокой в бесснежный период, в отличие от неудовлетворительной для типично таёжных видов. Эти сезонные и видовые сообщения не объединены в универсальный показатель благополучия фауны. [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p205](../sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-205) [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p205](../sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-205) [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p205](../sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-205)
+
+## Проверенные конспекты спринта13
+
+- [2015: иркутский подраздел об условиях обитания и охотничьих ресурсах](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/hunting-resources.md)
+
+[Результаты, исходные ячейки и ограничения](../../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
+
 <!-- HUMAN NOTES -->

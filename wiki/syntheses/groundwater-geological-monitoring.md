@@ -48,4 +48,23 @@
 
 [Новые конспекты, данные и ограничения спринта12](../../docs/SPRINT_12_GROUNDWATER_RADIATION_RESEARCH.md).
 
+## Опасные экзогенные процессы и изменение сети
+
+Сеть ЭГП БПТ содержит 35 пунктов в докладе 2023 и 39 в 2024; автоматизированных —20 и 24. Ещё шесть пунктов, созданных в 2024, введены с 01.01.2025. Эти количества характеризуют наблюдательную инфраструктуру. Дежурные, детальные и автоматизированные программы различаются: от фотодокументации и морфометрии до фотограмметрии, температур, уровней и наклонов. Наличие сети не устанавливает число проб и не доказывает уменьшения опасности. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p128](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-128) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p116](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-116) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p116](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-116)
+
+## Ольхон: проверка двух опубликованных площадей
+
+Харанцинский участок: 0,01715 км² в 2023 и 0,05044 в 2024; Сарайский: 0,00568 и 0,007864 км². Собственная сумма двух участков возрастает с 0,02283 до 0,058304 км², разность 0,035474 км². Доклад 2024 отдельно сообщает прирост 0,0139 км². Не установлены границы этого агрегата и постоянство полигонов; арифметика не исправляет источник. Сопоставление двух годовых сводок остаётся частичным, не оценкой многолетнего тренда. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p129](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-129) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p130](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-130) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p117](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-117) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p117](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-117) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p117](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-117)
+
+## Подтопление: связь с водоотведением и локальная география
+
+Для Жилкино в 2023 опубликованы глубины грунтовых вод 0,55–1,3 м и площадь подтопления 0,1329 км²; в 2024 —0,3–1,0 м при той же площади. Это диапазоны глубин и площадь проявления, а не химические показатели. Доклады связывают процессы с осадками, слабопроницаемыми грунтами и неупорядоченным водоотведением. Топкинский 2023, Кировский 2024 и Иркутск-2 2024 — разные участки; их площади нельзя соединять как ряд одного объекта. Доля природного и техногенного вклада количественно не установлена. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p131](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-131) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p118](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-118) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p118](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-118) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p118](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-118)
+
+## Проверенные конспекты спринта13
+
+- [2023: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/exogenous-processes-2023.md)
+- [2024: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/exogenous-processes-2024.md)
+
+[Результаты, исходные ячейки и ограничения](../../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
+
 <!-- HUMAN NOTES -->

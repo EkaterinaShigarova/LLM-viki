@@ -161,6 +161,7 @@
 - [2023: Экологический надзор](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-supervision.md) — доклад 2023.
 - [2023: Программы и мероприятия по охране Байкала](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-measures.md) — доклад 2023.
 - [2023: Контрольные створы Хилка и Модонкуля и стоки при реконструкции в Улан-Удэ](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/outcomes-baselines.md) — доклад 2023.
+- [2023: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/exogenous-processes-2023.md) — доклад 2023.
 
 ## 2024
 
@@ -194,6 +195,7 @@
 - [2024: Осадки, снежный покров и химия снега в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/precipitation-snow-2024.md) — доклад 2024.
 - [2024: Климатические условия и опасные явления БПТ в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/climate-2024.md) — доклад 2024.
 - [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
+- [2024: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/exogenous-processes-2024.md) — доклад 2024.
 
 ## 2025
 

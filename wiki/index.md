@@ -131,6 +131,9 @@
 
 - [Спринт 12: подземные воды, радиация и климатические базы](../docs/SPRINT_12_GROUNDWATER_RADIATION_RESEARCH.md).
 - [Актуальное покрытие:23 complete;107 partial;240 indexed_only;43 not_applicable](../datasets/sprint12_coverage_matrix.csv).
+
+- [Спринт13: проверка корпуса и новые источниковые результаты](../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
+- [Единое содержание11 документов](../datasets/document_contents.json) · [Покрытие744 пунктов](../datasets/sprint13_section_coverage.csv) · [Очередь127 конспектов](../datasets/sprint13_review_queue.csv).
 <!-- CURATED LINKS END -->
 
 <!-- HUMAN NOTES -->
