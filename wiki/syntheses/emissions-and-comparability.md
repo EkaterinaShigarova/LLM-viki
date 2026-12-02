@@ -97,4 +97,10 @@
 
 [Таблицы и метод расчёта](../../docs/SPRINT_05_SCIENTIFIC_VERIFICATION.md#sprint05-statistics) · [График ряда](../../docs/figures/sprint05/thermal-2015-2024.png) · [Концентрации воздуха](air-pollution.md).
 
+## Сеть БЭЗ: сравнение описаний, а не дат открытия постов
+
+Доклады 2018, 2019 и 2020 называют семь АСК-А БЭЗ: шесть суммарно в трёх пунктах Бурятии и одну в Петровске-Забайкальском. Доклад 2023 называет восемь: семь в Бурятии с включением Брянска и одну в Петровске. Это подтверждает изменение опубликованного описания сети, но не устанавливает дату открытия станции или неизменность старых приборов. Городские коэффициенты нельзя интерпретировать как ряд постоянной сети; они также не являются массами выбросов или вкладом предприятия. [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p145](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-145) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p154](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-154) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p160](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-160) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p168](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-168)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/air-buffer-zone.md) · [Источниковые таблицы и ограничения](../../datasets/sprint20_source_extracts.json) · [Расчёты](../../datasets/sprint20_recalculations.csv).
+
 <!-- HUMAN NOTES -->

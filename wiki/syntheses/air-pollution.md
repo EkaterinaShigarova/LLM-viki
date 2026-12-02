@@ -151,4 +151,10 @@
 
 [Подробный конспект](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/air-buffer-influence-zones.md) · [Источниковые таблицы и ограничения](../../datasets/sprint18_source_extracts.json) · [Расчёты](../../datasets/sprint18_recalculations.csv).
 
+## Пять публикаций озона: одинаковый город не означает одинаковый норматив
+
+Годовые коэффициенты озона Байкальска 2018/2019/2020/2023/2024 составляют 2,0/1,8/1,4/1,6/1,8. В 2020 явно указан знаменатель ПДКс.с., в 2023–2024 — ПДКс.г.; ранние сообщения не задают численного норматива. Поэтому эта последовательность не является однородным рядом абсолютных концентраций и не даёт процента изменения за весь период. Одинаковая аббревиатура нормы в двух поздних годах также не устанавливает тождество редакции, постов и полноты календаря. Матрица сохраняет разные статистики и альтернативы H₂S/PM10 без выбора удобной версии. [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p144](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-144) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p153](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-153) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p159](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-159) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p167](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-167) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p140](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-140)
+
+[Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/air-monitoring.md) · [Источниковые таблицы и ограничения](../../datasets/sprint20_source_extracts.json) · [Расчёты](../../datasets/sprint20_recalculations.csv).
+
 <!-- HUMAN NOTES -->

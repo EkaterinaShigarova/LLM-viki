@@ -42,4 +42,10 @@
 
 Рисунки 2019 показывают 90% сплошных/10% выборочных рубок для 2018 и 2019, но доли ухода 2019 **57%/33%/12%** суммируются до 102%. В тексте мониторинга Бурятии единица **тыс. га** даёт площадь больше лесного фонда. Обе несогласованности оставлены открытыми; выполненные дороги, полосы, патрулирование и выжига ние не являются доказанной оценкой предотвращённых пожаров. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p142](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-142) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p144](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-144) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p149](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-149)
 
+## 2018–2019: число событий и площадь меняются в разном масштабе
+
+В версии доклада 2019 число зарегистрированных пожаров БПТ выросло с 589 до 889, отношение 1,50934; площадь, пройденная огнём, — с 28,38 до 311,23 тыс. га, отношение 10,96653. Отношение площади к числу зарегистрированных событий выросло примерно в 7,26579 раза. Это отношение сводных величин, не медианная площадь отдельного пожара и не площадь погибших насаждений. В 2019 Бурятия даёт около 54,218% числа событий, но 33,339% площади; Иркутская часть — около 29,134% числа и 54,066% площади. Региональная структура двух показателей различна. Данные 2018 уточнены в докладе 2019; полнота обнаружения и постоянство границ независимо не установлены, причинная атрибуция отсутствует. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p141](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-141) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p146](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-146) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p147](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-147) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p148](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-148)
+
+[Подробный конспект](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/forest-resources-fires.md) · [Источниковые таблицы и ограничения](../../datasets/sprint20_source_extracts.json) · [Расчёты](../../datasets/sprint20_recalculations.csv).
+
 <!-- HUMAN NOTES -->

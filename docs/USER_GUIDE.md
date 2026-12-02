@@ -270,3 +270,7 @@ Query ищет в сохранённой Wiki и не выдаёт новый н
 ## Проверка и защита корпуса,спринт19
 
 [Инструкция экспорта/восстановления](CORPUS_BACKUP_RESTORE.md) отделяет локальную копию от подтверждённой внешней. [Сентябрьский график](figures/sprint19/malo-september-publication-contrasts.svg) сравнивает опубликованные агрегаты,не независимые пробы. [Очередь38](../datasets/sprint19_review_queue.csv) сохраняет ещё непроверенные материалы;кандидатный состав остаётся в sprint15_release_scope.csv. [Отчёт](SPRINT_19_CORPUS_BACKUP_AND_VERIFICATION.md).
+
+## Проверенные сопоставления спринта20
+
+[Атмосфернаяматрица](../datasets/sprint20_air_comparability.csv) различаетгодовые/месячные/суточные/разовыепоказатели иПДК. [График](figures/sprint20/publication-sensitivity.svg) показывает разные масштабы пожарных показателей и чувствительность разности угодий к муниципальному составу. Это арифметика публикаций,не независимыеизмерения/тренд. [Очередь26](../datasets/sprint20_review_queue.csv),[отчёт](SPRINT_20_ATMOSPHERIC_LAND_AND_FOREST_VERIFICATION.md). [Экспорткопии](CORPUS_BACKUP_RESTORE.md) всё ещё требует фактического сохранения внеCloud.

@@ -145,4 +145,10 @@
 
 [Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/hydrobiology-conclusions.md) · [Источниковые таблицы и ограничения](../../datasets/sprint19_source_extracts.json) · [Расчёты](../../datasets/sprint19_recalculations.csv).
 
+## Новые проверки атмосферы и землепользования: предел общего вывода
+
+Проверка атмосферных, земельных и лесных материалов показывает три разных основания изменчивости опубликованных показателей: нормативный знаменатель, состав наблюдательной сети и муниципальный перечень. Озон Байкальска нельзя свести к одному ряду кратностей при смене ПДКс.с. на ПДКс.г.; разность угодий 2015–2019 меняет знак в диагностике состава перечня; рост площади пожаров значительно превышает рост их числа в своде 2019. Эти результаты требуют раздельной интерпретации и не образуют единого индекса ухудшения или улучшения всей экосистемы. Земельный учёт не измеряет загрязнение почв, площадь огня не равна гибели леса, а выпуск рыб не доказывает пополнение взрослой популяции. [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p159](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-159) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p167](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-167) [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p138](../sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-138) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p139](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-139) [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p148](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-148) [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p222](../sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-222)
+
+[Подробный конспект](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/land-categories-agricultural.md) · [Источниковые таблицы и ограничения](../../datasets/sprint20_source_extracts.json) · [Расчёты](../../datasets/sprint20_recalculations.csv).
+
 <!-- HUMAN NOTES -->

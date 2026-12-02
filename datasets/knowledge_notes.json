@@ -4664,6 +4664,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Искусственное воспроизводство от середины220 до заголовка контроля222; уловы/рис.1.4.6.1 сверху220 исключены. Полный локальный блок,partial относительно1.4.6.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Искусственное воспроизводство от середины220 до заголовка контроля222; уловы/рис.1.4.6.1 сверху220 исключены. Полный локальный блок,partial относительно1.4.6.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
       ]
     },
     {
@@ -5324,7 +5339,7 @@
     },
     {
       "path": "notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/forest-resources-fires.md",
-      "sha256": "7b0b4728ea63404967b72b0d39af00259d873869278fab906022bba4f6e934ed",
+      "sha256": "ed1938af47aa5d92a85e0a1d3b8f2ea83f5ebb405e287e6cd7f5c45b829d5deb",
       "title": "2019: лесаБПТ — ресурсы, рубки, пожары и воспроизводство",
       "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
       "source_sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
@@ -5419,6 +5434,41 @@
         "Лесопользование",
         "Противопожарные меры",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "complete",
+        "at": "2026-12-03",
+        "reason": "Весь1.2.4 от заголовка141 до последнего вывода150; все четыре таблицы и рисунка,повёрнутая144; следующий заголовок151 проверен отдельно.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "complete",
+          "reason": "Весь1.2.4 от заголовка141 до последнего вывода150; все четыре таблицы и рисунка,повёрнутая144; следующий заголовок151 проверен отдельно.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
+      ],
+      "reviewed_section": {
+        "number": "1.2.4",
+        "start_page": 141,
+        "end_page": 150,
+        "start_marker": "1.2.4. Леса",
+        "end_marker": "28,38 тыс. га).",
+        "reviewed_at": "2026-12-03",
+        "scope": "Весь1.2.4 от заголовка141 до последнего вывода150; все четыре таблицы и рисунка,повёрнутая144; следующий заголовок151 проверен отдельно."
+      },
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/forest-resources-fires.md",
+            "sha256": "7b0b4728ea63404967b72b0d39af00259d873869278fab906022bba4f6e934ed",
+            "path": "data/wiki_updates/versions/7b0b4728ea63404967b72b0d39af00259d873869278fab906022bba4f6e934ed.md"
+          },
+          "reason": "Число пожаров и площадь: отдельная арифметика свода2019"
+        }
       ]
     },
     {
@@ -5493,11 +5543,35 @@
         "Земельный учёт",
         "Антропогенное использование",
         "Ограничения территориального охвата"
-      ]
+      ],
+      "scope_review_decision": {
+        "status": "complete",
+        "at": "2026-12-03",
+        "reason": "Весь1.2.3:текст134–136,таблицы137–138,четыре рисунка139; сноска о районах целиком прочитана. Следующий заголовок140 проверен отдельно.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "complete",
+          "reason": "Весь1.2.3:текст134–136,таблицы137–138,четыре рисунка139; сноска о районах целиком прочитана. Следующий заголовок140 проверен отдельно.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
+      ],
+      "reviewed_section": {
+        "number": "1.2.3",
+        "start_page": 134,
+        "end_page": 139,
+        "start_marker": "1.2.3. Земли",
+        "end_marker": "состоянию на 01.01.2016 г.",
+        "reviewed_at": "2026-12-03",
+        "scope": "Весь1.2.3:текст134–136,таблицы137–138,четыре рисунка139; сноска о районах целиком прочитана. Следующий заголовок140 проверен отдельно."
+      }
     },
     {
       "path": "notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/land-categories-agricultural.md",
-      "sha256": "d2d225089c9f914f0f776244b08a0a9e952c453edee30d86f963d1bf05fb49fe",
+      "sha256": "986f3c28004be01b371a76f431246db94713d8f67b2895b4d413d18533bac6b1",
       "title": "2019: земельный учёт муниципалитетов — формы22-1/22-2 и границы",
       "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
       "source_sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
@@ -5568,6 +5642,41 @@
         "Земельный учёт",
         "Административные границы",
         "Ограничения экологической интерпретации"
+      ],
+      "scope_review_decision": {
+        "status": "complete",
+        "at": "2026-12-03",
+        "reason": "Весь1.2.3:методы135,текст135–137,таблицы138–139,четыре рисунка140. Следующий лесной заголовок141.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "complete",
+          "reason": "Весь1.2.3:методы135,текст135–137,таблицы138–139,четыре рисунка140. Следующий лесной заголовок141.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
+      ],
+      "reviewed_section": {
+        "number": "1.2.3",
+        "start_page": 135,
+        "end_page": 140,
+        "start_marker": "1.2.3. Земли",
+        "end_marker": "Рис. 1.2.3.4.",
+        "reviewed_at": "2026-12-03",
+        "scope": "Весь1.2.3:методы135,текст135–137,таблицы138–139,четыре рисунка140. Следующий лесной заголовок141."
+      },
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/land-categories-agricultural.md",
+            "sha256": "d2d225089c9f914f0f776244b08a0a9e952c453edee30d86f963d1bf05fb49fe",
+            "path": "data/wiki_updates/versions/d2d225089c9f914f0f776244b08a0a9e952c453edee30d86f963d1bf05fb49fe.md"
+          },
+          "reason": "Чувствительность сравнения угодий к муниципальному составу"
+        }
       ]
     },
     {
@@ -7718,6 +7827,21 @@
         "атмосферный мониторинг",
         "нормативы",
         "методы наблюдений"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Вводная и весь ЦЭЗ144 до заголовка БЭЗ145; не весь1.2.6.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Вводная и весь ЦЭЗ144 до заголовка БЭЗ145; не весь1.2.6.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
       ]
     },
     {
@@ -7762,6 +7886,21 @@
         "атмосферный мониторинг",
         "нормативы",
         "методы наблюдений"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "БЭЗ от заголовка145 до конца145; не ЦЭЗ сверху145,не ЭЗАВ146.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "БЭЗ от заголовка145 до конца145; не ЦЭЗ сверху145,не ЭЗАВ146.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
       ]
     },
     {
@@ -7812,6 +7951,21 @@
         "атмосферный мониторинг",
         "нормативы",
         "методы наблюдений"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "ЭЗАВ146–147 и все три вывода147; следующий заголовок148 проверен отдельно. Не весь1.2.6.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "ЭЗАВ146–147 и все три вывода147; следующий заголовок148 проверен отдельно. Не весь1.2.6.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
       ]
     },
     {
@@ -7917,7 +8071,31 @@
       ],
       "excluded_sections": [
         "1.2.7"
-      ]
+      ],
+      "scope_review_decision": {
+        "status": "complete",
+        "at": "2026-12-03",
+        "reason": "Весь1.2.6 от заголовка159 до следующего1.2.7 посередине163; все три вывода163 включены,осадки исключены.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "complete",
+          "reason": "Весь1.2.6 от заголовка159 до следующего1.2.7 посередине163; все три вывода163 включены,осадки исключены.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
+      ],
+      "reviewed_section": {
+        "number": "1.2.6",
+        "start_page": 159,
+        "end_page": 163,
+        "start_marker": "1.2.6. Атмосферный воздух",
+        "end_marker": "низился с «очень высокого» до «высокого».",
+        "reviewed_at": "2026-12-03",
+        "scope": "Весь1.2.6 от заголовка159 до следующего1.2.7 посередине163; все три вывода163 включены,осадки исключены."
+      }
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/air-central-zone.md",
@@ -7985,6 +8163,21 @@
         "Атмосферный воздух",
         "Сопоставимость наблюдений",
         "Нормативы и неопределённость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Вводная и ЦЭЗ167–168 до БЭЗ в правой колонке168; соседний буферный материал исключён.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Вводная и ЦЭЗ167–168 до БЭЗ в правой колонке168; соседний буферный материал исключён.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
       ]
     },
     {
@@ -8080,6 +8273,21 @@
         "Атмосферный воздух",
         "Сопоставимость наблюдений",
         "Нормативы и неопределённость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "БЭЗ с правой колонки168,весь перечень169–170,все четыре городские таблицы170–172; не ЦЭЗ слева168.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "БЭЗ с правой колонки168,весь перечень169–170,все четыре городские таблицы170–172; не ЦЭЗ слева168.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
       ]
     },
     {
@@ -8165,6 +8373,21 @@
         "Атмосферный воздух",
         "Сопоставимость наблюдений",
         "Нормативы и неопределённость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "ЭЗАВ173–175 до Выводов175; обе колонки174,специфические вещества и продолжения прочитаны.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "ЭЗАВ173–175 до Выводов175; обе колонки174,специфические вещества и продолжения прочитаны.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
       ]
     },
     {
@@ -8255,6 +8478,21 @@
         "Атмосферный воздух",
         "Сопоставимость наблюдений",
         "Нормативы и неопределённость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Все шесть выводов175–176 до1.2.7; верх175 относится ЭЗАВ и не считается новым независимым итогом.",
+        "audit": "datasets/sprint20_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Все шесть выводов175–176 до1.2.7; верх175 относится ЭЗАВ и не считается новым независимым итогом.",
+          "audit": "datasets/sprint20_note_audit.json"
+        }
       ]
     },
     {
