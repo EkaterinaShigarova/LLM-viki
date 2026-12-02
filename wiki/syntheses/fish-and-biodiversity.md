@@ -56,4 +56,10 @@
 
 [Сводный разбор главы](anthropogenic-pressure-baikal.md).
 
+## Три оценки биомассы2024 относятся к разным методам
+
+Для общего запаса омуля2024 опубликованы прогноз8,1 тыс.т, гидроакустическая оценка8,6 и модельная8,0. Разность гидроакустики и модели0,6 тыс.т относится к одному году и разным методам, а не к годовому приросту. Промысловый запас5,80 тыс.т в рыбохозяйственном разделе — другая совокупность; его нельзя усреднять с общей биомассой или считать разность экологической потерей. Исходная численность35,6 млн привязана к2020 в докладе2023 и к2021 в докладе2024: обе версии сохранены, темп роста от этого неоднозначного базиса не рассчитывается. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p68](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-68) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p66](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-66) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p187](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-187)
+
+[Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/baikal-omul.md) · [Источниковые таблицы и ограничения](../../datasets/sprint15_source_extracts.json) · [Расчёты](../../datasets/sprint15_recalculations.csv).
+
 <!-- HUMAN NOTES -->

@@ -122,4 +122,10 @@
 
 Макробентос Малого моря впервые исследован в сентябре 2021 Ван-Вином 0,08 м², 28–315 м: семь групп, 13 видов амфипод шести родов; моллюски в 67% проб до 30 м. Таблица даёт 11,5 при подписи экз./м², проза 11 479 экз./м²; это открытая проблема масштаба, не основание усреднить версии. Северные/селенгинские результаты макробентоса 2021 отсутствуют в выбранных подразделах. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p48](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-48) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p52](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-52) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p53](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-53) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p54](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-54) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p55](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-55)
 
+## Проверка состава открытоводной станции и размерности
+
+На точке№1 у Больших Котов в2021 сумма шести таксонных средних зоопланктона1401,24 тыс.экз/м² отличается от общего1401,26 на−0,02. Отношение средней эпишуры812,57 к общему итогу соответствует≈57,9885%, согласуется с авторским «более57%». Это проверка напечатанной арифметики, а не проверка исходных проб. Неопределённый знак± не принят за независимую стандартную ошибку. Площадные показатели слоя0–50м нельзя автоматически соединять с объёмной плотностью эпишуры у КОС2017 или получать м³ делением на произвольную толщину слоя. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p303](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-303) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p304](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-304) [drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p32](../sources/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr.md#page-32)
+
+[Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/temperature-point-1.md) · [Источниковые таблицы и ограничения](../../datasets/sprint15_source_extracts.json) · [Расчёты](../../datasets/sprint15_recalculations.csv).
+
 <!-- HUMAN NOTES -->

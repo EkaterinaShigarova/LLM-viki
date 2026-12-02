@@ -2050,7 +2050,7 @@
     },
     {
       "path": "notes/official-b4e3fcfe0e41e26ea03b/tributary-runoff.md",
-      "sha256": "1a3516541ccff63539986ca90165e23663efda88adf93cf7bf097d6a762ff40d",
+      "sha256": "ee88ce65962e63f157b6d224092cbd190544dc10df8f90171f595a8b673cfdf8",
       "title": "2025: речной сток и вынос веществ — Селенга и ещё четыре притока",
       "source_id": "official-b4e3fcfe0e41e26ea03b",
       "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
@@ -2100,6 +2100,35 @@
       "themes": [
         "Гидрология и границы наблюдений",
         "Сезонность и сопоставимость"
+      ],
+      "reviewed_section": {
+        "number": "4.2.5",
+        "start_page": 164,
+        "end_page": 166,
+        "start_marker": "4.2.5. Характеристика выноса",
+        "end_marker": "4.2.6. Антропогенные токсиканты",
+        "reviewed_at": "2026-12-02",
+        "scope": "Целиком4.2.5 от заголовка PDF164 до4.2.6 PDF166; гидробиология сверху164 и токсиканты снизу166 исключены."
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "complete",
+          "reason": "Целиком4.2.5 от заголовка PDF164 до4.2.6 PDF166; гидробиология сверху164 и токсиканты снизу166 исключены.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/official-b4e3fcfe0e41e26ea03b/tributary-runoff.md",
+            "sha256": "1a3516541ccff63539986ca90165e23663efda88adf93cf7bf097d6a762ff40d",
+            "path": "data/wiki_updates/versions/1a3516541ccff63539986ca90165e23663efda88adf93cf7bf097d6a762ff40d.md"
+          },
+          "reason": "Спринт15: проверенные границы/количественный синтез; первоначальный текст полностью архивирован."
+        }
       ]
     },
     {
@@ -2156,11 +2185,26 @@
       "themes": [
         "Гидрология и границы наблюдений",
         "Сезонность и сопоставимость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Метод и весь фитопланктонный блок PDF32–33; в таблице31 строки фитопланктона2016. Остальные гидробионты не объявлены полными.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Метод и весь фитопланктонный блок PDF32–33; в таблице31 строки фитопланктона2016. Остальные гидробионты не объявлены полными.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/under-ice-phytoplankton.md",
-      "sha256": "81c437ff495f575e032a4ad0ae4a2e5730f9c07b29c40f257b6e6989aea1b0b4",
+      "sha256": "a5544216337646c68f8a9c94810b8f04c84fc87396f4ff20a981174904e870c7",
       "title": "2020: гидробиологическая ледовая съёмка и статистики фитопланктона",
       "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
       "source_sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
@@ -2212,11 +2256,37 @@
       "themes": [
         "Гидрология и границы наблюдений",
         "Сезонность и сопоставимость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Метод и фитопланктон PDF37–38; таблица36 — фитопланктон2020. Геохимический верх35, иные группы/районы исключены.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Метод и фитопланктон PDF37–38; таблица36 — фитопланктон2020. Геохимический верх35, иные группы/районы исключены.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/under-ice-phytoplankton.md",
+            "sha256": "81c437ff495f575e032a4ad0ae4a2e5730f9c07b29c40f257b6e6989aea1b0b4",
+            "path": "data/wiki_updates/versions/81c437ff495f575e032a4ad0ae4a2e5730f9c07b29c40f257b6e6989aea1b0b4.md"
+          },
+          "reason": "Спринт15: проверенные границы/количественный синтез; первоначальный текст полностью архивирован."
+        }
       ]
     },
     {
       "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/under-ice-phytoplankton.md",
-      "sha256": "1705f5508e3e49a4dcedba03267990cdbe3792bae3e5e67c7d5c7336de94ef13",
+      "sha256": "2599f094ca3dde72f68c0e004fa4eb171905bf5af6a2fc0055d8df0673b0c188",
       "title": "2024: ледовая и открытоводные съёмки фитопланктона у Байкальска",
       "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
       "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
@@ -2268,6 +2338,32 @@
       "themes": [
         "Гидрология и границы наблюдений",
         "Сезонность и сопоставимость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Метод38, календарь39, фитопланктон40–41 и его график; бактериальные графики просмотрены как контекст, соседние группы не полны.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Метод38, календарь39, фитопланктон40–41 и его график; бактериальные графики просмотрены как контекст, соседние группы не полны.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/under-ice-phytoplankton.md",
+            "sha256": "1705f5508e3e49a4dcedba03267990cdbe3792bae3e5e67c7d5c7336de94ef13",
+            "path": "data/wiki_updates/versions/1705f5508e3e49a4dcedba03267990cdbe3792bae3e5e67c7d5c7336de94ef13.md"
+          },
+          "reason": "Спринт15: проверенные границы/количественный синтез; первоначальный текст полностью архивирован."
+        }
       ]
     },
     {
@@ -2315,11 +2411,26 @@
       "themes": [
         "Гидрология и границы наблюдений",
         "Сезонность и сопоставимость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Блок влажного поступления с В2020–2024 PDF282 до заключения283; начало обсуждения ТЭЦ на281 пока не прочитано заново, губки исключены.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Блок влажного поступления с В2020–2024 PDF282 до заключения283; начало обсуждения ТЭЦ на281 пока не прочитано заново, губки исключены.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/temperature-point-1.md",
-      "sha256": "8d9bf7e40c230727a68a7e17cb0b2ff5ae93cd3e621edd4c6c306045e61ac68b",
+      "sha256": "39018e6a72f7963d9070d459e62aec59e8ed9560a0215432de8accf1658289b8",
       "title": "2021: температура, прозрачность и планктон на точке № 1 у Больших Котов",
       "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
       "source_sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
@@ -2359,6 +2470,32 @@
       "themes": [
         "Гидрология и границы наблюдений",
         "Сезонность и сопоставимость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Точка№1: от НИИ биологии ИГУ303 до итоговой фразы о естественных колебаниях304; остальной отчёт института не объявлен полным.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Точка№1: от НИИ биологии ИГУ303 до итоговой фразы о естественных колебаниях304; остальной отчёт института не объявлен полным.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/temperature-point-1.md",
+            "sha256": "8d9bf7e40c230727a68a7e17cb0b2ff5ae93cd3e621edd4c6c306045e61ac68b",
+            "path": "data/wiki_updates/versions/8d9bf7e40c230727a68a7e17cb0b2ff5ae93cd3e621edd4c6c306045e61ac68b.md"
+          },
+          "reason": "Спринт15: проверенные границы/количественный синтез; первоначальный текст полностью архивирован."
+        }
       ]
     },
     {
@@ -2406,6 +2543,21 @@
         "Температура и геохимия воды",
         "Сеть и методы экологического мониторинга",
         "Пространственная сопоставимость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Институт геохимии: от названия организации298 до следующего института299; соседние короеды/пожары исключены.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Институт геохимии: от названия организации298 до следующего института299; соседние короеды/пожары исключены.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -2459,11 +2611,26 @@
         "Температура и геохимия воды",
         "Сеть и методы экологического мониторинга",
         "Пространственная сопоставимость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Институт геохимии296–298 до следующей организации; таблица наземных водорослей296 исключена.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Институт геохимии296–298 до следующей организации; таблица наземных водорослей296 исключена.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/official-b4e3fcfe0e41e26ea03b/lake-hydrochemistry.md",
-      "sha256": "c6d0365d07e8daa4f4df54a036ce9ad8b0225d622106bc0573e39b039e05c6bb",
+      "sha256": "b61d856d4d92f54af9718eee1b3200f677cfb7f203109dd3ffc6b86100e66d3f",
       "title": "2025: гидрохимия Байкала — сеть, горизонты, нормы и сезонные средние",
       "source_id": "official-b4e3fcfe0e41e26ea03b",
       "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
@@ -2523,6 +2690,35 @@
         "Температура и геохимия воды",
         "Сеть и методы экологического мониторинга",
         "Пространственная сопоставимость"
+      ],
+      "reviewed_section": {
+        "number": "4.2.2",
+        "start_page": 158,
+        "end_page": 161,
+        "start_marker": "4.2.2. Гидрохимические наблюдения",
+        "end_marker": "4.2.3. Состояние донных отложений",
+        "reviewed_at": "2026-12-02",
+        "scope": "Целиком4.2.2 PDF158–161, таблица4.3 и рисунки4.17–4.20; выпадения вверху158 и отложения внизу161 исключены."
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "complete",
+          "reason": "Целиком4.2.2 PDF158–161, таблица4.3 и рисунки4.17–4.20; выпадения вверху158 и отложения внизу161 исключены.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/official-b4e3fcfe0e41e26ea03b/lake-hydrochemistry.md",
+            "sha256": "c6d0365d07e8daa4f4df54a036ce9ad8b0225d622106bc0573e39b039e05c6bb",
+            "path": "data/wiki_updates/versions/c6d0365d07e8daa4f4df54a036ce9ad8b0225d622106bc0573e39b039e05c6bb.md"
+          },
+          "reason": "Спринт15: проверенные границы/количественный синтез; первоначальный текст полностью архивирован."
+        }
       ]
     },
     {
@@ -2586,11 +2782,26 @@
         "Температура и геохимия воды",
         "Сеть и методы экологического мониторинга",
         "Пространственная сопоставимость"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Селенга86–89 до Притоки р.Селенга; обе таблицы88; общие вводные сведения86. Родительский раздел Реки остаётся partial.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Селенга86–89 до Притоки р.Селенга; обе таблицы88; общие вводные сведения86. Родительский раздел Реки остаётся partial.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/official-b4e3fcfe0e41e26ea03b/bottom-sediment-monitoring.md",
-      "sha256": "dfe75e88176b09b0b9a04703fa66fab6f9c5fe260eb680b30a091c3ce6522c01",
+      "sha256": "173acd65bc5699aa6138ceddc732ecb093b1686bc588eeb682d93fc89b36ac5b",
       "title": "2025: донные отложения, грунтовая вода и литотипы Байкала",
       "source_id": "official-b4e3fcfe0e41e26ea03b",
       "source_sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
@@ -2641,6 +2852,35 @@
       "themes": [
         "Сеть мониторинга и типы проб",
         "Загрязняющие вещества и ограничения оценки"
+      ],
+      "reviewed_section": {
+        "number": "4.2.3",
+        "start_page": 161,
+        "end_page": 163,
+        "start_marker": "4.2.3. Состояние донных отложений",
+        "end_marker": "4.2.4. Гидробиологические наблюдения",
+        "reviewed_at": "2026-12-02",
+        "scope": "Целиком4.2.3 от заголовка161 до рисунка4.24/начала4.2.4 на163. Таблицы4.4/4.5 и рисунки4.21–4.24."
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "complete",
+          "reason": "Целиком4.2.3 от заголовка161 до рисунка4.24/начала4.2.4 на163. Таблицы4.4/4.5 и рисунки4.21–4.24.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/official-b4e3fcfe0e41e26ea03b/bottom-sediment-monitoring.md",
+            "sha256": "dfe75e88176b09b0b9a04703fa66fab6f9c5fe260eb680b30a091c3ce6522c01",
+            "path": "data/wiki_updates/versions/dfe75e88176b09b0b9a04703fa66fab6f9c5fe260eb680b30a091c3ce6522c01.md"
+          },
+          "reason": "Спринт15: проверенные границы/количественный синтез; первоначальный текст полностью архивирован."
+        }
       ]
     },
     {
@@ -2680,6 +2920,21 @@
       "themes": [
         "Сеть мониторинга и типы проб",
         "Загрязняющие вещества и ограничения оценки"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Весь ненумерованный блок Джиды89 до Модонкуля; родительский раздел1.2.1.1 не прочитан полностью.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь ненумерованный блок Джиды89 до Модонкуля; родительский раздел1.2.1.1 не прочитан полностью.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -2728,6 +2983,21 @@
       "themes": [
         "Сеть мониторинга и типы проб",
         "Загрязняющие вещества и ограничения оценки"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Весь Модонкуль89–90 до Чикоя; обе версии марганца и пара меди сохранены.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь Модонкуль89–90 до Чикоя; обе версии марганца и пара меди сохранены.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -2780,6 +3050,21 @@
       "themes": [
         "Сеть мониторинга и типы проб",
         "Загрязняющие вещества и ограничения оценки"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Чикой Бурятии90 плюс относящиеся к Чикою строки краевой сети91–92; остальные реки/весь1.2.1.1 не полны.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Чикой Бурятии90 плюс относящиеся к Чикою строки краевой сети91–92; остальные реки/весь1.2.1.1 не полны.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -2832,6 +3117,21 @@
       "themes": [
         "Сеть мониторинга и типы проб",
         "Загрязняющие вещества и ограничения оценки"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Хилок90–91 до Уды плюс краевые створы92 и общий метод91; не все реки1.2.1.1.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Хилок90–91 до Уды плюс краевые створы92 и общий метод91; не все реки1.2.1.1.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -2872,6 +3172,21 @@
       "themes": [
         "Сеть мониторинга и типы проб",
         "Загрязняющие вещества и ограничения оценки"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Весь ненумерованный блок Уды91 до Качество вод притоков; родительский1.2.1.1 partial.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь ненумерованный блок Уды91 до Качество вод притоков; родительский1.2.1.1 partial.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -2936,6 +3251,21 @@
         "Морфоэкологические группы",
         "Воспроизводство",
         "Сопоставимость мониторинга"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Вводный контекст41 и весь ненумерованный блок Байкальский омуль42–44 до осетра; не весь1.1.1.5.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Вводный контекст41 и весь ненумерованный блок Байкальский омуль42–44 до осетра; не весь1.1.1.5.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -3000,11 +3330,26 @@
         "Морфоэкологические группы",
         "Воспроизводство",
         "Сопоставимость мониторинга"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Весь омуль48–51 до осетра; таблица личинок, три рисунка; родительский1.1.1.5 partial.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь омуль48–51 до осетра; таблица личинок, три рисунка; родительский1.1.1.5 partial.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/baikal-omul.md",
-      "sha256": "a1ef426badb9d86a7cf18e2831422ee477752790635f1ebbb8737feed88a17be",
+      "sha256": "2ad9fb0e23b4cf5cf41831d4cbe61dac29f66b22c6d5451192a6205c9fea3192",
       "title": "2023: байкальский омуль — структура, нерест, скат и запасы",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -3070,11 +3415,37 @@
         "Морфоэкологические группы",
         "Воспроизводство",
         "Сопоставимость мониторинга"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Омуль64–68 до осетра, все четыре рисунка и таблица; другие виды1.1.1.5 исключены.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Омуль64–68 до осетра, все четыре рисунка и таблица; другие виды1.1.1.5 исключены.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/baikal-omul.md",
+            "sha256": "a1ef426badb9d86a7cf18e2831422ee477752790635f1ebbb8737feed88a17be",
+            "path": "data/wiki_updates/versions/a1ef426badb9d86a7cf18e2831422ee477752790635f1ebbb8737feed88a17be.md"
+          },
+          "reason": "Спринт15: проверенные границы/количественный синтез; первоначальный текст полностью архивирован."
+        }
       ]
     },
     {
       "path": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/baikal-omul.md",
-      "sha256": "55340c5d9b79712c5630f3013714134dbc578e78bc76c814e2d0016a19729057",
+      "sha256": "53801359478faa8936f834263676fa91ffb11dca56f0b5dcfbf47b8307afa12e",
       "title": "2024: байкальский омуль — структура, нерест, скат и запасы",
       "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
       "source_sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
@@ -3140,6 +3511,32 @@
         "Морфоэкологические группы",
         "Воспроизводство",
         "Сопоставимость мониторинга"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Вводный рыбный контекст62 и омуль63–66 до осетра; не вся ихтиофауна и не нерпа.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Вводный рыбный контекст62 и омуль63–66 до осетра; не вся ихтиофауна и не нерпа.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/baikal-omul.md",
+            "sha256": "55340c5d9b79712c5630f3013714134dbc578e78bc76c814e2d0016a19729057",
+            "path": "data/wiki_updates/versions/55340c5d9b79712c5630f3013714134dbc578e78bc76c814e2d0016a19729057.md"
+          },
+          "reason": "Спринт15: проверенные границы/количественный синтез; первоначальный текст полностью архивирован."
+        }
       ]
     },
     {
@@ -3181,6 +3578,21 @@
         "Аквариумная адаптация и пределы эксперимента",
         "Гипотезы кислородного обмена",
         "Различие лабораторных и популяционных данных"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Только аквариумный абзац Байкальского музея302; соседние таксоны паразитологии и абразионный рисунок не приписаны опыту.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Только аквариумный абзац Байкальского музея302; соседние таксоны паразитологии и абразионный рисунок не приписаны опыту.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -3222,6 +3634,21 @@
         "Аквариумная адаптация и пределы эксперимента",
         "Гипотезы кислородного обмена",
         "Различие лабораторных и популяционных данных"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Гипотеза кислородной адаптации и геномный контекст296; соседние нерпа/орнитология исключены.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Гипотеза кислородной адаптации и геномный контекст296; соседние нерпа/орнитология исключены.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -3263,6 +3690,21 @@
         "Аквариумная адаптация и пределы эксперимента",
         "Гипотезы кислородного обмена",
         "Различие лабораторных и популяционных данных"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Только абзац нерпы и её корма187; промысловые и воспроизводственные числа проверены отдельно, не присвоены голомянкам.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Только абзац нерпы и её корма187; промысловые и воспроизводственные числа проверены отдельно, не присвоены голомянкам.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -3311,11 +3753,26 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Вводный метод, микробиология29 и полная таблица30; полный1.1.1.4 не заявлен.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Вводный метод, микробиология29 и полная таблица30; полный1.1.1.4 не заявлен.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/kos-phytoplankton.md",
-      "sha256": "1e16ee98c632c49840f151a35e6c88cb4d6996ab9d4db4de014cfefb79a33219",
+      "sha256": "c29d101ff0f458b310cb70a64eaac4ecbbb09e71ce4f3cf68b11772395ba1474",
       "title": "2017: КОС — фитопланктон и находки Spirogyra",
       "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
       "source_sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
@@ -3364,6 +3821,32 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Весь фитопланктон31 и продолжение Spirogyra32; таблица30 контекстная, не весь1.1.1.4.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь фитопланктон31 и продолжение Spirogyra32; таблица30 контекстная, не весь1.1.1.4.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-02",
+          "archive": {
+            "article": "notes/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr/kos-phytoplankton.md",
+            "sha256": "1e16ee98c632c49840f151a35e6c88cb4d6996ab9d4db4de014cfefb79a33219",
+            "path": "data/wiki_updates/versions/1e16ee98c632c49840f151a35e6c88cb4d6996ab9d4db4de014cfefb79a33219.md"
+          },
+          "reason": "Спринт15: проверенные границы/количественный синтез; первоначальный текст полностью архивирован."
+        }
       ]
     },
     {
@@ -3416,6 +3899,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Зоопланктон и зообентос32, продолжение фона33 до Северного Байкала, таблица30; не весь1.1.1.4.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Зоопланктон и зообентос32, продолжение фона33 до Северного Байкала, таблица30; не весь1.1.1.4.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -3585,6 +4083,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Рыбохозяйственные управление/фонд/лов186–189, обе таблицы; воспроизводство/контроль исследованы в отдельных конспектах.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Рыбохозяйственные управление/фонд/лов186–189, обе таблицы; воспроизводство/контроль исследованы в отдельных конспектах.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -3646,6 +4159,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Искусственное воспроизводство189–191 и относящийся вывод192; два рисунка190, не весь1.3.5.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Искусственное воспроизводство189–191 и относящийся вывод192; два рисунка190, не весь1.3.5.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {
@@ -3693,6 +4221,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-02",
+        "reason": "Контрольный блок191 и все шесть выводов192 до1.3.6; не весь1.3.5.",
+        "audit": "datasets/sprint15_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-02",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Контрольный блок191 и все шесть выводов192 до1.3.6; не весь1.3.5.",
+          "audit": "datasets/sprint15_note_audit.json"
+        }
       ]
     },
     {

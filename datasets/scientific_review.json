@@ -47,7 +47,8 @@
         "night-south_ports_conclusions2023-20261109-02",
         "night-kos2021_complete-20261109-02",
         "hydro2021-phytoplankton-01",
-        "hydro2021-phytoplankton-02"
+        "hydro2021-phytoplankton-02",
+        "sprint15-seasonal-contrast"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -63,8 +64,8 @@
         "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Сохранены прежние выбранные сверки; добавлены районные материалы 2021 с проверкой оригиналов. Полная атомизация и экспертная рецензия не заявляются.",
-      "body_sha256": "a62b2d72df23ce520395fd40e2aa035b2d1cd1c627280fc3704d978ecb4b543f",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта15.",
+      "body_sha256": "592c5ab51b0fc92c8fb4aa07123b5b3cc51cf22856d8cc6d941659b4e49b6f64",
       "open_questions": [
         "Согласовать сезоны, глубины, состав станций и методы; численность и биомасса не взаимозаменяемы.",
         "КОС 2017:116/162 и июль/июнь",
@@ -1104,6 +1105,51 @@
             "path": "data/wiki_updates/versions/2283dfd2ec0b4d396a3b39e1f1ee032cdcbed936f5a6b9d3723419cb7d877b5d.md"
           },
           "reason": "Добавлены проверенные районные блоки 2021; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/phytoplankton.md",
+            "sha256": "d643d990beb3d26b1ea775deda15b75d63ac6c08991611d5d7bbd4b09085eaf9",
+            "path": "data/wiki_updates/versions/d643d990beb3d26b1ea775deda15b75d63ac6c08991611d5d7bbd4b09085eaf9.md"
+          },
+          "previous_body_sha256": "a62b2d72df23ce520395fd40e2aa035b2d1cd1c627280fc3704d978ecb4b543f",
+          "previous_claim_ids": [
+            "phytoplankton-01",
+            "phytoplankton-02",
+            "phytoplankton-03",
+            "phytoplankton-04",
+            "phytoplankton-05",
+            "hydrology3-20261104-08",
+            "hydrology3-20261104-09",
+            "hydrology3-20261104-17",
+            "hydrology3-20261104-18",
+            "night-kos2017-20261108-01",
+            "night-kos2017-20261108-02",
+            "night-kos2017-20261108-03",
+            "night-smallsea2022-20261108-01",
+            "night-smallsea2022-20261108-02",
+            "night-review2025-20261108-01",
+            "night-review2025-20261108-02",
+            "night-north2022-20261108-04",
+            "night-north2022-20261108-05",
+            "night-selenga2022-20261108-10",
+            "night-kos2022-20261108-01",
+            "night-kos2022-20261108-02",
+            "night-north2017-20261108-03",
+            "night-followup_selenga2019-20261108-03",
+            "night-followup_selenga2020-20261108-04",
+            "night-hydro2018_complete-20261109-03",
+            "night-hydro2019_kos_north-20261109-02",
+            "night-hydro2020_kos_north-20261109-03",
+            "night-hydro2023_kos_north-20261109-02",
+            "night-malo_conclusions2019-20261109-01",
+            "night-south_ports_conclusions2023-20261109-02",
+            "night-kos2021_complete-20261109-02",
+            "hydro2021-phytoplankton-01",
+            "hydro2021-phytoplankton-02"
+          ],
+          "scope": "Спринт15: источниковая партия29конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -3243,7 +3289,8 @@
         "water-geochemistry-20261104-16",
         "sediment-tributary-20261105-16",
         "sprint05-river-inputs-2025-01",
-        "sprint05-river-inputs-2025-02"
+        "sprint05-river-inputs-2025-02",
+        "sprint15-mass-flow"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -3252,8 +3299,8 @@
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
-      "coverage": "Выбранные смысловые блоки сверены; весь корпус и все атомарные утверждения не объявлены проверенными. Требуется научная рецензия.",
-      "body_sha256": "8aae9dd23a581f9462ece8e726f40b48353a073f864cf09b92d7a53db723dd03",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта15.",
+      "body_sha256": "45222aa6f7096f75ec68c6fe4e0a03e34af4ec767ebdc741a51849c72375ac58",
       "open_questions": [
         "Проверить первичные методы интегрирования годового выноса и отбора проб; межтабличное и межтерриториальное сравнение не разрешено автоматически."
       ],
@@ -3281,6 +3328,11 @@
           "source_id": "official-b4e3fcfe0e41e26ea03b",
           "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
           "page": 170
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "page": 164
         }
       ],
       "review_history": [
@@ -3374,6 +3426,33 @@
             "sediment-tributary-20261105-16"
           ],
           "scope": "Добавлены сопоставления и сверки спринта 5."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/river-inputs-2025.md",
+            "sha256": "be718caae659d524863b38cec6fac5530ab2829cda1d3ca361b027ba039b942a",
+            "path": "data/wiki_updates/versions/be718caae659d524863b38cec6fac5530ab2829cda1d3ca361b027ba039b942a.md"
+          },
+          "previous_body_sha256": "8aae9dd23a581f9462ece8e726f40b48353a073f864cf09b92d7a53db723dd03",
+          "previous_claim_ids": [
+            "river-inputs-2025-01",
+            "river-inputs-2025-02",
+            "river-inputs-2025-03",
+            "river-inputs-2025-04",
+            "river-inputs-2025-05",
+            "river-inputs-2025-06",
+            "hydrology3-20261104-01",
+            "hydrology3-20261104-02",
+            "hydrology3-20261104-03",
+            "hydrology3-20261104-04",
+            "hydrology3-20261104-15",
+            "water-geochemistry-20261104-16",
+            "sediment-tributary-20261105-16",
+            "sprint05-river-inputs-2025-01",
+            "sprint05-river-inputs-2025-02"
+          ],
+          "scope": "Спринт15: источниковая партия29конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -3730,7 +3809,8 @@
         "night-south_ports_conclusions2023-20261109-03",
         "night-kos2021_complete-20261109-03",
         "hydro2021-epishura-benthos-01",
-        "hydro2021-epishura-benthos-02"
+        "hydro2021-epishura-benthos-02",
+        "sprint15-areal-density"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -3744,8 +3824,8 @@
         "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391"
       },
-      "coverage": "Сохранены прежние выбранные сверки; добавлены районные материалы 2021 с проверкой оригиналов. Полная атомизация и экспертная рецензия не заявляются.",
-      "body_sha256": "35afa930337f9afdc8f6980c5e5e086866a822421609785f445cd968fd27c5ee",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта15.",
+      "body_sha256": "29ef41c4bee0c4a8b0834f96ee41cf7e18f1c6e8c31aab57cae29c1cdeb09c51",
       "open_questions": [
         "Разделить сезонную/пространственную и антропогенную изменчивость при совместном анализе биологии и химии.",
         "КОС 2017:116/162 и июль/июнь",
@@ -4023,6 +4103,16 @@
           "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
           "report_year": 2021,
           "page": 55
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 303
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 304
         }
       ],
       "review_history": [
@@ -4685,6 +4775,51 @@
             "path": "data/wiki_updates/versions/2e932b2963727b020f319c4c8df3904a36728a91ff5d708e51f9b568c0a67748.md"
           },
           "reason": "Добавлены проверенные районные блоки 2021; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/epishura-benthos.md",
+            "sha256": "172690bd7cb6b9b839cdc9e627cddab5b2d532b555876fe6e56b81c68d8927f1",
+            "path": "data/wiki_updates/versions/172690bd7cb6b9b839cdc9e627cddab5b2d532b555876fe6e56b81c68d8927f1.md"
+          },
+          "previous_body_sha256": "35afa930337f9afdc8f6980c5e5e086866a822421609785f445cd968fd27c5ee",
+          "previous_claim_ids": [
+            "epishura-benthos-01",
+            "epishura-benthos-02",
+            "epishura-benthos-03",
+            "epishura-benthos-04",
+            "epishura-benthos-05",
+            "night-kos2017-20261108-04",
+            "night-kos2017-20261108-05",
+            "night-kos2017-20261108-06",
+            "night-smallsea2022-20261108-03",
+            "night-smallsea2022-20261108-04",
+            "night-smallsea2022-20261108-05",
+            "night-review2025-20261108-03",
+            "night-review2025-20261108-04",
+            "night-north2022-20261108-06",
+            "night-north2022-20261108-07",
+            "night-selenga2022-20261108-11",
+            "night-kos2022-20261108-03",
+            "night-kos2022-20261108-04",
+            "night-north2017-20261108-04",
+            "night-north2017-20261108-05",
+            "night-followup_selenga2017-20261108-05",
+            "night-followup_selenga2018-20261108-04",
+            "night-hydro2018_complete-20261109-04",
+            "night-hydro2018_complete-20261109-05",
+            "night-hydro2019_kos_north-20261109-03",
+            "night-hydro2020_kos_north-20261109-02",
+            "night-hydro2023_kos_north-20261109-03",
+            "night-malo_conclusions2020-20261109-01",
+            "night-malo2023_comparison-20261109-02",
+            "night-south_ports_conclusions2023-20261109-03",
+            "night-kos2021_complete-20261109-03",
+            "hydro2021-epishura-benthos-01",
+            "hydro2021-epishura-benthos-02"
+          ],
+          "scope": "Спринт15: источниковая партия29конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -4704,7 +4839,8 @@
         "night-fishery2024-20261108-13",
         "night-fishery2024-20261108-14",
         "night-reproduction2016-20261108-12",
-        "pressure23-fish-and-biodiversity"
+        "pressure23-fish-and-biodiversity",
+        "sprint15-stock-methods"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -4716,8 +4852,8 @@
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки; не заявлена полная атомизация статьи или экспертная рецензия. Дополнено проверенным блоком главы 1.3 за 2023.",
-      "body_sha256": "142c5b7fdbf7f08f92ca1164590cb0941e9a8b7b95ab96aacf6a6cf17eb47321",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта15.",
+      "body_sha256": "b6f77f7ea71607ea6a7f97e1543745c3bef4b349f7ca772f96ab29df23a1beb7",
       "open_questions": [
         "Длительное содержание 2021 и неспособность адаптации 2022",
         "Неустановленный вид голомянки в транскриптомном анализе",
@@ -4790,6 +4926,16 @@
           "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
           "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
           "page": 222
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 68
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 66
         }
       ],
       "review_history": [
@@ -4852,6 +4998,30 @@
           ],
           "review_method": "Agent reads original text,tables,figures and cached context;not specialist review",
           "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки; не заявлена полная атомизация статьи или экспертная рецензия."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/fish-and-biodiversity.md",
+            "sha256": "f66b2291369bd0fa01c56fdfcc7c57d393060ff7f74f35e85f34a3c11c59fa50",
+            "path": "data/wiki_updates/versions/f66b2291369bd0fa01c56fdfcc7c57d393060ff7f74f35e85f34a3c11c59fa50.md"
+          },
+          "previous_body_sha256": "142c5b7fdbf7f08f92ca1164590cb0941e9a8b7b95ab96aacf6a6cf17eb47321",
+          "previous_claim_ids": [
+            "fish-and-biodiversity-01",
+            "fish-and-biodiversity-02",
+            "fish-and-biodiversity-03",
+            "fish-and-biodiversity-04",
+            "golomyanka-20261108-12",
+            "golomyanka-20261108-13",
+            "night-fishery2024-20261108-11",
+            "night-fishery2024-20261108-12",
+            "night-fishery2024-20261108-13",
+            "night-fishery2024-20261108-14",
+            "night-reproduction2016-20261108-12",
+            "pressure23-fish-and-biodiversity"
+          ],
+          "scope": "Спринт15: источниковая партия29конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -4878,7 +5048,8 @@
         "sprint05-water-quality-evidence-03",
         "sprint07-water-01",
         "sprint07-water-02",
-        "sprint12-gw-samples"
+        "sprint12-gw-samples",
+        "sprint15-sampling-scope"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -4891,8 +5062,8 @@
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
         "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e"
       },
-      "coverage": "Сохранены прежние выбранные утверждения;добавлены подтверждённые блоки спринта12.",
-      "body_sha256": "22753ee015fd3e96019630d7044febaf91fa0fda462981d28467c1c4e5fc5904",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта15.",
+      "body_sha256": "cf3f2c71b104fee081214fcf2cc61417f7e54141fe2917dd5849281b313cf481",
       "open_questions": [
         "Получить журналы проб и правила агрегации: фенолы 70–5 и 7–7 за 2024 пока не согласованы."
       ],
@@ -4968,6 +5139,16 @@
           "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
           "report_year": 2022,
           "page": 102
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "page": 161
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "page": 164
         }
       ],
       "navigation_update": "2026-11-04: added links to related port and municipal-water articles; evidence and quantities unchanged.",
@@ -5127,6 +5308,37 @@
             "sprint07-water-02"
           ],
           "scope": "Спринт12:подземныеводы,радиация2017–2021,нормыивыборки."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/water-quality-evidence.md",
+            "sha256": "768fb1c4eec3496b37341c5fe85af0aed43b88739deafa2f339a826e24e850c2",
+            "path": "data/wiki_updates/versions/768fb1c4eec3496b37341c5fe85af0aed43b88739deafa2f339a826e24e850c2.md"
+          },
+          "previous_body_sha256": "22753ee015fd3e96019630d7044febaf91fa0fda462981d28467c1c4e5fc5904",
+          "previous_claim_ids": [
+            "water-quality-evidence-01",
+            "water-quality-evidence-02",
+            "water-quality-evidence-03",
+            "water-quality-evidence-04",
+            "water-quality-evidence-05",
+            "water-quality-evidence-06",
+            "water-quality-evidence-07",
+            "water-quality-evidence-knowledge-20261104-1",
+            "water-geochemistry-20261104-14",
+            "water-geochemistry-20261104-15",
+            "sediment-tributary-20261105-15",
+            "snow2023-water-quality-evidence-01",
+            "soz25-water-quality-evidence-depth",
+            "sprint05-water-quality-evidence-01",
+            "sprint05-water-quality-evidence-02",
+            "sprint05-water-quality-evidence-03",
+            "sprint07-water-01",
+            "sprint07-water-02",
+            "sprint12-gw-samples"
+          ],
+          "scope": "Спринт15: источниковая партия29конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -5825,7 +6037,8 @@
         "night-fishery2024-20261108-06",
         "night-reproduction2016-20261108-11",
         "night-reproduction2016-20261108-13",
-        "pressure23-baikal-omul"
+        "pressure23-baikal-omul",
+        "sprint15-river-redistribution"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -5836,8 +6049,8 @@
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139"
       },
-      "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки; не заявлена полная атомизация статьи или экспертная рецензия. Дополнено проверенным блоком главы 1.3 за 2023.",
-      "body_sha256": "2bc6a519cddb5a202d4e49ac8c551ef96c6faa43a687bd025a2523bd4de65adf",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта15.",
+      "body_sha256": "392e3d0175bd1ef938d8ec728f62f30b673be1ef2c8d1a88446d7c2b8fcdaf1b",
       "open_questions": [
         "Исходные 35,6 млн омуля:2020 или 2021",
         "Учтённый вылов омуля 2023:90 или 80 т",
@@ -6078,6 +6291,50 @@
           ],
           "review_method": "Agent reads original text,tables,figures and cached context;not specialist review",
           "coverage": "Сверены выбранные новые блоки и сохранены прежние проверки; не заявлена полная атомизация статьи или экспертная рецензия."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/baikal-omul.md",
+            "sha256": "d29aa6644a1831141e386bb96cc90bcbd76ba0c72172fb12e4e74d4eb548a5bb",
+            "path": "data/wiki_updates/versions/d29aa6644a1831141e386bb96cc90bcbd76ba0c72172fb12e4e74d4eb548a5bb.md"
+          },
+          "previous_body_sha256": "2bc6a519cddb5a202d4e49ac8c551ef96c6faa43a687bd025a2523bd4de65adf",
+          "previous_claim_ids": [
+            "baikal-omul-01",
+            "baikal-omul-02",
+            "baikal-omul-03",
+            "baikal-omul-04",
+            "omul-20261107-01",
+            "omul-20261107-02",
+            "omul-20261107-03",
+            "omul-20261107-04",
+            "omul-20261107-05",
+            "omul-20261107-06",
+            "omul-20261107-07",
+            "omul-20261107-08",
+            "omul-20261107-09",
+            "omul-20261107-10",
+            "omul-20261107-11",
+            "omul-20261107-12",
+            "omul-20261107-13",
+            "omul-20261107-14",
+            "omul-20261107-15",
+            "omul-20261107-16",
+            "omul-20261107-17",
+            "omul-20261107-18",
+            "omul-20261107-19",
+            "night-fishery2024-20261108-01",
+            "night-fishery2024-20261108-02",
+            "night-fishery2024-20261108-03",
+            "night-fishery2024-20261108-04",
+            "night-fishery2024-20261108-05",
+            "night-fishery2024-20261108-06",
+            "night-reproduction2016-20261108-11",
+            "night-reproduction2016-20261108-13",
+            "pressure23-baikal-omul"
+          ],
+          "scope": "Спринт15: источниковая партия29конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -8052,7 +8309,7 @@
       "reviewed_at": "2026-12-02",
       "human_confirmation": null,
       "scientific_review_required": true,
-      "body_sha256": "fc8b9af3176092ce3db3bc917787f1c70a8133dcf5b4875c617de030288a4b0c",
+      "body_sha256": "4a5bc3782a8b5c07af0fa28af7201926ccb61a6d97056b8827e4eb2e8226da59",
       "source_revisions": {
         "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
@@ -8067,9 +8324,10 @@
         "water-geochemistry-20261104-05",
         "water-geochemistry-20261104-06",
         "water-geochemistry-20261104-07",
-        "sprint13-angara-sulfate-range"
+        "sprint13-angara-sulfate-range",
+        "sprint15-annual-tds"
       ],
-      "coverage": "Сохранены прежние утверждения; добавлены конкретные проверенные блоки спринта13.",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта15.",
       "review_method": "Native-текст, оригинальные изображения, таблицы и ограничения проверены агентом.",
       "review_history": [
         {
@@ -8090,6 +8348,26 @@
             "water-geochemistry-20261104-07"
           ],
           "scope": "Спринт13: проверка старых конспектов и новые экзогенные процессы."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/angara-water-geochemistry.md",
+            "sha256": "c0cbcb3a88d17d64410c1537461f1fea0dd16f339281a1443154efc61f298dab",
+            "path": "data/wiki_updates/versions/c0cbcb3a88d17d64410c1537461f1fea0dd16f339281a1443154efc61f298dab.md"
+          },
+          "previous_body_sha256": "fc8b9af3176092ce3db3bc917787f1c70a8133dcf5b4875c617de030288a4b0c",
+          "previous_claim_ids": [
+            "water-geochemistry-20261104-01",
+            "water-geochemistry-20261104-02",
+            "water-geochemistry-20261104-03",
+            "water-geochemistry-20261104-04",
+            "water-geochemistry-20261104-05",
+            "water-geochemistry-20261104-06",
+            "water-geochemistry-20261104-07",
+            "sprint13-angara-sulfate-range"
+          ],
+          "scope": "Спринт15: источниковая партия29конспектов; прежние утверждения сохранены."
         }
       ],
       "reviewed_evidence": [
@@ -8098,6 +8376,21 @@
           "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
           "report_year": 2016,
           "page": 17
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 296
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 297
+        },
+        {
+          "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+          "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+          "page": 298
         }
       ]
     },
@@ -11233,7 +11526,8 @@
         "sprint12-integrated-ground",
         "sprint12-integrated-norm",
         "sprint13-egp-integrated",
-        "sprint14-integrated14"
+        "sprint14-integrated14",
+        "sprint15-integration15"
       ],
       "source_revisions": {
         "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
@@ -11585,10 +11879,40 @@
           "source_id": "official-b4e3fcfe0e41e26ea03b",
           "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
           "page": 156
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "page": 164
+        },
+        {
+          "source_id": "official-b4e3fcfe0e41e26ea03b",
+          "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+          "page": 165
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 40
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 63
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 66
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 191
         }
       ],
-      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
-      "body_sha256": "bef7df66b5e9e23cf6c196c95a57794485c59b6a11178703a17c3ca5c3ee9395",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта15.",
+      "body_sha256": "5851991b230a82d4f87bb93dc84fa8a92ebcad1905acf91d19cb9d5a73e6e601",
       "review_history": [
         {
           "at": "2026-12-02",
@@ -11673,6 +11997,36 @@
             "sprint13-egp-integrated"
           ],
           "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-02",
+          "archived_article": {
+            "article": "syntheses/integrated-environmental-state-baikal-2015-2025.md",
+            "sha256": "06b58d7e6bcb36c75e88178e106332f1a82ed819b5eb534f9ce157311a61a30a",
+            "path": "data/wiki_updates/versions/06b58d7e6bcb36c75e88178e106332f1a82ed819b5eb534f9ce157311a61a30a.md"
+          },
+          "previous_body_sha256": "bef7df66b5e9e23cf6c196c95a57794485c59b6a11178703a17c3ca5c3ee9395",
+          "previous_claim_ids": [
+            "sprint10-integrated-01",
+            "sprint10-integrated-02",
+            "sprint10-integrated-03",
+            "sprint10-integrated-04",
+            "sprint10-integrated-05",
+            "sprint10-integrated-06",
+            "sprint10-integrated-07",
+            "sprint10-integrated-08",
+            "sprint10-integrated-09",
+            "sprint10-integrated-10",
+            "sprint10-integrated-11",
+            "sprint10-integrated-12",
+            "sprint10-integrated-13",
+            "sprint10-integrated-14",
+            "sprint12-integrated-ground",
+            "sprint12-integrated-norm",
+            "sprint13-egp-integrated",
+            "sprint14-integrated14"
+          ],
+          "scope": "Спринт15: источниковая партия29конспектов; прежние утверждения сохранены."
         }
       ],
       "review_method": "Native-текст, оригинальные изображения, таблицы и ограничения проверены агентом."

@@ -84,7 +84,11 @@ class Sprint14Verification(unittest.TestCase):
         for group in ['archives','canonical','observations']:
             for p,d in base[group].items():self.assertEqual(hashlib.sha256((ROOT/p).read_bytes()).hexdigest(),d,p)
         for p,d in base['human_notes'].items():self.assertEqual(hashlib.sha256((ROOT/p).read_bytes().partition(b'<!-- HUMAN NOTES -->')[2]).hexdigest(),d,p)
-        known=set(json.loads((ROOT/'datasets/sprint14_note_audit.json').read_text())['modified_note_paths'])
+        # Later bounded audits may legitimately extend a previously protected note.
+        # Every changed byte must still have its full previous archive below.
+        known=set()
+        for path in (ROOT/'datasets').glob('sprint*_note_audit.json'):
+            known.update(json.loads(path.read_text()).get('modified_note_paths', []))
         for group in ['notes','articles']:
             for p,d in base[group].items():
                 if hashlib.sha256((ROOT/p).read_bytes()).hexdigest()!=d:

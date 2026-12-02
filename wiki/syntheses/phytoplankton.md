@@ -145,4 +145,10 @@
 
 В Малом море июньские средние 3118,6 тыс. кл/л/2090,5 мг/м³ сменяются сентябрьскими 1017,9/239,4; первая позиция от центрической диатомеи переходит к мелкоклеточной золотистой. Суммарные более 231 северного, более 204 селенгинских и более 68 маломорских низших таксонов получены при разных станциях/сезонах; их нельзя ранжировать как готовое сравнение экологического качества. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p50](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-50) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p52](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-52) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p54](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-54)
 
+## Число клеток и биомасса дают разные сезонные контрасты
+
+Отношения общих средних август/июнь у КОС Байкальска для численности и биомассы соответственно:2017≈0,53081/0,03684;2020≈0,27736/0,06069;2024≈2,38407/0,28452. В2024 рост числа клеток к августу сосуществует со снижением биомассы относительно июня; знак изменения зависит от показателя. Это три отдельные сезонные пары из текста, не непрерывный межгодовой ряд. Совпадающее описание пяти горизонтов верхних50м не подтверждает одинаковые станции/веса; численность не заменяет биомассу, а отношение средних не принято за массу клетки. [drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr:p31](../sources/drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr.md#page-31) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p37](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-37) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p40](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-40)
+
+[Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/under-ice-phytoplankton.md) · [Источниковые таблицы и ограничения](../../datasets/sprint15_source_extracts.json) · [Расчёты](../../datasets/sprint15_recalculations.csv).
+
 <!-- HUMAN NOTES -->

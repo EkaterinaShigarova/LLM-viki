@@ -55,4 +55,10 @@
 
 [Результаты, исходные ячейки и ограничения](../../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
 
+## Среднегодовой итог и неопределённое внутригодовое направление
+
+Ретроспектива истока Ангары в докладе2021 даёт среднюю TDS94,61;95,59;95,64;91,25;89,61 мг/л за2017–2021. Разности соседних лет+0,98;+0,05;−4,39;−1,64 мг/л. Поэтому сообщение авторов о некотором увеличении с2021 не подтверждается знаком годового изменения TDS2020→2021. Возможны иной компонент или внутригодовой интервал, но он не раскрыт; первоисточник не исправлен. Это не основание объявлять климатический тренд или переносить результат истока на всё озеро. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p296](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-296) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p297](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-297) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p298](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-298)
+
+[Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/angara-geochemistry.md) · [Источниковые таблицы и ограничения](../../datasets/sprint15_source_extracts.json) · [Расчёты](../../datasets/sprint15_recalculations.csv).
+
 <!-- HUMAN NOTES -->

@@ -115,4 +115,10 @@
 
 [Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/municipal-water.md) · [Источниковые таблицы и ограничения](../../datasets/sprint14_source_tables.json) · [Расчёты](../../datasets/sprint14_arithmetic_checks.csv).
 
+## Какие междисциплинарные связи выдерживают проверку
+
+Количественная интеграция даёт проверяемые различия уровней описания: масса органики Селенги увеличивается при снижении стока; численность фитопланктона2024 максимальна в иной сезон, чем биомасса; суммарный нерестовый заход омуля2024 растёт при снижении двух названных речных стад. Ни одна из этих связей сама по себе не устанавливает причинный эффект туризма, очистных сооружений, климата или промышленного запрета. Выпуски личинок и взрослые нерестовые рыбы разных поколений не образуют коэффициент выживаемости; прогноз, модель и гидроакустика не образуют три последовательных годовых наблюдения. [official-b4e3fcfe0e41e26ea03b:p164](../sources/official-b4e3fcfe0e41e26ea03b.md#page-164) [official-b4e3fcfe0e41e26ea03b:p165](../sources/official-b4e3fcfe0e41e26ea03b.md#page-165) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p40](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-40) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p63](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-63) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p66](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-66) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p191](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-191)
+
+[Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/baikal-omul.md) · [Источниковые таблицы и ограничения](../../datasets/sprint15_source_extracts.json) · [Расчёты](../../datasets/sprint15_recalculations.csv).
+
 <!-- HUMAN NOTES -->
