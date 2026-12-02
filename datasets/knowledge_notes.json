@@ -6159,7 +6159,7 @@
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/kos-hydrobiology.md",
-      "sha256": "5634a447a8b692227edf4874a1388ae2ef8ec81e3bc7f47a38eb54a271d39cc8",
+      "sha256": "9f1f91b2da71bb1d0d540996b96b6d71d80b53af30f1dbe540267b8a7689a34b",
       "title": "2023: КОС Байкальска — двухколоночный подраздел и сезонные организмы",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -6216,11 +6216,37 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Общая методика1.1.1.4 в левой колонке46,весь КОС46–49 до северного заголовка;геохимия сверху46 исключена. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+        "audit": "datasets/sprint19_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Общая методика1.1.1.4 в левой колонке46,весь КОС46–49 до северного заголовка;геохимия сверху46 исключена. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+          "audit": "datasets/sprint19_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/kos-hydrobiology.md",
+            "sha256": "5634a447a8b692227edf4874a1388ae2ef8ec81e3bc7f47a38eb54a271d39cc8",
+            "path": "data/wiki_updates/versions/5634a447a8b692227edf4874a1388ae2ef8ec81e3bc7f47a38eb54a271d39cc8.md"
+          },
+          "reason": "Исправление диапазона эпишуры"
+        }
       ]
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/north-baikal-hydrobiology.md",
-      "sha256": "aafa8d3a9627f55d32a7f60c25144af70254051db769ea7690cac44aa6a33811",
+      "sha256": "74454e2312b545c59e4d364d09e5ecd2862ba1f00c21e9ebde8327c5053a14e9",
       "title": "2023: Северный Байкал — расширенный полигон, пробы и глубинные страты",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -6285,6 +6311,32 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Северный заголовок49 до селенгинского53,включая обе части таблицы52 и северные выноски50/52;селенгинская выноска53 исключена. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+        "audit": "datasets/sprint19_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Северный заголовок49 до селенгинского53,включая обе части таблицы52 и северные выноски50/52;селенгинская выноска53 исключена. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+          "audit": "datasets/sprint19_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/north-baikal-hydrobiology.md",
+            "sha256": "aafa8d3a9627f55d32a7f60c25144af70254051db769ea7690cac44aa6a33811",
+            "path": "data/wiki_updates/versions/aafa8d3a9627f55d32a7f60c25144af70254051db769ea7690cac44aa6a33811.md"
+          },
+          "reason": "Арифметика северного сезонного множителя"
+        }
       ]
     },
     {
@@ -6848,6 +6900,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Общая методика46;районный заголовоквнизу55,таблица56,текст57 и левая колонка58 доКултука;остальнаяСеленга55 исключена. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+        "audit": "datasets/sprint19_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Общая методика46;районный заголовоквнизу55,таблица56,текст57 и левая колонка58 доКултука;остальнаяСеленга55 исключена. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+          "audit": "datasets/sprint19_note_audit.json"
+        }
       ]
     },
     {
@@ -6917,6 +6984,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Общая методика46;заголовоквнизу58,обе колонки59,завершениебентоса60 до портов;63 только августовский районный итог. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+        "audit": "datasets/sprint19_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Общая методика46;заголовоквнизу58,обе колонки59,завершениебентоса60 до портов;63 только августовский районный итог. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+          "audit": "datasets/sprint19_note_audit.json"
+        }
       ]
     },
     {
@@ -6983,6 +7065,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Общая методика46;портовый заголовок60,обе колонки61 и бентос62 доВыводов;районКултук60 исключён. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+        "audit": "datasets/sprint19_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Общая методика46;портовый заголовок60,обе колонки61 и бентос62 доВыводов;районКултук60 исключён. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+          "audit": "datasets/sprint19_note_audit.json"
+        }
       ]
     },
     {
@@ -7036,6 +7133,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Все три пунктаВыводов62–63 до1.1.1.5;портовыйбентос62 и рыбы63 исключены. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+        "audit": "datasets/sprint19_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Все три пунктаВыводов62–63 до1.1.1.5;портовыйбентос62 и рыбы63 исключены. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+          "audit": "datasets/sprint19_note_audit.json"
+        }
       ]
     },
     {
@@ -7246,6 +7358,21 @@
         "Гидробиологические методы",
         "Станции и сезонность",
         "Ограничения сопоставимости"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Вводная и весьКОС45–48 до северного заголовка;альбомная таблица46 полностью. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+        "audit": "datasets/sprint19_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Вводная и весьКОС45–48 до северного заголовка;альбомная таблица46 полностью. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+          "audit": "datasets/sprint19_note_audit.json"
+        }
       ]
     },
     {
@@ -7308,6 +7435,21 @@
       "themes": [
         "гидробиология",
         "Северный Байкал"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Северный заголовок48 доСеленги51;таблица49 полностью,продолжения50–51. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+        "audit": "datasets/sprint19_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Северный заголовок48 доСеленги51;таблица49 полностью,продолжения50–51. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+          "audit": "datasets/sprint19_note_audit.json"
+        }
       ]
     },
     {
@@ -7364,11 +7506,26 @@
       "themes": [
         "гидробиология",
         "Селенгинское мелководье"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Селенгинский заголовок51,таблица52,зоопланктон53 доМалогоМоря. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+        "audit": "datasets/sprint19_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Селенгинский заголовок51,таблица52,зоопланктон53 доМалогоМоря. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+          "audit": "datasets/sprint19_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/malo-more-hydrobiology.md",
-      "sha256": "d63deb80cb96ad65e20e2b723c32b21f3178388266b6c629d81d6638f76e3acd",
+      "sha256": "9e823320a9251faf98b0a2705cdf1e2ecb1d31a6bcd87dfde7829fcc863f5c01",
       "title": "2021: Малое море — два сезона, первая бентосная съёмка и несогласованный масштаб",
       "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
       "source_sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
@@ -7420,6 +7577,32 @@
       "themes": [
         "гидробиология",
         "Малое море"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "ЗаголовокМалогоМоря53,таблица53,весьтекст54 и окончаниебентоса55 доВыводов. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+        "audit": "datasets/sprint19_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "ЗаголовокМалогоМоря53,таблица53,весьтекст54 и окончаниебентоса55 доВыводов. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+          "audit": "datasets/sprint19_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/malo-more-hydrobiology.md",
+            "sha256": "d63deb80cb96ad65e20e2b723c32b21f3178388266b6c629d81d6638f76e3acd",
+            "path": "data/wiki_updates/versions/d63deb80cb96ad65e20e2b723c32b21f3178388266b6c629d81d6638f76e3acd.md"
+          },
+          "reason": "Связь с проверенным блоком2023"
+        }
       ]
     },
     {
@@ -7470,6 +7653,21 @@
         "Северный Байкал",
         "Селенгинское мелководье",
         "Малое море"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Все пять пунктовВыводов55 после окончаниябентосаМалогоМоря;соседнийдонныйтекст исключён. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+        "audit": "datasets/sprint19_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Все пять пунктовВыводов55 после окончаниябентосаМалогоМоря;соседнийдонныйтекст исключён. Полный именованный локальный блок; относительно1.1.1.4 partial.",
+          "audit": "datasets/sprint19_note_audit.json"
+        }
       ]
     },
     {

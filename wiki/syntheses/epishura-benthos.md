@@ -146,4 +146,10 @@
 
 [Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/kos-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint18_source_extracts.json) · [Расчёты](../../datasets/sprint18_recalculations.csv).
 
+## Исправление конспекта КОС2023 по первоисточнику
+
+Оригинальный подраздел КОС2023 указывает диапазон численности Epischura baicalensis0,2–53 тыс.экз./м³ и биомассы0,9–929мг/м³. В конспекте ошибочно стояло0,2–35:перестановка цифр исправлена с полным сохранением предыдущей версии. Это исправление производного текста,не изменение исходногоPDF или канонических наблюдений. Средние26,4/2,3/18,2 тыс.экз./м³ относятся марту/июню/августу;их нельзя смешивать с верхним пределом53 или с общим зоопланктоном других районов. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p49](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-49)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/kos-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint19_source_extracts.json) · [Расчёты](../../datasets/sprint19_recalculations.csv).
+
 <!-- HUMAN NOTES -->

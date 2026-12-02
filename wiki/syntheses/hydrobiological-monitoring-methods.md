@@ -151,4 +151,10 @@
 
 [Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint18_source_extracts.json) · [Расчёты](../../datasets/sprint18_recalculations.csv).
 
+## Проверка среднего трёх южных станций не разрешает календарь
+
+Южный район Култук—Слюдянка2023:простое среднее опубликованных станционных чисел(86+53+37)/3≈58,66667 тыс.экз./м³, масс(255+641+339)/3≈411,66667мг/м³. После округления они согласуются с табличными59/412,но это не доказывает исходные равные веса или точность измерений. Текст и итог называют август,заголовок таблицы —сентябрь. ПортКултук —отдельная программа:его57,5тыс.экз./м³/152мг/м³ не заменяют районную станцию86/255. Совпадение названия места не основание слияния записей. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p58](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-58) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p59](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-59) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p61](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-61) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p63](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-63)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/kultuk-slyudyanka-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint19_source_extracts.json) · [Расчёты](../../datasets/sprint19_recalculations.csv).
+
 <!-- HUMAN NOTES -->

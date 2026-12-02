@@ -84,4 +84,10 @@
 
 [Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint18_source_extracts.json) · [Расчёты](../../datasets/sprint18_recalculations.csv).
 
+## 2021 и2023: различаются календарь,география и донная программа
+
+Север2021 охватывает июнь–июль и сентябрь,110км² Томпуда—Котельниковский;макрозообентос не представлен в перечне программы и таблице этого подраздела. Север2023 описывает июнь/сентябрь,более110км² Гуликан—Котельниковский,четыре дополнительные осенние станции Слюдянский—Курла и Ван-Вин0,08м² для бентоса23–90/100–228м. Поэтому июнь–июль нельзя заменить июнем,а отсутствующий донный показатель2021 —нулём. Внутри2023 арифметика гетеротрофов227/100=2,27 не воспроизводит напечатанные2,7 раза;исходные числа и фраза сохранены до официального уточнения. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p48](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-48) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p49](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-49) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p51](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-51) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p50](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-50) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p53](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-53)
+
+[Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint19_source_extracts.json) · [Расчёты](../../datasets/sprint19_recalculations.csv).
+
 <!-- HUMAN NOTES -->

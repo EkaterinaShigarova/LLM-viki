@@ -117,4 +117,10 @@ Spirogyra2018 найдена в **9 из 12 бентосных проб**, в з
 
 [Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/selenga-shallows-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint17_source_extracts.json) · [Расчёты](../../datasets/sprint17_recalculations.csv).
 
+## Отсутствующие макробентосные значения2021 не интерполируются
+
+Селенгинский подраздел2021 содержит12 станций,бактериопланктон,фито-/зоопланктон и донную микрофлору;макрозообентос в перечислении отсутствует,в текущей колонке таблицы стоят тире. Ретроспективные значения2020 в той же таблице не становятся измерениями2021 и сохраняют конфликт масштаба1–50,1/19,1 при подписиэкз./м². Недостающий год не заполнен нулём или интерполяцией;метод Ван-Вина из2020/2023 не перенесён на отсутствующий результат2021. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p51](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-51) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p52](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-52)
+
+[Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/selenga-shallows-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint19_source_extracts.json) · [Расчёты](../../datasets/sprint19_recalculations.csv).
+
 <!-- HUMAN NOTES -->

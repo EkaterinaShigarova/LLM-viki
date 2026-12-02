@@ -61,4 +61,16 @@
 
 Для бентоса таблица 2021 подписана экз./м² и даёт 0,8–19,7/11,5; проза сообщает 839–19 725/11 479 экз./м². Масса в прозе 13,17–34,62/27,20 г/м², в таблице 13,2–34,6/27,2. Обе версии сохранены в конспекте и CSV: гипотеза пропущенного «тыс.» требует официального уточнения. Это препятствует прямому ряду бентоса 2021–2023. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p53](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-53) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p55](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-55)
 
+## Два сезона2021 и2023: разные направления фито- и зоопланктона
+
+На Малом Море отношение сентябрь/июнь2021 по числу фитопланктона1017,9/3118,6≈0,32640 и массе239,4/2090,5≈0,11452; для общего зоопланктона24,26/2,95≈8,22373 и194,74/70,64≈2,75680. В2023 соответствующие отношения фитопланктона≈0,72605/0,61870, зоопланктона29,4/9,8=3 и339/214,6≈1,57968. Это разные сезонные контрасты трёх названных станций,не временной лаг или доказанная пищевая связь. Общий зоопланктон не подменён отдельной эпишурой;9,8 прозы сохранено отдельно от округлённых10 таблицы2023. Неизвестны полная идентичность координат,горизонтов и весов,поэтому масса особи и причинный механизм не выводятся. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p54](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-54) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p57](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-57) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p58](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-58)
+
+[Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/malo-more-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint19_source_extracts.json) · [Расчёты](../../datasets/sprint19_recalculations.csv).
+
+## Сентябрьская публикационная последовательность не является монотонным трендом
+
+Сентябрьские средние Малого Моря дают2022/2021≈4,00236 по числу фитопланктона и≈4,30660 по массе;2023/2022≈0,41114 и≈0,28565. Для общего зоопланктона соответствующие отношения≈1,19538/0,80107 и≈1,01379/2,17308. Значения2022 взяты из ретроспективной таблицы2023 и не объявлены новыми независимыми пробами. Совпадение названий трёх станций и месяца допускает ограниченное описательное сравнение,но не подтверждает одинаковые глубины,протоколы и пространственные веса. Различные направления не образуют единого индекса благополучия пролива. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p54](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-54) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p56](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-56) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p58](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-58)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/malo-more-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint19_source_extracts.json) · [Расчёты](../../datasets/sprint19_recalculations.csv).
+
 <!-- HUMAN NOTES -->

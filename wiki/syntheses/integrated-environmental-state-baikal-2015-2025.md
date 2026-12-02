@@ -139,4 +139,10 @@
 
 [Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/north-baikal-hydrobiology.md) · [Источниковые таблицы и ограничения](../../datasets/sprint18_source_extracts.json) · [Расчёты](../../datasets/sprint18_recalculations.csv).
 
+## Гидробиологические проверки2021/2023: ограничение синтеза
+
+Подтверждённые районные блоки2021 и2023 сохраняют разные календарные программы,состав сообществ,появление донной съёмки Малого Моря2021 и расширение северной сети2023. Сезонное снижение фитопланктонных агрегатов при росте зоопланктонных не является доказанным трофическим откликом:нет согласованных первичных проб,лагов,пространственных весов и оценки неопределённости. Находка нитейSpirogyra в сетных пробах не равна площади донных зарослей. Эти материалы не доказывают влияние сообщества на запас омуля или единый многолетний тренд всего Байкала. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p54](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-54) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p55](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-55) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p50](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-50) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p56](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-56)
+
+[Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/hydrobiology-conclusions.md) · [Источниковые таблицы и ограничения](../../datasets/sprint19_source_extracts.json) · [Расчёты](../../datasets/sprint19_recalculations.csv).
+
 <!-- HUMAN NOTES -->
