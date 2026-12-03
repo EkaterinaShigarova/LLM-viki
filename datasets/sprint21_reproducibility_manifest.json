@@ -1,0 +1,603 @@
+{
+  "version": 1,
+  "reviewed_at": "2026-12-03",
+  "timezone": "Asia/Irkutsk",
+  "baseline_commit": "a64c4b2766bb3694f24ca69150ce707bcc8574b7",
+  "scientific_block_commit": "09ed50d08ed2c47af22299362ea1b324a1e84fde",
+  "final_commit_policy": "Finalisation commit contains this manifest and final report; its own SHA is reported after commit and verified against git ls-remote. No recursive self-hash.",
+  "review_kind": "original_source_reading_by_agent_not_independent_scientific_peer_review",
+  "backup": {
+    "local_directory": "/workspace/corpus-backup-sprint19",
+    "archive_count": 14,
+    "members": 2611,
+    "original_documents": 11,
+    "processed_files": 2411,
+    "previous_article_versions_in_snapshot": 183,
+    "recovery_metadata_files": 6,
+    "export_package": {
+      "path": "/workspace/corpus-backup-sprint19.zip",
+      "bytes": 1025158845,
+      "sha256": "eb63524f2ceacf8f32283986aa192de0b32e049122eff575ce906d4a1d95f8bd",
+      "external_copy_verified": false
+    },
+    "local_restore_verification_in_sprint19": {
+      "local_restore_test": "all archives actually extracted into a separate empty directory; all2611 restored file hashes and sizes verified",
+      "restored_members": 2611,
+      "external_export_status": "not_exported_local_preparation_only"
+    },
+    "latest_local_archive_verification": {
+      "archives_verified": 14,
+      "archive_names": [
+        "original-2015.tar",
+        "original-2016.tar",
+        "original-2017.tar",
+        "original-2018.tar",
+        "original-2019.tar",
+        "original-2020.tar",
+        "original-2021.tar",
+        "original-2022.tar",
+        "original-2023.tar",
+        "original-2024.tar",
+        "original-2025.tar",
+        "processed.tar.gz",
+        "article-versions.tar.gz",
+        "recovery-metadata.tar.gz"
+      ],
+      "method": "SHA256 and sizes of existing fourteen local archives;unchanged outer ZIP SHA256 and sidecar checked at sprint start. No repeat member extraction; full2611-member verification recorded in Sprint20.",
+      "prior_full_verification_manifest": "datasets/sprint20_reproducibility_manifest.json",
+      "members_rechecked_in_this_sprint": 0,
+      "external_copy_verified": false
+    },
+    "prior_full_member_verification_manifest": "datasets/sprint20_reproducibility_manifest.json",
+    "external_export_status": "not_exported_local_preparation_only",
+    "external_copy_verified": false,
+    "manifest": "datasets/sprint19_backup_manifest.json",
+    "restoration_instructions": "docs/CORPUS_BACKUP_RESTORE.md"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "pymupdf": "1.26.6"
+  },
+  "originals": [
+    {
+      "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+      "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+      "bytes": 388310570,
+      "pages": 372,
+      "document_year": 2015
+    },
+    {
+      "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+      "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+      "bytes": 100524952,
+      "pages": 374,
+      "document_year": 2022
+    },
+    {
+      "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+      "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+      "bytes": 19594529,
+      "pages": 414,
+      "document_year": 2023
+    },
+    {
+      "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+      "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+      "bytes": 30433910,
+      "pages": 353,
+      "document_year": 2024
+    },
+    {
+      "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+      "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+      "bytes": 14878852,
+      "pages": 348,
+      "document_year": 2019
+    },
+    {
+      "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+      "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+      "bytes": 12640593,
+      "pages": 361,
+      "document_year": 2020
+    },
+    {
+      "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
+      "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
+      "bytes": 25328698,
+      "pages": 372,
+      "document_year": 2021
+    },
+    {
+      "source_id": "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ",
+      "sha256": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
+      "bytes": 8079399,
+      "pages": 342,
+      "document_year": 2018
+    },
+    {
+      "source_id": "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr",
+      "sha256": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
+      "bytes": 237121292,
+      "pages": 341,
+      "document_year": 2017
+    },
+    {
+      "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
+      "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
+      "bytes": 103039770,
+      "pages": 374,
+      "document_year": 2016
+    },
+    {
+      "source_id": "official-b4e3fcfe0e41e26ea03b",
+      "sha256": "f42cd72201a7bb8652d10a571c5f472e9f9bd738d78939d676b13d0ee6146920",
+      "bytes": 16075454,
+      "pages": 227,
+      "document_year": 2025
+    }
+  ],
+  "script_sha256": {
+    "scripts/backup_corpus.py": "4b9a72670336ef4bff81e85ac2a42ee81b3457eec283d43661586899d0166f62",
+    "scripts/build_sprint21.py": "c1f505d7c15eda0b238d488a0a74ff86516e6cada6669a8f5f92cfe7daa72030",
+    "scripts/verify_sprint21_reproducibility.py": "4688f0907272bc6a17dd7ebdf5f96dbb898a76305df8757c2a6b18608fc274e5",
+    "tests/test_sprint21.py": "86f951d72f955b426633719675820e452c80d90313254a5576b2807e600b5680",
+    "scripts/build_knowledge.py": "5543d4dffc8135bc552b598f75cf4b4358e874cfbfee53fdd6d92aea961e2e2d",
+    "scripts/build_sprint11_coverage.py": "6ce21e9cfb0875d6df701182272b4a8f60907c3a085eab543da68774d2858e02",
+    "scripts/build_sprint12_data.py": "4c03c0369c3d5566933e910dc975422213259ba44d980d82ca2ef59ea1612fed",
+    "scripts/build_sprint13.py": "7dcbe3a7f2fdc3d9fdb8d26a4bf1f81b1ada985ab2b785ca0fd4fedd3027d0f6",
+    "scripts/build_sprint14.py": "5225a581ab741202e07715aeea288894c39f20784efde489a846ef7f9c275ad2",
+    "scripts/build_sprint15.py": "1cb07059f3f7836861915391cbcc0636d1e43c0b85d57e77e119cbc1abdd1f9c",
+    "scripts/build_sprint16.py": "cfc9009b86f91e5e864b0a599963f69baeb21a762144923c0b67d75eaf8d07da",
+    "scripts/build_sprint17.py": "f98f2b6fc8486b87afd494dc7cc7d9a129656c17d5c9ff1fd767d41fcdbdcda8",
+    "scripts/build_sprint18.py": "e7ce97d153627679391ccbb5c47610c7e9e52d2ff1472c2dbfac2dfaed42b17f",
+    "scripts/build_sprint19.py": "9aa6daa7b8febfb61dc820e072bcc53c3f00374bd377b5da12e46bc1f0717495",
+    "scripts/build_sprint20.py": "dfad2963f760e96ebd7289a97051088819503e323b72b6c004856fcc20948dbf",
+    "scripts/build_multiyear_data.py": "8cfdd13126afc8a0a1c893556d8f0b0dfdc07687d57722c474b151f4480cc36b"
+  },
+  "input_file_sha256": {
+    "config/sources.json": "298e339a85f31668cd0668012119796f8be331436faafe185a11861e81e7aa51",
+    "config/sprint21_baseline.json": "b6f2c6a6bd8d6e6769f4f7e1fcdd05a79fbee1ff83261832fb8bf129111a40da",
+    "datasets/knowledge_notes.json": "57228809d63b283531bf170958ef3c417036d09df3d995d5fd3ce9fba7cefdf8",
+    "datasets/scientific_review_claims.json": "4f2a939b3ac5bf0531021da0d7dc6f396ea06724d1286ea45e8f3ffc38dac46e",
+    "datasets/scientific_review.json": "820a54a4201bbf816ad4c610ba5f48c1404abf8a748faaea2c22cd3a55469ec3",
+    "datasets/article_provenance.json": "4f31183a94db94729fae5e858a9675e9297312a82177943103968d8d8b5c65ab",
+    "datasets/sprint20_review_queue.csv": "84ccfcd686f7e3b131e524d381328329be83c1d24c123f9856d841b42a7a4380",
+    "datasets/sprint11_note_scope_audit.csv": "8bbea21cf33ad69ea4c1170ddbc74de73eff65bbd6a7e7c4d27e0bbd4fa3739b",
+    "datasets/sprint21_note_audit.json": "6a5594bffd1eec114c00eff25fdb06f2eaba12228614fead1ea3f4398a32079b",
+    "datasets/sprint21_source_extracts.json": "4fce7006acab1de56ffef01ed93d1f5232e1c0807cbc2d8353270eed20380ca1",
+    "datasets/sprint19_backup_manifest.json": "49e900005e9c03dba77c478473bb5fa5286299ae1918ea83968c585e1c87dbf3"
+  },
+  "output_file_sha256": {
+    "datasets/sprint21_comparability.csv": "451c7c270cb0c56db4f881c486ae55c8aff3d2027b8a7d7c4458ce2f5c94f275",
+    "datasets/sprint21_evidence_chain.csv": "d9cdc6fe63504f8a64b15639c29d098905617073fc5b925c852e41036e0ed62b",
+    "datasets/sprint21_note_audit.csv": "dcc2a10192d03511be8f7b1f16f9ead656cdea361510bf5f63fa79d3a561b43d",
+    "datasets/sprint21_note_audit.json": "6a5594bffd1eec114c00eff25fdb06f2eaba12228614fead1ea3f4398a32079b",
+    "datasets/sprint21_publication_records.csv": "12211fe3b80d7163ad9ffebaec0e998da801b5cd5b9de27302de5be4e39df1a7",
+    "datasets/sprint21_recalculations.csv": "ad3406547d2900f9d6e3277558d44529376c4d561efc7fef2a5f441626ca2c5b",
+    "datasets/sprint21_review_queue.csv": "db43c3e05e043aac39383cfb4c552f8e221013f555280eb25ab93ea2aedb080b",
+    "datasets/sprint21_source_extracts.json": "4fce7006acab1de56ffef01ed93d1f5232e1c0807cbc2d8353270eed20380ca1",
+    "datasets/sprint21_visual_inventory.csv": "8fe273c6a03b8549d2623f7c79945e10ba42ae0e40b1e2303770036bc2f6f304",
+    "docs/CORPUS_BACKUP_RESTORE.md": "a34932eee953939129fb55eed95e372a093c8ea3fae2345e15c0cf4060982289",
+    "docs/LLM_VIKI_1_0_SCOPE.md": "e3efed9703f9b393102a956901bcfed4c4344e3f6daea8c69fbb17a75260b72f",
+    "docs/LLM_VIKI_COMPLETION_CRITERIA.md": "6b07fc81cc805aadd6f99f50fde2cbf60d644230d3db7a3471c5e071a4cdc3ed",
+    "docs/REMAINING.md": "86984a6d99ec4d6d9caa699091382a6f4a5fd22fe6dab05e45a0bcd904899841",
+    "docs/SPRINT_21_ANTHROPOGENIC_IMPACT_AND_CORPUS_VERIFICATION.md": "b940c02988cc1b6c67b5f7a4a65e9714411fee66856ed2b74300680a14d04546"
+  },
+  "counts": {
+    "notes_total": 174,
+    "notes_checked_in_sprint": 11,
+    "notes_supplemented": 8,
+    "notes_body_unchanged_in_batch": 3,
+    "new_notes": 0,
+    "articles_total": 49,
+    "articles_expanded": 9,
+    "new_articles": 0,
+    "physical_source_pages_read_in_bounded_scopes": 55,
+    "visual_pdf_pages_in_scopes": 55,
+    "boundary_only_pages": [
+      {
+        "year": 2023,
+        "page": 252
+      }
+    ],
+    "new_audit_documents": 1,
+    "original_documents_integrity_checked": 11,
+    "distinct_tabular_blocks": 36,
+    "table_count_rule": "Continuations counted once;two distinct tourism tables share printed number1.3.8.1 and remain separate by page/scope.",
+    "distinct_scientific_figures_in_scopes": 3,
+    "analytical_publication_inputs": 65,
+    "new_independent_measurements": 0,
+    "calculations": 23,
+    "comparability_decisions": 16,
+    "new_figures": 0,
+    "notes_complete": 48,
+    "notes_partial": 111,
+    "notes_uncertain": 15,
+    "historical138_cohort_reviewed": 123,
+    "selected_claims": 735,
+    "claim_source_references": 1980,
+    "new_selected_claims": 10,
+    "new_claim_source_references": 34,
+    "legacy_observations": 168,
+    "canonical_rows": 6413,
+    "local_archives": 231,
+    "human_notes": 90,
+    "candidate_release_files": 223,
+    "navigation_rows": 745,
+    "navigation_statuses": {
+      "indexed_only": 486,
+      "partial": 86,
+      "complete": 48,
+      "uncertain": 125
+    },
+    "pending_notes_registered_unique_physical_pages": 82
+  },
+  "checks": {
+    "lint": {
+      "errors": [],
+      "warnings": [
+        "year 2003: no title-verified processed source",
+        "year 2004: no title-verified processed source",
+        "year 2005: no title-verified processed source",
+        "year 2006: no title-verified processed source",
+        "year 2007: no title-verified processed source",
+        "year 2008: no title-verified processed source",
+        "year 2009: no title-verified processed source",
+        "year 2010: no title-verified processed source",
+        "year 2011: no title-verified processed source",
+        "year 2012: no title-verified processed source",
+        "year 2013: no title-verified processed source",
+        "year 2014: no title-verified processed source",
+        "year 2026: no title-verified processed source"
+      ],
+      "pages": 268,
+      "observations": 168
+    },
+    "science": {
+      "scientific_data": {
+        "errors": [],
+        "unique_source_excerpts": 239,
+        "checked_local_excerpts": 239,
+        "source_pdf_checksums": 11,
+        "source_fact_cards": 17,
+        "expert_review": false
+      },
+      "article_claims": {
+        "errors": [],
+        "warnings": [],
+        "articles_reviewed": 49,
+        "claims_reviewed": 735,
+        "evidence_references": 1980,
+        "checked_local_references": 1980,
+        "articles_pending": 0
+      },
+      "encyclopedia": {
+        "articles": 49,
+        "article_page_references": 1261,
+        "unique_source_pages": 510,
+        "documents": 11,
+        "years": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "citation_occurrences": 2114,
+        "checked_local_references": 1261,
+        "errors": []
+      },
+      "retained_drafts_and_candidates": {
+        "errors": [],
+        "drafts": 2,
+        "source_excerpts": 18,
+        "checked_local_excerpts": 18,
+        "pdf_checksums_checked": 8,
+        "editorial_candidates": 3,
+        "evidence_blocks": 11,
+        "curated_quantities": 21,
+        "historical_reviews_on_changed_article": 4,
+        "published": false,
+        "expert_review": false
+      }
+    },
+    "knowledge": {
+      "notes": {
+        "errors": [],
+        "notes": 174,
+        "documents_with_notes": 11,
+        "distinct_physical_pages_with_notes": 546,
+        "checked_local_note_references": 659,
+        "full_document_completeness_established": false,
+        "expert_review": false
+      },
+      "wiki": {
+        "errors": [],
+        "warnings": [
+          "year 2003: no title-verified processed source",
+          "year 2004: no title-verified processed source",
+          "year 2005: no title-verified processed source",
+          "year 2006: no title-verified processed source",
+          "year 2007: no title-verified processed source",
+          "year 2008: no title-verified processed source",
+          "year 2009: no title-verified processed source",
+          "year 2010: no title-verified processed source",
+          "year 2011: no title-verified processed source",
+          "year 2012: no title-verified processed source",
+          "year 2013: no title-verified processed source",
+          "year 2014: no title-verified processed source",
+          "year 2026: no title-verified processed source"
+        ],
+        "pages": 268,
+        "observations": 168
+      }
+    },
+    "evidence": {
+      "reviewed_rows": 168,
+      "checked_against_local_pages": 168,
+      "unavailable_pages": 0,
+      "errors": []
+    }
+  },
+  "unit_tests": {
+    "total": 153,
+    "passed": 152,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "skip_details": [
+      "test_raster_recognition (test_ocr.OCR.test_raster_recognition) ... skipped 'Tesseract rus model is not installed'"
+    ]
+  },
+  "reproduction": {
+    "method": "Two independent temporary directories plus worktree comparison; strict local original evidence. Hand-checked JSON inputs are preserved, not re-generated as scientific evidence.",
+    "result": {
+      "notes_checked": 11,
+      "notes_pending": 15,
+      "complete": 2,
+      "publication_records": 65,
+      "calculations": 23,
+      "comparisons": 16,
+      "unique_pages": 55,
+      "tables": 36,
+      "figures": 3
+    },
+    "byte_identical_outputs": {
+      "datasets/sprint21_note_audit.csv": "dcc2a10192d03511be8f7b1f16f9ead656cdea361510bf5f63fa79d3a561b43d",
+      "datasets/sprint21_publication_records.csv": "12211fe3b80d7163ad9ffebaec0e998da801b5cd5b9de27302de5be4e39df1a7",
+      "datasets/sprint21_evidence_chain.csv": "d9cdc6fe63504f8a64b15639c29d098905617073fc5b925c852e41036e0ed62b",
+      "datasets/sprint21_visual_inventory.csv": "8fe273c6a03b8549d2623f7c79945e10ba42ae0e40b1e2303770036bc2f6f304",
+      "datasets/sprint21_comparability.csv": "451c7c270cb0c56db4f881c486ae55c8aff3d2027b8a7d7c4458ce2f5c94f275",
+      "datasets/sprint21_review_queue.csv": "db43c3e05e043aac39383cfb4c552f8e221013f555280eb25ab93ea2aedb080b",
+      "datasets/sprint21_recalculations.csv": "ad3406547d2900f9d6e3277558d44529376c4d561efc7fef2a5f441626ca2c5b"
+    },
+    "input_json_sha256": {
+      "datasets/sprint21_note_audit.json": "6a5594bffd1eec114c00eff25fdb06f2eaba12228614fead1ea3f4398a32079b",
+      "datasets/sprint21_source_extracts.json": "4fce7006acab1de56ffef01ed93d1f5232e1c0807cbc2d8353270eed20380ca1"
+    },
+    "preserved": {
+      "baseline_archives": 209,
+      "human_notes": 90,
+      "canonical": {
+        "datasets/multiyear_environmental_records.csv": "1ca4de04594d1c3c28dca8d41f3346cc5023b04c1f40befd89eceb180d95942f",
+        "datasets/multiyear_activity_statistics.csv": "5956940ff113a315b1edf739a3e569d8922eea998e9ecb9d12c7d302b6385280",
+        "datasets/multiyear_social_statistics.csv": "76246d1a67aafd00f039334b00ed05856bc7b5214d9b967776d61a314e23d9e3",
+        "datasets/multiyear_estimates.csv": "3ddba88afc2fcbcd5411e50072293bc6ae4bf1dc9a89d2d6ed11ae97409e53c7"
+      },
+      "observations": {
+        "datasets/observations.json": "5f97f74152f4446435c852ce9b3dfae659603138111068f862a6d6a830071c83",
+        "datasets/observations.csv": "5842e64eed4a5d8b588706359f7f821ae712302a55f9b630a6597cbf210587cb"
+      },
+      "modified_text_full_versions": {
+        "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/social-context.md": {
+          "before_sha256": "f8703b6b46099e5bc17d4251b02e4b4f2a8a69b60c4e81b1e828e05102a98fa5",
+          "after_sha256": "c0149b5e01133c8b8dafece65b4b475c454f8d77edf3ef93062e34a37362fb09",
+          "archive": "data/wiki_updates/versions/f8703b6b46099e5bc17d4251b02e4b4f2a8a69b60c4e81b1e828e05102a98fa5.md"
+        },
+        "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md": {
+          "before_sha256": "0d3d313c313227276afbf03b15a4df4719d7339f3201d2bbdca2f2d998928b75",
+          "after_sha256": "e6e1be4d9069082bd44bc893981304e01184432e267bde6178f0644077888095",
+          "archive": "data/wiki_updates/versions/0d3d313c313227276afbf03b15a4df4719d7339f3201d2bbdca2f2d998928b75.md"
+        },
+        "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/agriculture.md": {
+          "before_sha256": "16a4765eca987ffb77429253525b7417d877e9e3a354e4a8782acff9dab0e967",
+          "after_sha256": "f42e5609ff199ed4e2db30cbd35500208bc351aea8e3dbcabb766a1a7c9e5595",
+          "archive": "data/wiki_updates/versions/16a4765eca987ffb77429253525b7417d877e9e3a354e4a8782acff9dab0e967.md"
+        },
+        "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/municipal-services.md": {
+          "before_sha256": "1ca9c3fb1685c9f28b35dbacf326e9df02a5ae1f2554fc1206fb1e015eb53c3c",
+          "after_sha256": "f348c42479d3e69e27c3505883e0fc0aff5749c4ba3ee0226f6a2d3eeba9d91b",
+          "archive": "data/wiki_updates/versions/1ca9c3fb1685c9f28b35dbacf326e9df02a5ae1f2554fc1206fb1e015eb53c3c.md"
+        },
+        "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/tourism.md": {
+          "before_sha256": "064ab24400308ca76856b12b31a0a83c5d57a54b659c3a9b76975c02d2e938ec",
+          "after_sha256": "b04a191d44f60bd51da91aad81c7fccf26d8a387cb99a863f7c8c2da062d3166",
+          "archive": "data/wiki_updates/versions/064ab24400308ca76856b12b31a0a83c5d57a54b659c3a9b76975c02d2e938ec.md"
+        },
+        "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/transport.md": {
+          "before_sha256": "322b0dcbe4c7731d8284391f174b7ec300210216a054e33401315b68d93fb3ed",
+          "after_sha256": "d47713f58f80cc5a19bb3f9cf138c22189b5e191af3694191f8704b81df6aa3d",
+          "archive": "data/wiki_updates/versions/322b0dcbe4c7731d8284391f174b7ec300210216a054e33401315b68d93fb3ed.md"
+        },
+        "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/fishery.md": {
+          "before_sha256": "664531a17b96c7a2654aaf62bac5ca76cdfccb182e3bac584adffe9334d6195c",
+          "after_sha256": "7cb03b3b0e8a3bc3e13ead9b40652f2496d4fc5131651b15fb9a7bcf6e4636b4",
+          "archive": "data/wiki_updates/versions/664531a17b96c7a2654aaf62bac5ca76cdfccb182e3bac584adffe9334d6195c.md"
+        },
+        "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hunting.md": {
+          "before_sha256": "ffa78a79a1be112ad016ac4bba88e996a0419b82b7210af7fe38b4b5c1bced2f",
+          "after_sha256": "b1f3fd38ce96cb85cd29d4d7972b5a72b168f5f028eae83e49644c52f6b01591",
+          "archive": "data/wiki_updates/versions/ffa78a79a1be112ad016ac4bba88e996a0419b82b7210af7fe38b4b5c1bced2f.md"
+        },
+        "wiki/syntheses/fish-and-biodiversity.md": {
+          "before_sha256": "d92afbadfc2edbfbc07d784a720b337d7b0ad8c6cf024c416523deebd09e4533",
+          "after_sha256": "ba49f6460e2c2bed815b8cbce802a0dfb0ae9f8e2c241b0be9c58d7124d0b052",
+          "archive": "data/wiki_updates/versions/d92afbadfc2edbfbc07d784a720b337d7b0ad8c6cf024c416523deebd09e4533.md"
+        },
+        "wiki/syntheses/fish-artificial-reproduction.md": {
+          "before_sha256": "36837255a0c81ec75eeafa3421ce2d87a761a473faff66ec22af07d8668778f0",
+          "after_sha256": "e8e6291d499ad26469ee7b0410ace8febac4672967944e5757cf78632a01fc29",
+          "archive": "data/wiki_updates/versions/36837255a0c81ec75eeafa3421ce2d87a761a473faff66ec22af07d8668778f0.md"
+        },
+        "wiki/syntheses/hunting-resources-irkutsk-bpt.md": {
+          "before_sha256": "fd1a611c4d267171d9d0b883e22aaaec82bac57d06aee671312f980f02d2a809",
+          "after_sha256": "aafad82cbd8c866843134ea2f52fc2cd0da44f524513257babaa26539aa34c52",
+          "archive": "data/wiki_updates/versions/fd1a611c4d267171d9d0b883e22aaaec82bac57d06aee671312f980f02d2a809.md"
+        },
+        "wiki/syntheses/municipal-wastewater.md": {
+          "before_sha256": "7502660e6a1f3c5c8e35f1930e0811b878416905fd94f4ab1f876b0daf858b5f",
+          "after_sha256": "9d69d37e1528049eb1f021f7d123ba2845f86c4bc03ae77c14d3405c19f1674c",
+          "archive": "data/wiki_updates/versions/7502660e6a1f3c5c8e35f1930e0811b878416905fd94f4ab1f876b0daf858b5f.md"
+        },
+        "wiki/syntheses/tourism-pressure.md": {
+          "before_sha256": "38ba70c705d9f4064cfad25d29f38b7e236241cbb05877d9e7ea2e2482d147b4",
+          "after_sha256": "822adccbd4da03b7e3ab260703471de42a6ca000f0a866e761ae97871c5445d0",
+          "archive": "data/wiki_updates/versions/38ba70c705d9f4064cfad25d29f38b7e236241cbb05877d9e7ea2e2482d147b4.md"
+        },
+        "wiki/syntheses/environmental-governance-baikal.md": {
+          "before_sha256": "21a8eae4e8c9fd9c95bab135a1ea1bbf568f333e2c4ee1538c8a5410446b5938",
+          "after_sha256": "c81d444061b0e539d7d5e37cf541e24f030e7f2cb740c837eb15edf700ffc56a",
+          "archive": "data/wiki_updates/versions/21a8eae4e8c9fd9c95bab135a1ea1bbf568f333e2c4ee1538c8a5410446b5938.md"
+        },
+        "wiki/syntheses/anthropogenic-pressure-baikal.md": {
+          "before_sha256": "875da2c1ab03642a47c7089ec4fba02093b6d4f2897806cbe486fb26e9d8a284",
+          "after_sha256": "e04aa11bc0933b08c97a0e74b72710da1dfcb9c9949e850255681926792661ab",
+          "archive": "data/wiki_updates/versions/875da2c1ab03642a47c7089ec4fba02093b6d4f2897806cbe486fb26e9d8a284.md"
+        },
+        "wiki/syntheses/integrated-environmental-state-baikal-2015-2025.md": {
+          "before_sha256": "5879e6e84bfd1d3221a4e013669986b5dc880bb83260f411373f96338d7d6e7b",
+          "after_sha256": "d5d216ecdbbd3cf57d2d2dc018513ab78d5e85219cdec378f4b81bee974e028a",
+          "archive": "data/wiki_updates/versions/5879e6e84bfd1d3221a4e013669986b5dc880bb83260f411373f96338d7d6e7b.md"
+        },
+        "wiki/syntheses/environmental-outcomes-baikal.md": {
+          "before_sha256": "b110cdef47c00e29c4df62dd56e742f20d534ba872b58dc10f324c9c527b87c8",
+          "after_sha256": "1cc0b9b1defdd3fc449b4b096a73ee2a0f46b40dc386111058c25babfe92349c",
+          "archive": "data/wiki_updates/versions/b110cdef47c00e29c4df62dd56e742f20d534ba872b58dc10f324c9c527b87c8.md"
+        }
+      }
+    }
+  },
+  "preservation": {
+    "baseline_archives": 209,
+    "human_notes": 90,
+    "canonical": {
+      "datasets/multiyear_environmental_records.csv": "1ca4de04594d1c3c28dca8d41f3346cc5023b04c1f40befd89eceb180d95942f",
+      "datasets/multiyear_activity_statistics.csv": "5956940ff113a315b1edf739a3e569d8922eea998e9ecb9d12c7d302b6385280",
+      "datasets/multiyear_social_statistics.csv": "76246d1a67aafd00f039334b00ed05856bc7b5214d9b967776d61a314e23d9e3",
+      "datasets/multiyear_estimates.csv": "3ddba88afc2fcbcd5411e50072293bc6ae4bf1dc9a89d2d6ed11ae97409e53c7"
+    },
+    "observations": {
+      "datasets/observations.json": "5f97f74152f4446435c852ce9b3dfae659603138111068f862a6d6a830071c83",
+      "datasets/observations.csv": "5842e64eed4a5d8b588706359f7f821ae712302a55f9b630a6597cbf210587cb"
+    },
+    "modified_text_full_versions": {
+      "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/social-context.md": {
+        "before_sha256": "f8703b6b46099e5bc17d4251b02e4b4f2a8a69b60c4e81b1e828e05102a98fa5",
+        "after_sha256": "c0149b5e01133c8b8dafece65b4b475c454f8d77edf3ef93062e34a37362fb09",
+        "archive": "data/wiki_updates/versions/f8703b6b46099e5bc17d4251b02e4b4f2a8a69b60c4e81b1e828e05102a98fa5.md"
+      },
+      "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md": {
+        "before_sha256": "0d3d313c313227276afbf03b15a4df4719d7339f3201d2bbdca2f2d998928b75",
+        "after_sha256": "e6e1be4d9069082bd44bc893981304e01184432e267bde6178f0644077888095",
+        "archive": "data/wiki_updates/versions/0d3d313c313227276afbf03b15a4df4719d7339f3201d2bbdca2f2d998928b75.md"
+      },
+      "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/agriculture.md": {
+        "before_sha256": "16a4765eca987ffb77429253525b7417d877e9e3a354e4a8782acff9dab0e967",
+        "after_sha256": "f42e5609ff199ed4e2db30cbd35500208bc351aea8e3dbcabb766a1a7c9e5595",
+        "archive": "data/wiki_updates/versions/16a4765eca987ffb77429253525b7417d877e9e3a354e4a8782acff9dab0e967.md"
+      },
+      "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/municipal-services.md": {
+        "before_sha256": "1ca9c3fb1685c9f28b35dbacf326e9df02a5ae1f2554fc1206fb1e015eb53c3c",
+        "after_sha256": "f348c42479d3e69e27c3505883e0fc0aff5749c4ba3ee0226f6a2d3eeba9d91b",
+        "archive": "data/wiki_updates/versions/1ca9c3fb1685c9f28b35dbacf326e9df02a5ae1f2554fc1206fb1e015eb53c3c.md"
+      },
+      "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/tourism.md": {
+        "before_sha256": "064ab24400308ca76856b12b31a0a83c5d57a54b659c3a9b76975c02d2e938ec",
+        "after_sha256": "b04a191d44f60bd51da91aad81c7fccf26d8a387cb99a863f7c8c2da062d3166",
+        "archive": "data/wiki_updates/versions/064ab24400308ca76856b12b31a0a83c5d57a54b659c3a9b76975c02d2e938ec.md"
+      },
+      "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/transport.md": {
+        "before_sha256": "322b0dcbe4c7731d8284391f174b7ec300210216a054e33401315b68d93fb3ed",
+        "after_sha256": "d47713f58f80cc5a19bb3f9cf138c22189b5e191af3694191f8704b81df6aa3d",
+        "archive": "data/wiki_updates/versions/322b0dcbe4c7731d8284391f174b7ec300210216a054e33401315b68d93fb3ed.md"
+      },
+      "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/fishery.md": {
+        "before_sha256": "664531a17b96c7a2654aaf62bac5ca76cdfccb182e3bac584adffe9334d6195c",
+        "after_sha256": "7cb03b3b0e8a3bc3e13ead9b40652f2496d4fc5131651b15fb9a7bcf6e4636b4",
+        "archive": "data/wiki_updates/versions/664531a17b96c7a2654aaf62bac5ca76cdfccb182e3bac584adffe9334d6195c.md"
+      },
+      "wiki/notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hunting.md": {
+        "before_sha256": "ffa78a79a1be112ad016ac4bba88e996a0419b82b7210af7fe38b4b5c1bced2f",
+        "after_sha256": "b1f3fd38ce96cb85cd29d4d7972b5a72b168f5f028eae83e49644c52f6b01591",
+        "archive": "data/wiki_updates/versions/ffa78a79a1be112ad016ac4bba88e996a0419b82b7210af7fe38b4b5c1bced2f.md"
+      },
+      "wiki/syntheses/fish-and-biodiversity.md": {
+        "before_sha256": "d92afbadfc2edbfbc07d784a720b337d7b0ad8c6cf024c416523deebd09e4533",
+        "after_sha256": "ba49f6460e2c2bed815b8cbce802a0dfb0ae9f8e2c241b0be9c58d7124d0b052",
+        "archive": "data/wiki_updates/versions/d92afbadfc2edbfbc07d784a720b337d7b0ad8c6cf024c416523deebd09e4533.md"
+      },
+      "wiki/syntheses/fish-artificial-reproduction.md": {
+        "before_sha256": "36837255a0c81ec75eeafa3421ce2d87a761a473faff66ec22af07d8668778f0",
+        "after_sha256": "e8e6291d499ad26469ee7b0410ace8febac4672967944e5757cf78632a01fc29",
+        "archive": "data/wiki_updates/versions/36837255a0c81ec75eeafa3421ce2d87a761a473faff66ec22af07d8668778f0.md"
+      },
+      "wiki/syntheses/hunting-resources-irkutsk-bpt.md": {
+        "before_sha256": "fd1a611c4d267171d9d0b883e22aaaec82bac57d06aee671312f980f02d2a809",
+        "after_sha256": "aafad82cbd8c866843134ea2f52fc2cd0da44f524513257babaa26539aa34c52",
+        "archive": "data/wiki_updates/versions/fd1a611c4d267171d9d0b883e22aaaec82bac57d06aee671312f980f02d2a809.md"
+      },
+      "wiki/syntheses/municipal-wastewater.md": {
+        "before_sha256": "7502660e6a1f3c5c8e35f1930e0811b878416905fd94f4ab1f876b0daf858b5f",
+        "after_sha256": "9d69d37e1528049eb1f021f7d123ba2845f86c4bc03ae77c14d3405c19f1674c",
+        "archive": "data/wiki_updates/versions/7502660e6a1f3c5c8e35f1930e0811b878416905fd94f4ab1f876b0daf858b5f.md"
+      },
+      "wiki/syntheses/tourism-pressure.md": {
+        "before_sha256": "38ba70c705d9f4064cfad25d29f38b7e236241cbb05877d9e7ea2e2482d147b4",
+        "after_sha256": "822adccbd4da03b7e3ab260703471de42a6ca000f0a866e761ae97871c5445d0",
+        "archive": "data/wiki_updates/versions/38ba70c705d9f4064cfad25d29f38b7e236241cbb05877d9e7ea2e2482d147b4.md"
+      },
+      "wiki/syntheses/environmental-governance-baikal.md": {
+        "before_sha256": "21a8eae4e8c9fd9c95bab135a1ea1bbf568f333e2c4ee1538c8a5410446b5938",
+        "after_sha256": "c81d444061b0e539d7d5e37cf541e24f030e7f2cb740c837eb15edf700ffc56a",
+        "archive": "data/wiki_updates/versions/21a8eae4e8c9fd9c95bab135a1ea1bbf568f333e2c4ee1538c8a5410446b5938.md"
+      },
+      "wiki/syntheses/anthropogenic-pressure-baikal.md": {
+        "before_sha256": "875da2c1ab03642a47c7089ec4fba02093b6d4f2897806cbe486fb26e9d8a284",
+        "after_sha256": "e04aa11bc0933b08c97a0e74b72710da1dfcb9c9949e850255681926792661ab",
+        "archive": "data/wiki_updates/versions/875da2c1ab03642a47c7089ec4fba02093b6d4f2897806cbe486fb26e9d8a284.md"
+      },
+      "wiki/syntheses/integrated-environmental-state-baikal-2015-2025.md": {
+        "before_sha256": "5879e6e84bfd1d3221a4e013669986b5dc880bb83260f411373f96338d7d6e7b",
+        "after_sha256": "d5d216ecdbbd3cf57d2d2dc018513ab78d5e85219cdec378f4b81bee974e028a",
+        "archive": "data/wiki_updates/versions/5879e6e84bfd1d3221a4e013669986b5dc880bb83260f411373f96338d7d6e7b.md"
+      },
+      "wiki/syntheses/environmental-outcomes-baikal.md": {
+        "before_sha256": "b110cdef47c00e29c4df62dd56e742f20d534ba872b58dc10f324c9c527b87c8",
+        "after_sha256": "1cc0b9b1defdd3fc449b4b096a73ee2a0f46b40dc386111058c25babfe92349c",
+        "archive": "data/wiki_updates/versions/b110cdef47c00e29c4df62dd56e742f20d534ba872b58dc10f324c9c527b87c8.md"
+      }
+    }
+  },
+  "limitations": [
+    "Backup remains locally prepared;external export and integrity outside Cloud are NOT confirmed.",
+    "Backup snapshot contains183article versions beforeSprint19,not all current231local versions;new Markdown source versions remain recoverable from Git history.",
+    "65analytical inputs select published aggregates,prose estimates and plans,not independent measurements or canonical additions.",
+    "Two named sections complete;other nine legacy notes remain selective relative to parents. No full-document completion.",
+    "Fifteen pending notes,including2025toxicants,not reviewed in this sprint.",
+    "Ten source mirrors remain unverified in origin;2025 is a different national-review document type.",
+    "One derived Wiki error corrected;unresolved original-publication conflicts retained. No official errata or primary journals obtained.",
+    "Historical manifests snapshot their original commits;current derived views legitimately change.",
+    "Multiyear dataset registry is rebuilt after this manifest and excluded from output hashes to avoid a checksum cycle.",
+    "One OCR test skipped for unavailable Tesseract rus;selected sources read through native text and original images.",
+    "No new plots or scientifically homogeneous time series created;plot reproduction is not applicable to new outputs. Existing graph inputs and files retained.",
+    "Two hand-checked source JSON inputs are preserved and hashed,not regenerated as scientific evidence. Seven CSV outputs rebuilt byte-identically in independent directories.",
+    "Full source coverage,causal effects,independent peer review and release1.0 are not claimed."
+  ]
+}
