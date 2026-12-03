@@ -42,4 +42,10 @@
 
 [Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/protected-area-tourism.md) · [Источниковые таблицы и ограничения](../../datasets/sprint14_source_tables.json) · [Расчёты](../../datasets/sprint14_arithmetic_checks.csv).
 
+## Свалки ООПТ: площадь объекта и выполненная часть
+
+В докладе 2022 года девять ликвидированных свалок в ЦЭЗ на ООПТ имеют общую площадь 28,9 га; превышение плана на 12,7 га арифметически соответствует плану 16,2 га. Для свалки в Тункинском национальном парке отдельно названы площадь объекта 15,9 га и более 5 га очищенной части на конец 2022 года. Повтор этих сообщений в итогах доклада не является новыми объектами. Поздняя ретроспектива относит ликвидацию свалки у села Талое к 2023 году, а проект пади Талая к подготовке документации. Охранный статус территории, площадь работ и сообщение об уборке не устанавливают приживаемость растительности, остаточное загрязнение почв или улучшение качества воды без последующего мониторинга. [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p256](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-256) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p261](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-261) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p229](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-229) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p230](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-230)
+
+[Подробный конспект](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/construction-readiness-and-mine-water.md) · [Источниковые таблицы и ограничения](../../datasets/sprint22_source_extracts.json) · [Расчёты](../../datasets/sprint22_recalculations.csv).
+
 <!-- HUMAN NOTES -->

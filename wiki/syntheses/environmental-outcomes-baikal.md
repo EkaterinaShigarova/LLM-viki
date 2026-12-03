@@ -58,4 +58,16 @@
 
 [Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
 
+## Рекультивация: участки, годы и несогласованные итоги
+
+Для Холбольджинского разреза доклад 2020 года сообщает снижение программной площади с 268,9 до 125,9 га и работы на 143 га в 2020 году. Выводы доклада 2022 года указывают 102,34 га биологической рекультивации и общий итог с 2020 года 131,23 га вместе с 28,9 га свалок: видимые компоненты дают 131,24 га. Ретроспектива доклада 2024 года относит 143 га к 2021 году; её компоненты 143 + 28,9 + 15,9 + 0,06 + 26,3 дают 214,16 га против напечатанного общего итога 214,13 га. Это версии отчётного учёта, а не восстановленный ряд уникальных участков. Без геометрии, актов приёмки и определения индикатора нельзя складывать эти площади, выбирать год по правдоподобию или оценивать восстановление экосистемы из выполнения работ. Арифметические остатки 0,01 и 0,03 га не исправляют первоисточник. [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p260](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-260) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p272](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-272) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p261](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-261) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p229](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-229) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p231](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-231)
+
+[Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/object-milestones-and-follow-up.md) · [Источниковые таблицы и ограничения](../../datasets/sprint22_source_extracts.json) · [Расчёты](../../datasets/sprint22_recalculations.csv).
+
+## Сектор ЖКХ: известное изменение состава отчётности
+
+При оценке реконструкции КОС следует учитывать прямо раскрытое изменение совокупности: в докладе 2023 года для ЖКХ Иркутской БПТ указаны 17 респондентов, в докладе 2024 года — 18 и постановка на учёт нового респондента ФГБУ «ЦЖКУ» Минобороны России, ЖКС №13. Поэтому снижение БПК полн. 1744,876→1411,048 т/год и рост ХПК 41,324→184,267 т/год остаются сравнениями опубликованных отраслевых масс при изменившемся составе. Они не выделяют эффект отдельного выпуска или этапа 10 КОС Иркутска, ввод которого источник относит к январю 2025 года. Сведения о новом респонденте известны; постоянная панель предприятий, его вклад и методика общего снижения на 15,50% не приведены. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p204](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-204) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p170](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-170) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p173](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-173)
+
+[Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/outcomes-sector-and-river-verification.md) · [Источниковые таблицы и ограничения](../../datasets/sprint22_source_extracts.json) · [Расчёты](../../datasets/sprint22_recalculations.csv).
+
 <!-- HUMAN NOTES -->

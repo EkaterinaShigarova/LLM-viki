@@ -1216,17 +1216,20 @@
         "protected-areas-management-04",
         "protected-areas-management-05",
         "pressure23-protected-areas-management",
-        "sprint14-reserve2023"
+        "sprint14-reserve2023",
+        "sprint22-protected-cleanup-stages"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
       "source_revisions": {
         "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
-        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
-      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
-      "body_sha256": "17f393eab1f9f380bc372644500bf772aaff171100ae2fe27db2071d5baa3503",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
+      "body_sha256": "5f0a08b9f6bfa42c9fc9624953a53cf7a92195d300de3a762a92a9cbc9103d76",
       "open_questions": [
         "Установить уникальность посетителей и неизменность учётных объектов; оценивать состояние природы отдельно от административной активности."
       ],
@@ -1247,6 +1250,26 @@
           "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
           "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
           "page": 75
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "page": 256
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "page": 261
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 229
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 230
         }
       ],
       "review_history": [
@@ -1267,6 +1290,25 @@
             "pressure23-protected-areas-management"
           ],
           "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/protected-areas-management.md",
+            "sha256": "fa9b5d10dad2b827e94ef67120bb37d59daf2ebbdc8bf3fa250db509bc1b1eae",
+            "path": "data/wiki_updates/versions/fa9b5d10dad2b827e94ef67120bb37d59daf2ebbdc8bf3fa250db509bc1b1eae.md"
+          },
+          "previous_body_sha256": "17f393eab1f9f380bc372644500bf772aaff171100ae2fe27db2071d5baa3503",
+          "previous_claim_ids": [
+            "protected-areas-management-01",
+            "protected-areas-management-02",
+            "protected-areas-management-03",
+            "protected-areas-management-04",
+            "protected-areas-management-05",
+            "pressure23-protected-areas-management",
+            "sprint14-reserve2023"
+          ],
+          "scope": "Спринт22: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -1401,17 +1443,19 @@
         "waste-and-pollution-04",
         "pressure23-waste-and-pollution",
         "sprint08-waste-areas",
-        "sprint08-waste-bcbk"
+        "sprint08-waste-bcbk",
+        "sprint22-waste-volume-precision"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
       "source_revisions": {
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
         "drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ": "c813f2671ebb235dd3291076f3c728bb78d821391024e2bce754849c79fa992a",
-        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e"
       },
-      "coverage": "Сверены выбранные смысловые блоки по охране Байкала; сохранены ранее проверенные блоки.",
-      "body_sha256": "7acbd5f011b506010e85e9354f49345a9364d33cdf7755d84116d0fadaced212",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
+      "body_sha256": "e7890cb516d6e83b7ba5d71039ca7653065a818b13aa8fc2e0cae1cc8902204e",
       "open_questions": [
         "Сверить исходную форму отходов, границы и состав предприятий; не переносить статистику субъектов на акваторию."
       ],
@@ -1451,6 +1495,21 @@
           "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
           "report_year": 2024,
           "page": 230
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 229
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 230
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "page": 261
         }
       ],
       "review_history": [
@@ -1471,6 +1530,25 @@
             "pressure23-waste-and-pollution"
           ],
           "scope": "Добавлена сверка раздела 2.2 докладов 2023–2024."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/waste-and-pollution.md",
+            "sha256": "1e9abb7fc2fb0f0e4093ff997e4ca046f2e35aaa0e54d54ecc364f07683539f8",
+            "path": "data/wiki_updates/versions/1e9abb7fc2fb0f0e4093ff997e4ca046f2e35aaa0e54d54ecc364f07683539f8.md"
+          },
+          "previous_body_sha256": "7acbd5f011b506010e85e9354f49345a9364d33cdf7755d84116d0fadaced212",
+          "previous_claim_ids": [
+            "waste-and-pollution-01",
+            "waste-and-pollution-02",
+            "waste-and-pollution-03",
+            "waste-and-pollution-04",
+            "pressure23-waste-and-pollution",
+            "sprint08-waste-areas",
+            "sprint08-waste-bcbk"
+          ],
+          "scope": "Спринт22: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -12561,7 +12639,8 @@
         "sprint08-coverage-gap",
         "sprint08-regional-composition",
         "sprint09-oversight-case",
-        "sprint21-detection-versus-recovery"
+        "sprint21-detection-versus-recovery",
+        "sprint22-finance-counting"
       ],
       "reviewed_evidence": [
         {
@@ -12758,10 +12837,30 @@
           "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
           "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
           "page": 240
+        },
+        {
+          "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+          "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+          "page": 243
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "page": 256
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "page": 286
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "page": 291
         }
       ],
       "reviewed_at": "2026-11-30",
-      "body_sha256": "a1f4cb0cbbbc75bda4c25db21c2e2e104b8509ddf2ce4ef2ddda5497585deae8",
+      "body_sha256": "55c240d17674584a2f21d51e055803d92954108d7ae6e36ac77961b4bdaff52c",
       "review_method": "Сверка оригинальных страниц и уровней агрегации агентом.",
       "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
       "review_history": [
@@ -12812,6 +12911,31 @@
             "sprint09-oversight-case"
           ],
           "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/environmental-governance-baikal.md",
+            "sha256": "c81d444061b0e539d7d5e37cf541e24f030e7f2cb740c837eb15edf700ffc56a",
+            "path": "data/wiki_updates/versions/c81d444061b0e539d7d5e37cf541e24f030e7f2cb740c837eb15edf700ffc56a.md"
+          },
+          "previous_body_sha256": "a1f4cb0cbbbc75bda4c25db21c2e2e104b8509ddf2ce4ef2ddda5497585deae8",
+          "previous_claim_ids": [
+            "sprint08-regimes",
+            "sprint08-rates",
+            "sprint08-payments",
+            "sprint08-regional",
+            "sprint08-funding",
+            "sprint08-irkkos",
+            "sprint08-stocking",
+            "sprint08-monitor",
+            "sprint08-land",
+            "sprint08-coverage-gap",
+            "sprint08-regional-composition",
+            "sprint09-oversight-case",
+            "sprint21-detection-versus-recovery"
+          ],
+          "scope": "Спринт22: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -12852,7 +12976,9 @@
         "sprint09-modonkul",
         "sprint09-manganese",
         "sprint09-listvyanka",
-        "sprint21-bam-quality-subset"
+        "sprint21-bam-quality-subset",
+        "sprint22-reclamation-versions",
+        "sprint22-respondent-frame"
       ],
       "reviewed_evidence": [
         {
@@ -13050,9 +13176,49 @@
           "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
           "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
           "page": 249
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "page": 260
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "page": 272
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "page": 261
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 229
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 231
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 204
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 170
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 173
         }
       ],
-      "body_sha256": "81bbce76755cc5d67bf09035b1c012ffd01dbf8a21128e396cafa2ddc46788d1",
+      "body_sha256": "1b0a2e9bd9f7feed11e3ac0c682464f497d6c7a5a4188cb21d3deb2bf2bef951",
       "reviewed_at": "2026-11-30",
       "review_method": "Сверка оригинальных страниц и уровней агрегации агентом.",
       "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
@@ -13079,6 +13245,55 @@
             "sprint09-listvyanka"
           ],
           "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/environmental-outcomes-baikal.md",
+            "sha256": "1cc0b9b1defdd3fc449b4b096a73ee2a0f46b40dc386111058c25babfe92349c",
+            "path": "data/wiki_updates/versions/1cc0b9b1defdd3fc449b4b096a73ee2a0f46b40dc386111058c25babfe92349c.md"
+          },
+          "previous_body_sha256": "81bbce76755cc5d67bf09035b1c012ffd01dbf8a21128e396cafa2ddc46788d1",
+          "previous_claim_ids": [
+            "sprint09-irkutsk-stages",
+            "sprint09-regional-masses",
+            "sprint09-irkutsk-flows",
+            "sprint09-zabaikal-projects",
+            "sprint09-ulan-ude",
+            "sprint09-bcbk-physical",
+            "sprint09-kholboldzhino",
+            "sprint09-steklozavod",
+            "sprint09-modonkul",
+            "sprint09-manganese",
+            "sprint09-listvyanka",
+            "sprint21-bam-quality-subset"
+          ],
+          "scope": "Спринт22: источниковая партия11конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/environmental-outcomes-baikal.md",
+            "sha256": "ee24cd2498a14c3f62a7630a275917a7a36c58c0080222d1d5f87b478e8fec67",
+            "path": "data/wiki_updates/versions/ee24cd2498a14c3f62a7630a275917a7a36c58c0080222d1d5f87b478e8fec67.md"
+          },
+          "previous_body_sha256": "2a28555794abf71493012e7591629f88090c0d5c0b851ff9d552829ae2e1460e",
+          "previous_claim_ids": [
+            "sprint09-irkutsk-stages",
+            "sprint09-regional-masses",
+            "sprint09-irkutsk-flows",
+            "sprint09-zabaikal-projects",
+            "sprint09-ulan-ude",
+            "sprint09-bcbk-physical",
+            "sprint09-kholboldzhino",
+            "sprint09-steklozavod",
+            "sprint09-modonkul",
+            "sprint09-manganese",
+            "sprint09-listvyanka",
+            "sprint21-bam-quality-subset",
+            "sprint22-reclamation-versions"
+          ],
+          "scope": "Спринт22: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -13113,7 +13328,8 @@
         "sprint18-scope-versus-trend",
         "sprint19-scope-not-ecosystem-trend",
         "sprint20-administrative-versus-ecological",
-        "sprint21-administrative-breaks"
+        "sprint21-administrative-breaks",
+        "sprint22-management-evidence-chain"
       ],
       "source_revisions": {
         "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
@@ -13611,10 +13827,30 @@
           "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
           "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
           "page": 249
+        },
+        {
+          "source_id": "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab",
+          "sha256": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
+          "page": 179
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "page": 271
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "page": 272
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "page": 231
         }
       ],
       "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
-      "body_sha256": "0444a6e4d44dec55206e559a9e85520c37d4da76d3fe0d55870589e6c32f21df",
+      "body_sha256": "1398dcfe51464e3355929ffa07624a1c126d68ca6fd52e5f2aeb926e68d6f76e",
       "review_history": [
         {
           "at": "2026-12-02",
@@ -13930,6 +14166,43 @@
             "sprint20-administrative-versus-ecological"
           ],
           "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/integrated-environmental-state-baikal-2015-2025.md",
+            "sha256": "d5d216ecdbbd3cf57d2d2dc018513ab78d5e85219cdec378f4b81bee974e028a",
+            "path": "data/wiki_updates/versions/d5d216ecdbbd3cf57d2d2dc018513ab78d5e85219cdec378f4b81bee974e028a.md"
+          },
+          "previous_body_sha256": "0444a6e4d44dec55206e559a9e85520c37d4da76d3fe0d55870589e6c32f21df",
+          "previous_claim_ids": [
+            "sprint10-integrated-01",
+            "sprint10-integrated-02",
+            "sprint10-integrated-03",
+            "sprint10-integrated-04",
+            "sprint10-integrated-05",
+            "sprint10-integrated-06",
+            "sprint10-integrated-07",
+            "sprint10-integrated-08",
+            "sprint10-integrated-09",
+            "sprint10-integrated-10",
+            "sprint10-integrated-11",
+            "sprint10-integrated-12",
+            "sprint10-integrated-13",
+            "sprint10-integrated-14",
+            "sprint12-integrated-ground",
+            "sprint12-integrated-norm",
+            "sprint13-egp-integrated",
+            "sprint14-integrated14",
+            "sprint15-integration15",
+            "sprint16-hydrobiology16",
+            "sprint17-reporting-network",
+            "sprint18-scope-versus-trend",
+            "sprint19-scope-not-ecosystem-trend",
+            "sprint20-administrative-versus-ecological",
+            "sprint21-administrative-breaks"
+          ],
+          "scope": "Спринт22: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ],
       "review_method": "Native-текст, оригинальные изображения, таблицы и ограничения проверены агентом."
@@ -20028,7 +20301,16 @@
         "Доклад 2023: PDF260, PDF262, PDF266, PDF268",
         "Доклад 2024: PDF228, PDF229, PDF230, PDF231"
       ],
-      "next_step": "Запросить паспорта показателей с базовым периодом, акты выполнения и ввода, ряды расхода и качества стока либо измерения состояния участков."
+      "next_step": "Запросить паспорта показателей с базовым периодом, акты выполнения и ввода, ряды расхода и качества стока либо измерения состояния участков.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint22",
+          "status": "requires_source_or_methodological_review",
+          "audit": "datasets/sprint22_note_audit.json",
+          "reason": "Сверены оригинальные фрагменты; первичные акты/полигоны/постоянная панель и экологический контрфактический результат не получены. Неопределённость сохранена."
+        }
+      ]
     },
     {
       "id": "kos-capacity-unit",
@@ -20344,7 +20626,16 @@
         "Доклад 2024: PDF174",
         "Доклад 2024: PDF230"
       ],
-      "next_step": "Акт ввода, месяцы работы и сопоставленные расходы и состав стоков до и после."
+      "next_step": "Акт ввода, месяцы работы и сопоставленные расходы и состав стоков до и после.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint22",
+          "status": "requires_source_or_methodological_review",
+          "audit": "datasets/sprint22_note_audit.json",
+          "reason": "Сверены оригинальные фрагменты; первичные акты/полигоны/постоянная панель и экологический контрфактический результат не получены. Неопределённость сохранена."
+        }
+      ]
     },
     {
       "id": "sprint09-outcome-2",
@@ -20374,7 +20665,16 @@
         "Доклад 2024: PDF171",
         "Доклад 2024: PDF173"
       ],
-      "next_step": "Границы совокупности предприятий и исходная ведомость 2-ТП (водхоз)."
+      "next_step": "Границы совокупности предприятий и исходная ведомость 2-ТП (водхоз).",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint22",
+          "status": "requires_source_or_methodological_review",
+          "audit": "datasets/sprint22_note_audit.json",
+          "reason": "Сверены оригинальные фрагменты; первичные акты/полигоны/постоянная панель и экологический контрфактический результат не получены. Неопределённость сохранена."
+        }
+      ]
     },
     {
       "id": "sprint09-outcome-3",
@@ -20420,7 +20720,16 @@
         "Доклад 2024: PDF92",
         "Доклад 2024: PDF231"
       ],
-      "next_step": "Три отдельных разрешения, паспорт мощности, лабораторные журналы и точки сброса."
+      "next_step": "Три отдельных разрешения, паспорт мощности, лабораторные журналы и точки сброса.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint22",
+          "status": "requires_source_or_methodological_review",
+          "audit": "datasets/sprint22_note_audit.json",
+          "reason": "Сверены оригинальные фрагменты; первичные акты/полигоны/постоянная панель и экологический контрфактический результат не получены. Неопределённость сохранена."
+        }
+      ]
     },
     {
       "id": "sprint09-outcome-4",
@@ -20451,7 +20760,16 @@
         "Доклад 2020: PDF271",
         "Доклад 2020: PDF272"
       ],
-      "next_step": "Акты, химические пробы до/после и баланс вод от резервуаров до выпуска."
+      "next_step": "Акты, химические пробы до/после и баланс вод от резервуаров до выпуска.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint22",
+          "status": "requires_source_or_methodological_review",
+          "audit": "datasets/sprint22_note_audit.json",
+          "reason": "Сверены оригинальные фрагменты; первичные акты/полигоны/постоянная панель и экологический контрфактический результат не получены. Неопределённость сохранена."
+        }
+      ]
     },
     {
       "id": "sprint09-outcome-5",
@@ -20497,7 +20815,16 @@
         "Доклад 2022: PDF261",
         "Доклад 2024: PDF229"
       ],
-      "next_step": "Поучастковые акты и границы 143 и 102,34 га, контроль почв и дренажа."
+      "next_step": "Поучастковые акты и границы 143 и 102,34 га, контроль почв и дренажа.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint22",
+          "status": "requires_source_or_methodological_review",
+          "audit": "datasets/sprint22_note_audit.json",
+          "reason": "Сверены оригинальные фрагменты; первичные акты/полигоны/постоянная панель и экологический контрфактический результат не получены. Неопределённость сохранена."
+        }
+      ]
     },
     {
       "id": "sprint09-outcome-6",
@@ -20552,7 +20879,16 @@
         "Доклад 2024: PDF89",
         "Доклад 2024: PDF90"
       ],
-      "next_step": "Оригинальный лабораторный протокол и правила округления при подготовке доклада."
+      "next_step": "Оригинальный лабораторный протокол и правила округления при подготовке доклада.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint22",
+          "status": "requires_source_or_methodological_review",
+          "audit": "datasets/sprint22_note_audit.json",
+          "reason": "Сверены оригинальные фрагменты; первичные акты/полигоны/постоянная панель и экологический контрфактический результат не получены. Неопределённость сохранена."
+        }
+      ]
     },
     {
       "id": "sprint09-outcome-7",
@@ -20598,7 +20934,16 @@
         "Доклад 2020: PDF259",
         "Доклад 2020: PDF272"
       ],
-      "next_step": "Итоговое решение, заключение эксперта, паспорта скважин и повторные результаты."
+      "next_step": "Итоговое решение, заключение эксперта, паспорта скважин и повторные результаты.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint22",
+          "status": "requires_source_or_methodological_review",
+          "audit": "datasets/sprint22_note_audit.json",
+          "reason": "Сверены оригинальные фрагменты; первичные акты/полигоны/постоянная панель и экологический контрфактический результат не получены. Неопределённость сохранена."
+        }
+      ]
     },
     {
       "id": "sprint09-outcome-8",
@@ -20629,7 +20974,16 @@
         "Доклад 2024: PDF235",
         "Доклад 2024: PDF236"
       ],
-      "next_step": "Карточка проверки, связанные документы и повторное обследование той же площадки."
+      "next_step": "Карточка проверки, связанные документы и повторное обследование той же площадки.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint22",
+          "status": "requires_source_or_methodological_review",
+          "audit": "datasets/sprint22_note_audit.json",
+          "reason": "Сверены оригинальные фрагменты; первичные акты/полигоны/постоянная панель и экологический контрфактический результат не получены. Неопределённость сохранена."
+        }
+      ]
     },
     {
       "id": "sprint10-joint-observations",
@@ -21473,7 +21827,16 @@
       ],
       "conclusion": "Опубликованные альтернативы сохранены; первичных данных для исправления нет.",
       "next_step": "Нужны полигоны обоих участков, метод вычисления площади и состав агрегата прироста.",
-      "primary_source_required": true
+      "primary_source_required": true,
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint22",
+          "status": "unresolved_source",
+          "audit": "datasets/sprint22_note_audit.json",
+          "reason": "Сверены оригинальные фрагменты; первичные акты/полигоны/постоянная панель и экологический контрфактический результат не получены. Неопределённость сохранена."
+        }
+      ]
     },
     {
       "id": "sprint13-sulfate-range",
@@ -21708,6 +22071,104 @@
       },
       "conclusion": "PDF231: 89,7+63,2+18,5=171,4 млн против общего 109,3. Разность 62,1 млн — диагностика публикации, а не исправленная статистика.",
       "next_step": "Нужны первичные формы и официальное пояснение составителей; значения оригинала не заменять.",
+      "specialist_required": true
+    },
+    {
+      "id": "sprint22-reclamation-area-arithmetic",
+      "title": "Годы и арифметика площадей рекультивации",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint22-reclamation-versions"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 260,
+          "quote": "                                                                                                                Таблица 2.2.3\n\n                Перечень выполнявшихся в 2020 году мероприятий Федеральной целевой программы «Охрана озера Байкал\n                и социально-экономическое развитие БПТ на 2012–2020 годы» по направлению «прочие нужды» (млн руб.)\n\n                                        Общий объем финансирования\n                                                             за 2012-2020 год, млн руб.\n                                                  федераль-   бюджеты    внебюд-\n               Наименование объекта, меропри-                тия                           ный бюд-   субъектов    жетные      Целевое назначение           Данные о степени завершенности объекта                                     мероприя-                ятия                                               жет     РФ и     источники\n    №                                              местные\n                                                    бюджеты\n         Заказчик – Минприроды России\n               4.   Ликвидация  последствий  отри-    1 215,7        71,6         0      Снижение общей пло-  Выполнены работы по биологической рекультивации земель.\n                цательного воздействия добычи                                щади территории Бай-  Обеспечено снижение общей площади территорий, подвергших-\n                угля на окружающую среду Хол-                                      кальской   природной   ся высокому и экстремально высокому загрязнению на 143 га.\n               больджинского угольного разре-                                       территории,   подверг-  Значение данного показателя при базовом значении 268,9 га по\n                  за и терриконов бывшей шахты                                  шейся высокому и экс-  итогам 2020 года составило 125,9 га.\n               Гусиноозёрская – рекультивация                                     тремально   высокому\n              нарушенных земель, защита по-                                     загрязнению\n               верхностных и подземных вод\n259             (Республика Бурятия)\n             5.   Ликвидация  экологических  по-    1 142,1        225,1      1 260,0   Снижение общей пло-  Правительством Республики Бурятия в Минприроды России\n               следствий  деятельности  Джи-                                щади территории Бай-  заключено  дополнительное  соглашение № 051-09-2020-\n               динского           вольфрамо-                                      кальской   природной   016/1 от 29.09.2020 к соглашению о предоставлении Субси-\n               молибденового комбината (Рес-                                       территории,   подверг-  дии от 27.12.2019 № 051-09-2020-016, согласно которому\n               публика Бурятия)                                               шейся высокому и экс-  уменьшен общий объем бюджетных ассигнований, преду-\n                                                                                 тремально   высокому  смотренный в бюджете Республики Бурятия на реализацию\n                                                                                 загрязнению             мероприятия. По состоянию на 01.01.2021 внесены измене-\n                                                                                                       ния в бюджетную роспись федерального бюджета.\n             6.   Мероприятия  по  ликвидации     179,1         29,2         30,0     Снижение общей пло-  Ввиду некачественного исполнения подрядчиком работ\n               подпочвенного       скопления                                щади территории Бай-  по ликвидации подпочвенного скопления нефтепродук-\n               нефтепродуктов,  загрязняющих                                      кальской   природной   тов, загрязняющих воды р. Селенги в районе п. Стеклоза-\n              воды  р. Селенги  в  районе  п.                                       территории,   подверг-  вод г. Улан-Удэ определением Арбитражного суда Рес-\n               Стеклозавод  г. Улан-Удэ  –  ре-                                  шейся высокому и экс-  публики Бурятия было назначено проведение судебной\n               культивация  нарушенных   зе-                                     тремально   высокому  экспертизы по определению объемов и качества выпол-\n                мель, защита поверхностных и                                     загрязнению           ненных работ по ликвидации подпочвенного скопления\n              подземных вод (Республика Бу-                                                              нефтепродуктов, загрязняющих воды р. Селенги. В связи\n                рятия)                                                                                             с затянувшимися сроками проведения экспертизы Мин-\n                                                                                                природы РБ направило в Минприроды России предложе-\n                                                                                                       ние заключить дополнительное соглашение к Соглаше-\n                                                                                     нию от 27.12.2019 № 051-09-2020-016 о переносе средств\n                                                                                                          на 2021 год."
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 272,
+          "quote": "локосодержащей жидкости в аварийном накопителе понизился на 53 см и не представляет\nугрозы для окружающей среды.\n     14 августа 2020 года выполнение указанных работ завершено в полном объеме. 25\nавгуста 2020 года результаты выполнения работ приняты по акту сдачи-приемки.\n    На территории Республики Бурятия предусмотрены следующие мероприятия.\n      1. Ликвидация последствий отрицательного воздействия добычи угля на окружаю-\nщую среду Холбольджинского угольного разреза и терриконов бывшей шахты «Гусино-\nозёрская» – рекультивация нарушенных земель, защита поверхностных и подземных вод.\nВ рамках государственного контракта от 06.02.2017 № 00013 на выполнение работ\nпо ликвидации последствий отрицательного воздействия добычи угля на окружающую\nсреду Холбольджинского угольного разреза и терриконов бывшей шахты «Гусиноозёр-\nская» в 2020 году выполнены работы по биологической рекультивации земель (гидропо-\nсев многолетних трав и высадка деревьев и саженцев на участках № 1, 2, 3, 4, 5 и террико-\nнов). Обеспечено сокращение общей площади территорий, подвергшихся высокому и экс-\nтремально высокому загрязнению, на 143 га.\n      2. Мероприятия по ликвидации подпочвенного скопления нефтепродуктов, загряз-\nняющих воды р. Селенги в районе п. Стеклозавод г. Улан-Удэ – рекультивация нарушен-\nных земель, защита поверхностных и подземных вод. В настоящее время Минприроды\nРеспублики Бурятия и АО «Экопром», с которым ранее был заключен контракт, участву-\nют в судебных разбирательствах по исполнению госконтаркта. Определением Арбитраж-\nного суда Республики Бурятия по делу № А10-4760/2019 от 17.09.2020 назначено прове-\nдение судебной экспертизы по определению объемов и качества выполненных работ по\nликвидации подпочвенного скопления нефтепродуктов, загрязняющих воды р. Селенги.\nСрок проведения экспертизы установлен судом до 17.12.2020. Результаты судебной экс-\nпертизы по определению объемов и качества выполненных работ представлены в Арбит-\nражный суд Республики Бурятия, судебное заседание назначено на 26.04.2021. В перспек-\nтиве в рамках ФЦП планируется продолжить работы по итогам судебного заседания.\n    В рамках регионального проекта «Сохранение озера Байкал (Забайкальский край)»\nПравительством Забайкальского края  реализуются мероприятия по  строительству\nочистных  сооружений  (п.  Тарбагатай,  п.  Баляга,  п.  Новопавловка  в  Петровск-\nЗабайкальском районе, п.п.ст. Жипхеген в Хилокском районе), реконструкции очистных\nсооружений (г. Хилок Хилокского района). Осуществление указанных мероприятий обес-\nпечит достижение к 2024 году сокращения объемов сбросов загрязненных сточных вод\nв водные объекты БПТ в границах Забайкальского края с 17 202 тыс. м3 до 16 654 тыс. м3.\n    В 2020 году Правительством Забайкальского края обеспечивалось проведение работ\nпо разработке ПСД по строительству трех очистных сооружений и реконструкции одного\nочистного сооружения, а также строительству трех гидротехнических сооружений.\n    Между Министерством строительства и жилищно-коммунального хозяйства Россий-\nской  Федерации  и  Правительством  Забайкальского  края  заключено  Соглашение\nот 23.12.2020 № 069-09-2021-474 о предоставлении субсидии из федерального бюджета\nбюджету Забайкальского края на софинансирование расходов, возникающих при реализа-\nции мероприятий в рамках федерального проекта «Сохранения озера Байкал» (далее – Со-\nглашение), в соответствии  с которым предусмотрены бюджетные ассигнования на\n2021 год в размере 195 241 300,00 руб. (в том числе средства субсидии из федерального\nбюджета – 191 336 500,00 руб.), на 2022 год –199 629 183,00 руб. (в том числе средства\nсубсидии из федерального бюджета – 195 636 600,00 руб.) на реализацию объектов:\n     – «Строительство очистных сооружений  п. Тарбагатай  Петровск-Забайкальского\nрайона»;\n     – «Строительство очистных сооружений в п. п. ст. Жипхеген в Хилокском районе»;\n     – «Реконструкция очистных сооружений г. Хилок».\n    Обращение с отходами производства и потребления. На БПТ в границах Иркут-\nской области расположено 16 муниципальных образований, 573 населенных пункта.\nЭто составляет 38 % от всех муниципальных образований Иркутской области. Количество\n\n                                         271"
+        },
+        {
+          "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
+          "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+          "report_year": 2022,
+          "page": 261,
+          "quote": "Государственный доклад\n\n     Продолжена реализация федерального проекта «Комплексная система обращения\nс твердыми коммунальными отходами», входящего в состав национального проекта «Эколо-\nгия». В 2022 году Иркутской области из федерального бюджета выделена субсидия в разме-\nре 45 млн руб. на приобретение контейнеров для раздельного сбора отходов (табл. 2.2.5).\n\n                                                                 Таблица 2.2.5\n Объемы финансирования государственной программы в рамках федерального про-\n   екта «Комплексная система обращения с твердыми коммунальными отходами»\n                                          Объем ресурсного обеспечения в 2022 году          Наименование мероприятия\n                                               источник       план         факт\n                                                          всего        46 878,6        46 871,5 Региональный проект «Комплексная система обращения                                        ОБ         1 875,2         1 874,9 с твердыми коммунальными отходами»                                     ФБ         45 003,4        44 996,6\n Предоставление субсидии местным бюджетам на госу-      всего        46 878,6        46 871,5\n дарственную поддержку закупки контейнеров для раз-     ОБ         1 875,2         1 874,9\n дельного накопления твердых коммунальных отходов     ФБ         45 003,4        44 996,6\n\n     Заявки на приобретение контейнеров в Министерство природных ресурсов и эколо-\nгии Иркутской области направили 15 муниципалитетов области, с которыми были заклю-\nчены соглашения о предоставлении выделенных средств. Всего в текущем году муници-\nпалитетами приобретено 2 265 контейнеров.\n    В целях внедрения раздельного сбора твердых коммунальных отходов за счет\nсредств федерального бюджета в рамках федеральной программы «Комплексная система\nобращения с отходами» в 2022 году муниципальными образованиями Иркутской области,\nрасположенными в ЦЭЗ БПТ, закуплено 266 контейнеров для раздельного сбора твердых\nкоммунальных отходов.\n    В 2022 году на территории Иркутского районного муниципального образования\nликвидирована  одна  свалка  объемом  4,0  тыс. м3  на  площади  2,66 га  (105-й км\nГолоустненского тракта).\n\n    Выводы\n    Выполнение мероприятий федерального проекта «Сохранение озера Байкал» было\nреализовано во всех трех регионах, муниципальные образования которых входят в Бай-\nкальскую природную территорию, – Иркутской области, Республике Бурятия и Забайкаль-\nском крае. С 2020 г. на 131,23 га снижена площадь территорий, подвергшихся высокому и\nэкстремально высокому загрязнению и оказывающих воздействие на озеро Байкал: завер-\nшены работы по биологической рекультивации земель на площади 102,34 га, по ликвида-\nции последствий отрицательного воздействия добычи угля Холбольджинского угольного\nразреза, в 2022 году ликвидировано девять свалок в ЦЭЗ БПТ на территории Прибайкаль-\nского национального парка общей площадью 28,9 га и начаты работы по ликвидации свал-\nки в границах национального парка «Тункинский». Были проведены работы по понижению\nуровня надшламовых вод в картах-накопителях полигонов «Солзанский» и «Бабхинский»\nОАО «БЦБК»: в 2021 году в объеме не менее 40 тыс. м3, в 2022 году в объеме не менее\n70 тыс. м3. Для сохранения и воспроизведения уникальных водных биологических ресур-\nсов озера Байкал на ежегодной основе производится выпуск личинок омуля и молоди осет-\nра (в 2020 г. – 522,2 млн шт., в 2021 г. – 818,8 млн шт., в 2022 г. – 338,9 млн шт.).\n\n\n\n\n\n                                         260"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 229,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»\n\nТаблица 2.2.1 – Основные показатели реализации федерального проекта «Сохранение озера Байкал»\nв 2024 г.\n                        Показатель                               Ед. измерения       План 2024        Факт 2024\n Сокращение объемов сбросов загрязненных сточных вод в                                                                    тыс. м3           166712           167260 водные объекты БПТ\n Охват площади БПТ государственным экологическим                                                   %               100              100 мониторингом\n Увеличение количества выпускаемых водных биологических                                                        млн шт.            293,525            314,078 ресурсов\n Снижение общей площади территорий, подвергшихся высокому\n и экстремально высокому загрязнению и оказывающих                   га               248,894            234,766\n воздействие на оз. Байкал\n\n    Ключевые результаты и оценка реализации ФП      6.   Обеспечен охват 100% площади БПТ государ-\nв 2019-2024 гг. по состоянию на 31.12.2024:            ственным экологическим мониторингом (установ-\n1.  На БПТ ликвидировано суммарно 214,13 га не-    лены наблюдательные пункты для мониторинга\nсанкционированных свалок и объектов НВОС:         водных биоресурсов; модернизированы 35 пунктов\n       в 2021 г. завершены работы по биологиче-    наблюдательной сети загрязнения воздуха; прове-\n    ской рекультивации земель на площади 143 га    ден лесопатологический мониторинг; созданы 32\n    по ликвидации последствий отрицательного    пункта наблюдений госэкомониторинга состояния\n    воздействия добычи угля Холбольджинского     недр);\n    угольного разреза;                                      7.  Завершена реконструкция Большереченского\n       в 2022  г. ликвидировано 9 свалок общей    рыбоводного завода в Республике Бурятия;\n    площадью 28,9 га в ЦЭЗ БПТ на территории      8.   Институтами СО РАН в 2023 г. завершена рабо-\n    Прибайкальского национального парка;            та в части научного исследования по вопросу изуче-\n       в 2023 г. была ликвидирована несанкцио-    ния влияния уровня воды в оз. Байкал в условиях\n    нированная свалка площадью 15,9 га, распо-    различной водности на состояние экосистемы озера\n    ложенная в с. Талое в границах национального    и оценки возможного ущерба объектам экономики и\n    парка «Тункинский». Также было ликвидиро-     инфраструктуры.\n    вано место несанкционированного размеще-\n    ния отходов площадью 0,06 га на земельном    Иркутская область\n    участке к западу от с. Онгурён Ольхонского        Во исполнение Указа Президента Российской\n    района Иркутской обл. в границах Прибай-    Федерации от 07.05.2018 № 204 «О национальных\n    кальского национального парка. В 2023 г. лик-    целях и стратегических задачах развития Россий-\n    видировано 17 несанкционированных мест    ской Федерации на период до 2024 года» в рамках\n    размещения отходов общей площадью 26,3 га:   ФП «Сохранение озера Байкал», в паспорт которого\n    в Иркутской области – 7 свалок площадью 2,9    вошли мероприятия ФЦП «Охрана озера Байкал и\n      га, в Республике Бурятия – 10 свалок площа-    социально-экономическое  развитие  Байкальской\n   дью 23,4 га;                                  природной территории на 2012-2020 годы», в 2024 г.\n2.  Проведены  работы  по  понижению  уровня    завершена реализация объекта капитального строи-\nнадшламовых вод в картах-накопителях полигонов     тельства «Реконструкция канализационных очист-\n«Солзанский» и «Бабхинский» ОАО «БЦБК»: в 2021 г.    ных сооружений правого берега города Иркутска».\nв объеме не менее 40 тыс. м3; в 2022 г. в объеме не    Реализация данного мероприятия была направлена\nменее 70 тыс. м3;                                  на достижение показателя по сокращению объемов\n3.  В 2023 г. в рамках государственных контрактов    сбросов загрязненных сточных вод в водные объек-\nот 14.04.2023 № 1/2023ЕИ (по ликвидации НВОС на    ты БПТ.\nтерритории ЦОС) и от 14.04.2023 № 2/2023ЕИ (по        Минстроем России и Правительством Иркут-\nликвидации НВОС на полигоне «Бабхинский») ФГУП    ской  области было  заключено  Соглашение  от\n«ФЭО» начаты работы по ликвидации накопленного     25.12.2023 № 069-09-2024-399 о предоставлении суб-\nэкологического вреда на полигоне «Бабхинский» и    сидии из федерального бюджета бюджету Иркут-\nтерритории цеха очистных сооружений ОАО «БЦБК»;     ской области.\n4.  Досрочно введены в эксплуатацию канализа-        Обеспечение исполнения обязательств Иркутс-\nционно-очистные сооружения правого берега г. Ир-    кой области по софинансированию мероприятий,\nкутска (7-9 этапы) мощностью 220 тыс. м3 в сутки;       реализуемых в рамках указанного федерального\n5.  Для сохранения и воспроизведения уникальных     проекта, было предусмотрено региональным проек-\nводных биологических ресурсов оз. Байкал на еже-    том «Сохранение озера Байкал» в составе государ-\nгодной основе производится выпуск личинок омуля    ственной программы Иркутской области «Развитие\nи молоди осетра: в 2020 г. – 522,2 млн шт., в 2021 г. –    жилищно-коммунального хозяйства и повышение\n818,8 млн шт., в 2022 г. – 338,9 млн шт., в 2023 г. –    энергоэффективности Иркутской  области»,  утвер-\n647,3 млн шт., в 2024 г. – 405,5 млн шт.;               жденной постановлением Правительства Иркутской\n\n226"
+        },
+        {
+          "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
+          "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
+          "report_year": 2024,
+          "page": 231,
+          "quote": "Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2024 году»\n\n    За счет средств «окрашенных платежей» раз-    ний г. Хилок» ведутся работы по устранению заме-\nработана проектная документация на ликвидацию    чаний ФБУ «Росстройконтроль», работы по высадке\nсвалки в с. Кабанск Кабанского района, заключены    зеленых  насаждений  будут  осуществлены  до\nконтракты   на   проведение   проектно-изыска-     06.06.2025 г., плановая дата ввода объекта в эксплу-\nтельских работ в целях ликвидации 4 свалок в Би-    атацию в соответствии с утвержденной «дорожной\nчурском районе и 3 свалок в Селенгинском районе     картой» – 01.07.2025 г.\nреспублики.                                     По объекту «Строительство очистных сооруже-\n                                               ний в пос. при ст. Жипхеген в Хилокском районе»\nЗабайкальский край                             работы на объекте не ведутся. Плановая дата ввода\n    Министерство  строительства,  дорожного    объекта в эксплуатацию в соответствии с утвер-\nхозяйства и транспорта Забайкальского края в    жденной «дорожной картой» – 15.07.2025 г.\nрамках федерального проекта «Сохранение озе-       По объекту «Строительство очистных сооруже-\nра Байкал» национального проекта «Экология»    ний п. Тарбагатай Петровск-Забайкальского района»\nведет строительство очистных сооружений в    прорабатываются технические решения по вводу 2\nп. Хилок, с. Жипхеген и п. Тарбагатай с 2021 г. С     этапа объекта капитального строительства в экс-\n2025 г. указанные работы будут проводиться в     плуатацию. Плановая дата ввода объекта в эксплуа-\nрамках реализации регионального проекта За-    тацию в соответствии с утвержденной «дорожной\nбайкальского края «Сохранение озера Байкал»     картой» – 01.11.2025 г.\nгосударственной программы «Охрана окружаю-       По указанным объектам проведение  пуско-\nщей среды».                                     наладочных работ «под нагрузкой» запланировано с\n    По объекту «Реконструкция очистных сооруже-     01.05.2025 г. по 01.11.2025 г.\n\n ВЫВОДЫ\n   1.  Выполнение мероприятий ФП «Сохранение озера Байкал» было реализовано во всех\n  трех регионах, муниципальные образования которых входят в БПТ, – Иркутской области,\n  Республике Бурятия и Забайкальском крае.\n  2.  На БПТ ликвидировано суммарно 214,13 га несанкционированных свалок и объектов\n  НВОС:\n     – в 2021 г. завершены работы по биологической рекультивации земель на площади 143\n      га по ликвидации последствий отрицательного воздействия добычи угля Холбольд-\n     жинского угольного разреза;\n     – в 2022 г. ликвидировано 9 свалок общей площадью 28,9 га в ЦЭЗ БПТ на территории\n     Прибайкальского национального парка;\n     – в 2023 г. была ликвидирована несанкционированная свалка площадью 15,9 га, распо-\n     ложенная в с. Талое в границах национального парка «Тункинский». Также было лик-\n     видировано место несанкционированного размещения отходов площадью 0,06 га на\n     земельном участке к западу от с. Онгурён Ольхонского района Иркутской обл. в гра-\n     ницах Прибайкальского национального парка. В 2023 г. ликвидировано 17 несанкцио-\n     нированных мест размещения отходов общей площадью 26,3 га: в Иркутской области –\n      7 свалок площадью 2,9 га, в Республике Бурятия – 10 свалок площадью 23,4 га.\n  3.  Проведены работы по понижению уровня надшламовых вод в картах-накопителях по-\n  лигонов «Солзанский» и «Бабхинский» ОАО «БЦБК»: в 2021 г. в объеме не менее 40 тыс. м3;\n  в 2022 г. в объеме не менее 70 тыс. м3.\n  4.  В 2023 г. в рамках государственных контрактов от 14.04.2023 № 1/2023ЕИ (по ликвида-\n  ции НВОС на территории ЦОС) и от 14.04.2023 № 2/2023ЕИ (по ликвидации НВОС на поли-\n  гоне «Бабхинский») ФГУП «ФЭО» начаты работы по ликвидации накопленного экологиче-\n  ского вреда на полигоне «Бабхинский» и территории цеха очистных сооружений ОАО\n  «БЦБК».\n  5.  Досрочно введены в эксплуатацию канализационно-очистные сооружения правого\n  берега г. Иркутска (7-9 этапы) мощностью 220 тыс. м3 в сутки.\n\n\n\n228"
+        }
+      ],
+      "source_versions": {
+        "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+        "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
+        "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
+      },
+      "conclusion": "143га отнесены к2020/2021 в разных публикациях;102,34га и компоненты131,24/131,23;214,16/214,13. Контуры/приёмка/метод индикатора требуют первичной формы. Не исправлено догадкой.",
+      "next_step": "Запросить первичные формы/реестр участков и официальное пояснение; ограничить выводы до их получения.",
+      "specialist_required": true
+    },
+    {
+      "id": "sprint22-inspection-counting",
+      "title": "Федеральный надзор2020:121проверка и214по видам",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint22-finance-counting"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn",
+          "sha256": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+          "report_year": 2019,
+          "page": 243,
+          "quote": "                                                                         241\n\nна рыбоводных заводах, разработка практических рекомендаций по сохранению генетиче-\nского разнообразия ценных видов рыб озера Байкал и повышению качества выращивае-\nмой молоди.\n    Данные о проведении работ по мероприятиям, финансируемым по\nнаправлению «прочие нужды», приведены в таблице 2.2.3.\n\n                                                                 Таблица 2.2.1\n      Финансирование Федеральной целевой программы «Охрана озера Байкал и\n социально-экономическое развитие БПТ на 2012-2020 годы» в 2019 году (млн руб.)\n №         Источники          Бюджетные или     Освоено с начала года     Кассовые\n п/п       финансирования       внебюджетные на-                            расходы и\n       и направления расходов       значения на                             фактические\n                                                млн   % к выде-                                        2019 г.                                расходы за\n                                                       рублей      ленной                                                                                   2019 г.\n                                                                сумме\n 1.    Всего по ФЦП:                         4630,88     2747,12          59       2850,78\n      в том числе:\n 1.1.   федеральный бюджет                    3926,68                               2329,14\n 1.2.  бюджеты субъектов РФ и                                               272,80                                 102,94       местные бюджеты\n 1.3.   внебюджетные источники                  431,40                                 418,70\n\n 2.    Капитальные вложения                 2225,59     1722,77          77       1722,77\n 2.1.   федеральный бюджет                    1832,19                               1647,61\n 2.2.  бюджеты субъектов РФ и                                               147,60                                  75,16       местные бюджеты\n 2.3.   внебюджетные источники                  245,80                                     0,00\n 3.   НИОКР                                  28,67       11,68          41         16,27\n 3.1.   федеральный бюджет                       16,27                                  16,27\n 3.2   внебюджетные источники                   12,40                                     0,00\n 4.    Прочие нужды, всего                    2376,61     1012,67          43       1111,74\n 4.1.   федеральный бюджет                    2078,21                                 665,26\n 4.2.  бюджеты субъектов РФ и                                               125,20                                  27,78       местные бюджеты\n 4.3.   внебюджетные источники                                               173,20                                 418,70"
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 256,
+          "quote": "                                                                 Таблица 2.2.1\n\n    Финансирование Федеральной целевой программы «Охрана озера Байкал и\n  социально-экономическое развитие БПТ на 2012-2020 годы» в 2020 году, млн руб.\n\n                             Бюджетные или  Кассовые расхо-\n№   Источники финансирования   внебюджетные   ды и фактиче-  % к выделенной\nп/п    и направления расходов     назначения на    ские расходы за       сумме\n                                      2020 год      2020 год, млн руб.\n1    Федеральный бюджет,\n                                        3 212,0             3 202,6                99,7\n     в том числе:\n1.1  Капитальные вложения              2 015,9             2 015,9             100,00\n1.2  НИОКР                                   25,8                  25,8             100,00\n1.3  Прочие нужды                      1 170,9             1 160,9              99,15\n2   Бюджетные субъектов РФ и\n                                              695,2                  90,3              12,98\n     местные бюджеты, в том числе:\n2.1  Капитальные вложения                  186,3                  82,8              44,44\n2.2  НИОКР                                      0,0                    0,0             100,00\n2.3  Прочие нужды                          508,9                    7,5                1,47\n3   Внебюджетные источники,\n                                                    3,2                    3,2             100,00\n     в том числе:\n3.1  Капитальные вложения                      0,0                    0,0             100,00\n3.2  НИОКР                                      0,0                    0,0             100,00\n3.3  Прочие нужды                               3,2                    3,2             100,00\nИтого                                  3 910,4             3 296,1              84,30\n\n    В рамках федеральной адресной целевой программы предполагалось финансирова-\nние двух объектов реконструкции правобережных КОС г. Улан-Удэ (Республика Буря-\nтия). Вместе с тем, в 2019 году Правительством субъекта было заявлено о необходимости\nкорректировки  проектной  документации  для  дальнейшей  реализации  мероприятия.\nВ 2020 году утвержденная в установленном порядке проектная документация с внесенны-\nми изменения не была представлена, в связи с чем предусмотренные для них средства фе-\nдерального бюджета были переданы Иркутской области. Продолжение работ по рекон-\nструкции КОС г. Улан-Удэ возможно после предоставления Правительством Республики\nБурятия скорректированной проектной документации в Минстрой России.\n    Объекты и мероприятия капитальных вложений приведены в табл. 2.2.2.\n    Необходимо отметить, что Минприроды России не были внесены изменения в По-\nстановление № 847 в части корректировок под параметры федерального бюджета 2017–\n2020 годов.\n   Н а уч н о - и с с л е д о в а т е л ь с к и е р а б о т ы в 2020 году выполнялись работы по\nследующим мероприятиям:\n     – Разработка программы эффективного и экологически чистого развития теплоэнер-\nгоснабжения ЦЭЗ БПТ на основании использования возобновляемых источников энергии\n(тепловых насосов, солнечной и ветряной энергии), малых ГЭС и энергосберегающих\nтехнологий, мероприятие № 10 (заказчик Минприроды России). Сумма финансирования\nпо гражданско-правовому договору в 2020 году составила 15,8 млн руб. Исполнитель –\nФГБУН Институт систем энергетики им. Л.А. Мелентьева СО РАН. Выполнены работы\nпо третьему этапу. Акт сдачи результатов НИР подписан 22.12.2020.\n\n\n\n\n\n                                         255"
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 286,
+          "quote": "ласти, осуществляющими соответственно федеральный государственный экологический\nнадзор и региональный государственный экологический надзор, в порядке, установленном\nзаконодательством Российской Федерации и законодательством указанных субъектов\nРоссийской Федерации. Согласно постановлению Правительства Российской Федерации\nот 30.07.2014 № 400 «Об утверждении положения о федеральной службе по надзору\nв сфере природопользования и внесении изменений в постановление Правительства Рос-\nсийской Федерации от 22.07.2004 № 370 Федеральная служба по надзору в сфере приро-\nдопользования является федеральным органом исполнительной власти, осуществляющим\nфедеральный государственный экологический надзор.\n    В 2020 году на территории БПТ в результате федерального государственного эколо-\nгического надзора проведены 121 проверка по соблюдению природоохранного законода-\nтельства (табл. 2.5.1). По результатам надзорных мероприятий в 2020 году выявлены\n274 нарушения требований природоохранного законодательства, в целях устранения вы-\nявленных нарушений выданы 52 предписания, применены 199 административных наказа-\nний.\n\n                                                                 Таблица 2.5.1\n\n  Основные показатели деятельности территориальных органов по федеральному\n    экологическому надзору на Байкальской природной территории в 2020 году\n                                                                 ЦЭЗ\n                                                                     Респуб-     Забай-    БПТ                                                Иркутская         Виды надзора                 Всего                   лика    кальский   Респуб-                                                      область                                                           Бурятия    край     лики\n                                                                               Бурятия\n1. Общее количество проверок                121           36         53         16         16\n2. Количество проверок, проведенных                                        3            0          0         3         0совместно с другими органами\n3. Общее количество проверок, по итогам                                         60            24         15         14         7которых выявлены правонарушения\n4. Выявлено правонарушений всего            274           140         79         34         21\n5. Количество предписаний, выданных по                                         52            20         18         8         6результатам проведения проверок\n6. Количество административных наказа-                                         199           117         40         20         22ний, наложенных по итогам проверок\n7. Количество приостановления деятель-                                        0            0          0         0         0ности объекта\n8. Сумма наложенных административных                                      8 654         3 418       2 883      1 096      1 257штрафов, тыс. руб.\n9. Сумма уплаченных административных                                      3 757         1 013       1 773       633        338штрафов, тыс. руб.\n10. Предъявлено исков о возмещении                                   1 472 183,770   1 471 049,012  1 134,758      0         0ущерба, тыс. руб.\n11. Возмещено ущерба, тыс. руб.            4 224,021      4 040,563     183,458       0         0\n12. Количество проверок, по итогам кото-\nрых материалы переданы для возбужде-         0            0          0         0         0\nния уголовного дела\n13. Количество проверок, по итогам кото-\nрых применены меры уголовного наказа-        0            0          0         0         0\nния\n14. Количество предприятий, подле-                                      1 128          512         120        102        394жащих федеральному контролю\n15. Всего проведено контрольных при-\nродоохранных мероприятий террито-         251           88         130        24         9\nриальными органами\nФедеральный государственный надзор за геологическим изучением, рациональным использованием и\nохраной недр\n1. Общее количество проверок                 29           6          12         7         4\n2. Количество проверок, проведенных           2            0          0         2         0\nсовместно с другими органами\n\n                                         285"
+        },
+        {
+          "source_id": "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP",
+          "sha256": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54",
+          "report_year": 2020,
+          "page": 291,
+          "quote": "                                                         Окончание табл. 2.5.1\n\n                                                               ЦЭЗ\n                                                                 Респуб-           БПТ\n                                                                            Забай-\n                                              Иркутская   лика                Респуб-\n         Виды надзора                Всего                         кальский\n                                                    область     Буря-              лики\n                                                                  край\n                                                           тия                Буря-\n                                                                              тия\n4. Выявлено правонарушений всего             0           0          0         0         0\n5. Количество предписаний, выданных по                                         0           0          0         0         0результатам проведения проверок\n6. Количество административных наказа-                                         0           0          0         0         0ний, наложенных по итогам проверок\n7. Количество приостановления деятельно-                                         0           0          0         0         0сти объекта\n8. Сумма наложенных административных                                         0           0          0         0         0штрафов, тыс. руб.\n9. Сумма уплаченных административных                                         0           0          0         0         0штрафов, тыс. руб.\n10. Предъявлено исков о возмещении ущер-                                         0           0          0         0         0ба, тыс. руб.\n11. Возмещено ущерба, тыс. руб.                0           0          0         0         0\n12. Количество проверок, по итогам кото-\nрых материалы переданы для возбуждения        0           0          0         0         0\nуголовного дела\n13. Количество проверок, по итогам кото-                                         0           0          0         0         0рых применены меры уголовного наказания\nВсего осуществлено проверок (по видам                                          214          91         70         20         33надзора)\nВсего выявлено правонарушений             274          140         79         34         21\n\n\n    В 2020 году на территории БПТ в результате регионального государственного эколо-\nгического надзора было проведено 4 425 проверок (по видам надзора) по соблюдению\nприродоохранного.\n    В результате проверок в 2020 году было выявлено 274 правонарушения (в 2019 г. –\n1 542 правонарушения). По результатам проведения проверок выдано 115 предписаний и\nналожено 198 административных наказаний (в 2019 г. – 253 и 1 468 соответственно).\nСумма наложенных административных штрафов составила 8 654 тыс. руб. (в 2019 г. –\n9 297,4 тыс. руб.), уплачено – 3 760 тыс. руб. (в 2019 г. – 5 892,64 тыс. руб.).\n    В отчетном году на Байкальской природной территории (природный парк «Ивано-\nАрахлейский», заказник «Бутунгарский») Министерством природных ресурсов Забай-\nкальского края составлено 95 протоколов об административных правонарушениях, из них:\n     – по ст. 8.39 КоАП РФ: 92 шт. на сумму 260 тыс. руб.;\n     – по ч. 3 ст. 8.32 КоАП РФ: 3 шт. на сумму 12 тыс. руб.\n    Наложено штрафов на общую сумму 272 000 руб. Взыскано 235 тыс. руб.\n    Осуществлены 33 рейдовых мероприятия по охране ООПТ, находящихся в пределах\nБайкальской природной территории.\n     Сведения об экологических правонарушениях и преступлениях, зарегистрированных\nна Байкальской природной территории, по статьям КоАП РФ и УК РФ приведены в под-\nразделе 1.3.9 настоящего доклада.\n    В 2020 году государственный контроль и надзор за внутренним водным транс-\nпортом на озере Байкал осуществлялся Восточно-Сибирским управлением государ-\nственного речного надзора Ространснадзора (табл. 2.5.3).\n\n\n\n                                         290"
+        }
+      ],
+      "source_versions": {
+        "drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn": "747fadeaf55107fbf9fbb5965696912195b4795436a9f300c009a4f5e5d9839a",
+        "drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP": "48bfd75a6c75a685d4f5ff2ea52cd1aba78d6d0a6bd45fbd311d5305a9b84c54"
+      },
+      "conclusion": "Одна таблица содержит разные подписи итога; неизвестно,повторно ли учтены разные виды надзора в одной проверке. Подмена121на214не выполнена.",
+      "next_step": "Запросить первичные формы/реестр участков и официальное пояснение; ограничить выводы до их получения.",
       "specialist_required": true
     }
   ],

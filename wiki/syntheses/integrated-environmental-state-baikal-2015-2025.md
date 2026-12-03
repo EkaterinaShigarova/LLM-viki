@@ -157,4 +157,10 @@
 
 [Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
 
+## От приёмки работ к проверке экологического результата
+
+Документы позволяют восстановить неодинаковые звенья природоохранных действий. Для Стеклозавода в 2015 году сообщена откачка 4 т нефтепродуктов, тогда как 20 т за 2014 год названы предотвращённым поступлением в реку: это разные определения, а не сопоставимый ряд снижения загрязнения. Для БЦБК в 2020 году опубликованы 30000 м³ предварительно очищенных вод по счётчику и понижение на 53 см уровня жидкости в отдельном аварийном накопителе. Для трёх КОС Забайкалья доклад 2022 года сообщает строительную готовность, а доклад 2024 года сохраняет планы ввода на 2025 год. Ни деньги, ни физические объёмы работ, ни приёмка отдельной операции не заменяют измерений потока загрязнителей и состояния экосистемы после вмешательства. Отсутствие такой связанной проверки является ограничением вывода об эффективности, а не доказательством отсутствия пользы мероприятия. [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p179](../sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-179) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p271](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-271) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p272](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-272) [drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos:p231](../sources/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos.md#page-231)
+
+[Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/object-acceptance-and-industrial-restoration.md) · [Источниковые таблицы и ограничения](../../datasets/sprint22_source_extracts.json) · [Расчёты](../../datasets/sprint22_recalculations.csv).
+
 <!-- HUMAN NOTES -->

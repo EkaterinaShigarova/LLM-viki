@@ -66,4 +66,10 @@
 
 [Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-violations.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
 
+## Финансовое исполнение и единицы надзорного учёта
+
+Федеральные назначения и кассовые расходы ФЦП за 2019 год составляют 3926,68 и 2329,14 млн руб., за 2020 год — 3212,0 и 3202,6 млн руб. в табличных версиях. Финансовая доля исполнения сопоставима только в этом номинальном годовом федеральном охвате; она не является долей восстановленной территории или экологической эффективностью. В 2020 году общая федеральная сводка надзора сообщает 121 проверку, а окончание той же таблицы — 214 проверок по видам надзора. Определения счётных единиц требуют уточнения; ни один итог не заменён другим. Региональный абзац с 4425 проверками не превращён в независимый подтверждённый итог 2020 года: он повторяет число 2019 года и часть федеральных показателей 2020 года. [drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn:p243](../sources/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn.md#page-243) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p256](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-256) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p286](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-286) [drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP:p291](../sources/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP.md#page-291)
+
+[Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/environmental-governance-selected.md) · [Источниковые таблицы и ограничения](../../datasets/sprint22_source_extracts.json) · [Расчёты](../../datasets/sprint22_recalculations.csv).
+
 <!-- HUMAN NOTES -->
