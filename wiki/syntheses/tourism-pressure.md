@@ -47,4 +47,10 @@
 
 [Результаты, исходные ячейки и ограничения](../../docs/SPRINT_13_CORPUS_VERIFICATION_AND_GAP_CLOSURE.md).
 
+## Туристические показатели 2023: разные версии динамики
+
+Табличное число туристов Иркутской области 1700,6→1553,3 тыс. даёт около −8,662%, тогда как проза сообщает рост на 13%. В Бурятии 581,86→641,299 тыс. даёт около +10,215%. Эти региональные сообщения не образуют общий тренд экологической нагрузки: неизвестны полная дедупликация, сезонные пики и сопоставимость с посещениями ООПТ. Сноска фиксирует смену методики в 2018. Параметры ОЭЗ к 2028 — цели, а не уже достигнутые результаты: один действующий резидент и пять введённых объектов «Ворот Байкала» не означают ввода остальных проектов или подтверждённой работы очистных сооружений. Пробы качества воды до и после туристических изменений в этом разделе не представлены. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p234](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-234) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p235](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-235) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p236](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-236) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p237](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-237)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/tourism.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
+
 <!-- HUMAN NOTES -->

@@ -62,4 +62,10 @@
 
 [Подробный конспект](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/baikal-omul.md) · [Источниковые таблицы и ограничения](../../datasets/sprint15_source_extracts.json) · [Расчёты](../../datasets/sprint15_recalculations.csv).
 
+## Хариус 2023: экспертный общий вылов не является добавкой
+
+Для хариуса доклад 2023 даёт 21,1 т официального вылова и экспертную оценку 20–25 т с учётом неучтённого промысла. В старом конспекте последняя ошибочно названа только неучтённым выловом; формулировка исправлена по оригиналу с сохранением прежней полной версии. Складывать 21,1 и 20–25 т нельзя: это альтернативные оценки с пересекающимся охватом. Табличный общий улов всех рыб 553,1 т против 547,7 т арифметически вырос на 5,4 т, несмотря на авторскую формулировку снижения общего объёма при уменьшении уловов омуля и плотвы. Исправление конспекта не является официальной поправкой к этим публикационным расхождениям. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p221](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-221) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p222](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-222) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p226](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-226)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/fishery.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
+
 <!-- HUMAN NOTES -->

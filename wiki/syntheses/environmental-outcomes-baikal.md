@@ -52,4 +52,10 @@
 
 [Отчёт и данные](../../docs/SPRINT_09_ENVIRONMENTAL_OUTCOMES.md) · [Открытые вопросы](../questions.md#sprint09-outcomes) · [Надзор](environmental-governance-baikal.md) · [Водоотведение](municipal-wastewater.md) · [БЦБК](bcbk-legacy.md).
 
+## Вода зоны БАМ: общий объём включает нормативно чистый дренаж
+
+В опубликованных 47,71 млн м³ водоотведения зоны БАМ за 2023 год включены 46,62 млн м³ нормативно чистых дренажных вод Тоннельного в реку Итыкит, примерно 97,715% общего объёма. Называть все 47,71 млн м³ недостаточно очищенными стоками нельзя. Нормативный класс является сообщением отчётности, а не независимым доказательством физической чистоты каждой пробы. Источник связывает объём природного дренажа с осадками, половодьем и снеготаянием; выполненные работы, расходы, разрешение на сброс и измеренное улучшение состояния водообъекта остаются разными типами доказательств. Для причинного результата нужны согласованные исходные и последующие измерения. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p248](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-248) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p249](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-249)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
+
 <!-- HUMAN NOTES -->

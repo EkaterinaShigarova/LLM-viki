@@ -151,4 +151,10 @@
 
 [Подробный конспект](../notes/drive-1RWGLrOzFO32Jxrlv-B2n_PafSFoRVySn/land-categories-agricultural.md) · [Источниковые таблицы и ограничения](../../datasets/sprint20_source_extracts.json) · [Расчёты](../../datasets/sprint20_recalculations.csv).
 
+## Антропогенный блок: смена учёта ограничивает экологические выводы
+
+Проверка хозяйственных разделов 2023 выявила изменения рамки респондентов, нормативные классы вод, разные территориальные охваты и несогласованные публикационные итоги. Население БПТ Бурятии 964,5 тыс. в 2021 и 500,6 тыс. в 2022 нельзя интерпретировать как доказанную однолетнюю убыль: вводная и сноска указывают уточнение по ВПН-2020. Объёмы воды, массы отдельных веществ, социальные показатели, административные нарушения и выполненные мероприятия не складываются в единый индекс экологического состояния. Даже арифметически согласованные суммы не подтверждают постоянство методики, подлинность зеркала или причинную эффективность природоохранных действий. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p202](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-202) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p213](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-213) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p240](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-240) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p242](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-242) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p249](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-249)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
+
 <!-- HUMAN NOTES -->

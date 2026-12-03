@@ -66,4 +66,10 @@
 
 [Подробный конспект](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hunting.md) · [Источниковые таблицы и ограничения](../../datasets/sprint14_source_tables.json) · [Расчёты](../../datasets/sprint14_arithmetic_checks.csv).
 
+## Численность, добыча и региональный лимит имеют разные основания
+
+Иркутские таблицы численности и фактической добычи в границах БПТ относятся к сезону 2022–2023; отдельный лимит 2023–2024 подписан для Иркутской области целиком. Поэтому 4872 разрешённых лося нельзя делить на 11536 учтённых в БПТ как показатель выполнения или допустимости. В отношении дикого северного оленя автор прямо указывает ограниченность зимнего маршрутного учёта для стадного неравномерно распределённого вида. Бурятская таблица подписана годами, забайкальская добыча — охотничьими сезонами; эти интервалы не переименованы в одинаковые календарные годы. Изменения лимита, счётной оценки и добычи не доказывают сами по себе изменение состояния популяции. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p215](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-215) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p216](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-216) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p218](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-218)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hunting.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
+
 <!-- HUMAN NOTES -->

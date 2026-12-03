@@ -9194,7 +9194,31 @@
         "Гидрология",
         "Регулирование водохранилищ"
       ],
-      "section_read_scope": "PDF194 с заголовка 1.3.1.1 — PDF198 до заголовка 1.3.1.2, включая четыре вывода."
+      "section_read_scope": "PDF194 с заголовка 1.3.1.1 — PDF198 до заголовка 1.3.1.2, включая четыре вывода.",
+      "scope_review_decision": {
+        "status": "complete",
+        "at": "2026-12-03",
+        "reason": "Весь1.3.1.1 от заголовка194,включая таблицы196/197,рисунок195 и все четыре вывода до1.3.1.2 на198. Теплоэнергетика ниже исключена. Полный именованный подраздел и его конспект подтверждены.",
+        "audit": "datasets/sprint21_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "complete",
+          "reason": "Весь1.3.1.1 от заголовка194,включая таблицы196/197,рисунок195 и все четыре вывода до1.3.1.2 на198. Теплоэнергетика ниже исключена. Полный именованный подраздел и его конспект подтверждены.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ],
+      "reviewed_section": {
+        "number": "1.3.1.1",
+        "start_page": 194,
+        "end_page": 198,
+        "start_marker": "1.3.1.1. Ангаро-Енисейский каскад ГЭС",
+        "end_marker": "экосистем институтами СО РАН в последние годы.",
+        "reviewed_at": "2026-12-03",
+        "scope": "Весь1.3.1.1 от заголовка194,включая таблицы196/197,рисунок195 и все четыре вывода до1.3.1.2 на198. Теплоэнергетика ниже исключена. Полный именованный подраздел и его конспект подтверждены."
+      }
     },
     {
       "path": "notes/official-b4e3fcfe0e41e26ea03b/anthropogenic-toxicants.md",
@@ -9373,7 +9397,7 @@
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/municipal-services.md",
-      "sha256": "1ca9c3fb1685c9f28b35dbacf326e9df02a5ae1f2554fc1206fb1e015eb53c3c",
+      "sha256": "f348c42479d3e69e27c3505883e0fc0aff5749c4ba3ee0226f6a2d3eeba9d91b",
       "title": "2023: Жилищно-коммунальное хозяйство",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -9452,11 +9476,37 @@
       "themes": [
         "Антропогенная нагрузка",
         "Жилищно-коммунальное хозяйство"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "1.3.2 со второй части202 после теплоэнергетических выводов,все шесть таблиц203–208 и три вывода208;не1.3.3 на209. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+        "audit": "datasets/sprint21_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "1.3.2 со второй части202 после теплоэнергетических выводов,все шесть таблиц203–208 и три вывода208;не1.3.3 на209. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/municipal-services.md",
+            "sha256": "1ca9c3fb1685c9f28b35dbacf326e9df02a5ae1f2554fc1206fb1e015eb53c3c",
+            "path": "data/wiki_updates/versions/1ca9c3fb1685c9f28b35dbacf326e9df02a5ae1f2554fc1206fb1e015eb53c3c.md"
+          },
+          "reason": "Рамка респондентов,качество очистки и пробы питьевой воды"
+        }
       ]
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/agriculture.md",
-      "sha256": "16a4765eca987ffb77429253525b7417d877e9e3a354e4a8782acff9dab0e967",
+      "sha256": "f42e5609ff199ed4e2db30cbd35500208bc351aea8e3dbcabb766a1a7c9e5595",
       "title": "2023: Сельское хозяйство",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -9529,11 +9579,37 @@
       "themes": [
         "Антропогенная нагрузка",
         "Сельское хозяйство"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "1.3.3 от209,четыре таблицы и все четыре вывода до1.3.4 в середине214. Охотничий текст ниже214 исключён. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+        "audit": "datasets/sprint21_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "1.3.3 от209,четыре таблицы и все четыре вывода до1.3.4 в середине214. Охотничий текст ниже214 исключён. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/agriculture.md",
+            "sha256": "16a4765eca987ffb77429253525b7417d877e9e3a354e4a8782acff9dab0e967",
+            "path": "data/wiki_updates/versions/16a4765eca987ffb77429253525b7417d877e9e3a354e4a8782acff9dab0e967.md"
+          },
+          "reason": "Определения,пропуски и несогласованности сельскохозяйственной статистики"
+        }
       ]
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hunting.md",
-      "sha256": "ffa78a79a1be112ad016ac4bba88e996a0419b82b7210af7fe38b4b5c1bced2f",
+      "sha256": "b1f3fd38ce96cb85cd29d4d7972b5a72b168f5f028eae83e49644c52f6b01591",
       "title": "2023: Охотничье хозяйство",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -9607,11 +9683,37 @@
       "themes": [
         "Антропогенная нагрузка",
         "Охотничье хозяйство"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "1.3.4 с середины214,все шесть таблиц и три вывода219 до1.3.5 на220. Сельскохозяйственные выводы сверху214 исключены. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+        "audit": "datasets/sprint21_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "1.3.4 с середины214,все шесть таблиц и три вывода219 до1.3.5 на220. Сельскохозяйственные выводы сверху214 исключены. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hunting.md",
+            "sha256": "ffa78a79a1be112ad016ac4bba88e996a0419b82b7210af7fe38b4b5c1bced2f",
+            "path": "data/wiki_updates/versions/ffa78a79a1be112ad016ac4bba88e996a0419b82b7210af7fe38b4b5c1bced2f.md"
+          },
+          "reason": "Учёт животных,охотничий сезон и территория лимита"
+        }
       ]
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/fishery.md",
-      "sha256": "664531a17b96c7a2654aaf62bac5ca76cdfccb182e3bac584adffe9334d6195c",
+      "sha256": "7cb03b3b0e8a3bc3e13ead9b40652f2496d4fc5131651b15fb9a7bcf6e4636b4",
       "title": "2023: Рыбное хозяйство",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -9693,6 +9795,32 @@
       "themes": [
         "Антропогенная нагрузка",
         "Рыбное хозяйство"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "1.3.5 от220 до конца семи выводов226;все десять лет таблицы222,оба рисунка223/224,продолжения контроля225. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+        "audit": "datasets/sprint21_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "1.3.5 от220 до конца семи выводов226;все десять лет таблицы222,оба рисунка223/224,продолжения контроля225. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/fishery.md",
+            "sha256": "664531a17b96c7a2654aaf62bac5ca76cdfccb182e3bac584adffe9334d6195c",
+            "path": "data/wiki_updates/versions/664531a17b96c7a2654aaf62bac5ca76cdfccb182e3bac584adffe9334d6195c.md"
+          },
+          "reason": "Уточнение экспертного вылова и проверка балансов"
+        }
       ]
     },
     {
@@ -9745,11 +9873,35 @@
       "themes": [
         "Антропогенная нагрузка",
         "Розлив глубинной байкальской воды"
-      ]
+      ],
+      "scope_review_decision": {
+        "status": "complete",
+        "at": "2026-12-03",
+        "reason": "Весь1.3.6 на227:вводная,все пять компаний/итог таблицы и два вывода;следующий1.3.7 на228. Полный именованный подраздел и его конспект подтверждены.",
+        "audit": "datasets/sprint21_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "complete",
+          "reason": "Весь1.3.6 на227:вводная,все пять компаний/итог таблицы и два вывода;следующий1.3.7 на228. Полный именованный подраздел и его конспект подтверждены.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ],
+      "reviewed_section": {
+        "number": "1.3.6",
+        "start_page": 227,
+        "end_page": 227,
+        "start_marker": "1.3.6. Розлив глубинной байкальской воды",
+        "end_marker": "ральных округов РФ.",
+        "reviewed_at": "2026-12-03",
+        "scope": "Весь1.3.6 на227:вводная,все пять компаний/итог таблицы и два вывода;следующий1.3.7 на228. Полный именованный подраздел и его конспект подтверждены."
+      }
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/transport.md",
-      "sha256": "322b0dcbe4c7731d8284391f174b7ec300210216a054e33401315b68d93fb3ed",
+      "sha256": "d47713f58f80cc5a19bb3f9cf138c22189b5e191af3694191f8704b81df6aa3d",
       "title": "2023: Транспорт",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -9824,11 +9976,37 @@
       "themes": [
         "Антропогенная нагрузка",
         "Транспорт"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "1.3.7 от228,все три вида транспорта,пять таблиц с продолжениями,железнодорожные выводы233 до1.3.8. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+        "audit": "datasets/sprint21_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "1.3.7 от228,все три вида транспорта,пять таблиц с продолжениями,железнодорожные выводы233 до1.3.8. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/transport.md",
+            "sha256": "322b0dcbe4c7731d8284391f174b7ec300210216a054e33401315b68d93fb3ed",
+            "path": "data/wiki_updates/versions/322b0dcbe4c7731d8284391f174b7ec300210216a054e33401315b68d93fb3ed.md"
+          },
+          "reason": "Проверка итогов транспорта и границы экологического вывода"
+        }
       ]
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/tourism.md",
-      "sha256": "064ab24400308ca76856b12b31a0a83c5d57a54b659c3a9b76975c02d2e938ec",
+      "sha256": "b04a191d44f60bd51da91aad81c7fccf26d8a387cb99a863f7c8c2da062d3166",
       "title": "2023: Туризм и отдых",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -9903,6 +10081,32 @@
       "themes": [
         "Антропогенная нагрузка",
         "Туризм и отдых"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "1.3.8 с нижней части233;статистика234–235,ОЭЗ235/237–238,все выводы236;до1.3.9 на238. Дублированный номер1.3.8.1 не объединяет две таблицы. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+        "audit": "datasets/sprint21_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "1.3.8 с нижней части233;статистика234–235,ОЭЗ235/237–238,все выводы236;до1.3.9 на238. Дублированный номер1.3.8.1 не объединяет две таблицы. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/tourism.md",
+            "sha256": "064ab24400308ca76856b12b31a0a83c5d57a54b659c3a9b76975c02d2e938ec",
+            "path": "data/wiki_updates/versions/064ab24400308ca76856b12b31a0a83c5d57a54b659c3a9b76975c02d2e938ec.md"
+          },
+          "reason": "Туристический учёт и незавершённые проекты"
+        }
       ]
     },
     {
@@ -9966,11 +10170,26 @@
       "themes": [
         "Антропогенная нагрузка",
         "Экологические правонарушения"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "1.3.9 от середины238,таблица238–239,оба судебных сообщения239 и все три вывода239–240 до1.3.10. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+        "audit": "datasets/sprint21_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "1.3.9 от середины238,таблица238–239,оба судебных сообщения239 и все три вывода239–240 до1.3.10. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
       ]
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/social-context.md",
-      "sha256": "f8703b6b46099e5bc17d4251b02e4b4f2a8a69b60c4e81b1e828e05102a98fa5",
+      "sha256": "c0149b5e01133c8b8dafece65b4b475c454f8d77edf3ef93062e34a37362fb09",
       "title": "2023: Социальное положение населения",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -10033,11 +10252,37 @@
       "themes": [
         "Антропогенная нагрузка",
         "Социальное положение населения"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "1.3.10 со второй части240,полная таблица240–242,сноска242,все региональные тексты и выводы243;до1.3.11 на244. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+        "audit": "datasets/sprint21_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "1.3.10 со второй части240,полная таблица240–242,сноска242,все региональные тексты и выводы243;до1.3.11 на244. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/social-context.md",
+            "sha256": "f8703b6b46099e5bc17d4251b02e4b4f2a8a69b60c4e81b1e828e05102a98fa5",
+            "path": "data/wiki_updates/versions/f8703b6b46099e5bc17d4251b02e4b4f2a8a69b60c4e81b1e828e05102a98fa5.md"
+          },
+          "reason": "Перепись,территориальные суммы и альтернативы социального свода"
+        }
       ]
     },
     {
       "path": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md",
-      "sha256": "0d3d313c313227276afbf03b15a4df4719d7339f3201d2bbdca2f2d998928b75",
+      "sha256": "e6e1be4d9069082bd44bc893981304e01184432e267bde6178f0644077888095",
       "title": "2023: Общая оценка антропогенного воздействия",
       "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
       "source_sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
@@ -10124,6 +10369,32 @@
       "themes": [
         "Антропогенная нагрузка",
         "Общая оценка антропогенного воздействия"
+      ],
+      "scope_review_decision": {
+        "status": "partial",
+        "at": "2026-12-03",
+        "reason": "Весь1.3.11 от244 до конца251:шесть таблиц,оба вывода,прямой сброс/притоки/БАМ/атмосфера раздельно;следующая глава252. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+        "audit": "datasets/sprint21_note_audit.json"
+      },
+      "scope_review_history": [
+        {
+          "at": "2026-12-03",
+          "old_status": "uncertain",
+          "new_status": "partial",
+          "reason": "Весь1.3.11 от244 до конца251:шесть таблиц,оба вывода,прямой сброс/притоки/БАМ/атмосфера раздельно;следующая глава252. Источник прочитан в этих границах;конспект остаётся выборочным по количественным/методическим деталям и не объявлен исчерпывающим родительским разделом.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ],
+      "note_revision_history": [
+        {
+          "at": "2026-12-03",
+          "archive": {
+            "article": "notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md",
+            "sha256": "0d3d313c313227276afbf03b15a4df4719d7339f3201d2bbdca2f2d998928b75",
+            "path": "data/wiki_updates/versions/0d3d313c313227276afbf03b15a4df4719d7339f3201d2bbdca2f2d998928b75.md"
+          },
+          "reason": "Непосредственный сброс,вложенные своды и результаты мероприятий"
+        }
       ]
     },
     {

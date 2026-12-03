@@ -60,4 +60,10 @@
 
 [Пообъектный синтез](environmental-outcomes-baikal.md).
 
+## Снижение выявленных нарушений и экологическое восстановление
+
+Число выявленных Росприроднадзором нарушений по выбранным статьям КоАП снизилось с 504 до 231, арифметически на 54,166…%. Источник связывает динамику с ограничениями проверок; это не измерение частоты всех фактических нарушений или восстановления природы. Рыбоохранные 4752 нарушения и показатели ГИМС относятся к другим полномочиям и программам, не добавляются к 231 без устранения пересечений. Два вступивших в силу судебных акта о вреде КОС БМО относятся к более ранним периодам; присуждённая сумма и рассрочка до апреля 2027 не доказывают ни поступления всей суммы в 2023, ни экологического результата восстановительных работ. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p225](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-225) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p239](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-239) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p240](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-240)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/environmental-violations.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
+
 <!-- HUMAN NOTES -->

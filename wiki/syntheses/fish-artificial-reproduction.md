@@ -59,4 +59,10 @@
 
 [Подробный конспект](../notes/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0/fish-artificial-reproduction.md) · [Источниковые таблицы и ограничения](../../datasets/sprint20_source_extracts.json) · [Расчёты](../../datasets/sprint20_recalculations.csv).
 
+## Баланс оснований выпуска не доказывает восстановление запаса
+
+Опубликованный выпуск всех видов и стадий 833,19 млн экземпляров в 2023 году арифметически совпадает с суммой 647,32 млн по госзаданию, 65,73 млн компенсационных и 120,14 млн за собственные средства. Это разбиение одного итога, не три независимых результата восстановления. Округлённые основания осетра 0,81+0,15+0,02 млн дают 980 тыс. против подробного сообщения 982 тыс. молоди навеской 1,2 г; исходные точности и охваты сохранены без выбора заменяющего значения. План 385,5 млн на 2024 относится к другому времени и основанию, а осенняя икра не идентифицирует ту же когорту, что выпущенные личинки календарного года. Сравнение с осетровыми 1044/1029 тыс. навеской 3 г из 2016 без сопоставления стадий, территории и актов не является оценкой эффективности. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p223](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-223) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p224](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-224) [drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0:p222](../sources/drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0.md#page-222)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/fishery.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
+
 <!-- HUMAN NOTES -->

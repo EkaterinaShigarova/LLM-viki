@@ -1280,7 +1280,8 @@
         "tourism-pressure-03",
         "tourism-pressure-04",
         "pressure23-tourism-pressure",
-        "sprint13-egp-tourism"
+        "sprint13-egp-tourism",
+        "sprint21-tourist-versions"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -1290,8 +1291,8 @@
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
-      "coverage": "Сохранены прежние утверждения; добавлены конкретные проверенные блоки спринта13.",
-      "body_sha256": "66205fab2adeb0fbf78cc02ab30c6ca6b0388d36b53fc3b6cf7632f67d3aa0ee",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
+      "body_sha256": "6adb0a3976eb56951d35381d26039ea806fbc2f474fd49c98e2c19384dfe23c8",
       "open_questions": [
         "Проверить уникальность туристов, состав объектов, период учёта и реальные эффекты мер; прогнозы отделять от выполненных работ."
       ],
@@ -1329,6 +1330,26 @@
           "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
           "report_year": 2024,
           "page": 117
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 234
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 235
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 236
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 237
         }
       ],
       "review_history": [
@@ -1348,6 +1369,24 @@
             "pressure23-tourism-pressure"
           ],
           "scope": "Спринт13: проверка старых конспектов и новые экзогенные процессы."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/tourism-pressure.md",
+            "sha256": "38ba70c705d9f4064cfad25d29f38b7e236241cbb05877d9e7ea2e2482d147b4",
+            "path": "data/wiki_updates/versions/38ba70c705d9f4064cfad25d29f38b7e236241cbb05877d9e7ea2e2482d147b4.md"
+          },
+          "previous_body_sha256": "66205fab2adeb0fbf78cc02ab30c6ca6b0388d36b53fc3b6cf7632f67d3aa0ee",
+          "previous_claim_ids": [
+            "tourism-pressure-01",
+            "tourism-pressure-02",
+            "tourism-pressure-03",
+            "tourism-pressure-04",
+            "pressure23-tourism-pressure",
+            "sprint13-egp-tourism"
+          ],
+          "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -5224,7 +5263,8 @@
         "night-fishery2024-20261108-14",
         "night-reproduction2016-20261108-12",
         "pressure23-fish-and-biodiversity",
-        "sprint15-stock-methods"
+        "sprint15-stock-methods",
+        "sprint21-grayling-total-correction"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -5236,8 +5276,8 @@
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
         "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
       },
-      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта15.",
-      "body_sha256": "b6f77f7ea71607ea6a7f97e1543745c3bef4b349f7ca772f96ab29df23a1beb7",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
+      "body_sha256": "90b10cda4bf62d5144fac94cd30cfb17392d8b1d84012becaa89371895ae9964",
       "open_questions": [
         "Длительное содержание 2021 и неспособность адаптации 2022",
         "Неустановленный вид голомянки в транскриптомном анализе",
@@ -5320,6 +5360,21 @@
           "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
           "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
           "page": 66
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 221
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 222
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 226
         }
       ],
       "review_history": [
@@ -5406,6 +5461,31 @@
             "pressure23-fish-and-biodiversity"
           ],
           "scope": "Спринт15: источниковая партия29конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/fish-and-biodiversity.md",
+            "sha256": "d92afbadfc2edbfbc07d784a720b337d7b0ad8c6cf024c416523deebd09e4533",
+            "path": "data/wiki_updates/versions/d92afbadfc2edbfbc07d784a720b337d7b0ad8c6cf024c416523deebd09e4533.md"
+          },
+          "previous_body_sha256": "b6f77f7ea71607ea6a7f97e1543745c3bef4b349f7ca772f96ab29df23a1beb7",
+          "previous_claim_ids": [
+            "fish-and-biodiversity-01",
+            "fish-and-biodiversity-02",
+            "fish-and-biodiversity-03",
+            "fish-and-biodiversity-04",
+            "golomyanka-20261108-12",
+            "golomyanka-20261108-13",
+            "night-fishery2024-20261108-11",
+            "night-fishery2024-20261108-12",
+            "night-fishery2024-20261108-13",
+            "night-fishery2024-20261108-14",
+            "night-reproduction2016-20261108-12",
+            "pressure23-fish-and-biodiversity",
+            "sprint15-stock-methods"
+          ],
+          "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -8095,16 +8175,17 @@
         "sprint08-kos-stage",
         "sprint08-kos-units",
         "sprint09-kos-corroboration",
-        "sprint14-municipal2021"
+        "sprint14-municipal2021",
+        "sprint21-municipal-frame-load"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки."
       ],
-      "body_sha256": "adfd6dd758c9477957ed300fe1368cc7b06137fa46e9a9f1541ee8e651605264",
+      "body_sha256": "5d2397a83ad48a8b9897e6977f379e7f8ae2ad275f06b27545137772f1577927",
       "source_revisions": {
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
@@ -8176,6 +8257,28 @@
             "sprint09-kos-corroboration"
           ],
           "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/municipal-wastewater.md",
+            "sha256": "7502660e6a1f3c5c8e35f1930e0811b878416905fd94f4ab1f876b0daf858b5f",
+            "path": "data/wiki_updates/versions/7502660e6a1f3c5c8e35f1930e0811b878416905fd94f4ab1f876b0daf858b5f.md"
+          },
+          "previous_body_sha256": "adfd6dd758c9477957ed300fe1368cc7b06137fa46e9a9f1541ee8e651605264",
+          "previous_claim_ids": [
+            "municipal-wastewater-knowledge-20261104-1",
+            "municipal-wastewater-knowledge-20261104-2",
+            "municipal-wastewater-knowledge-20261104-3",
+            "municipal-wastewater-knowledge-20261104-4",
+            "municipal-wastewater-knowledge-20261104-5",
+            "pressure23-municipal-wastewater",
+            "sprint08-kos-stage",
+            "sprint08-kos-units",
+            "sprint09-kos-corroboration",
+            "sprint14-municipal2021"
+          ],
+          "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ],
       "reviewed_evidence": [
@@ -8229,6 +8332,21 @@
           "source_id": "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB",
           "sha256": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
           "page": 250
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 202
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 203
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 204
         }
       ]
     },
@@ -8415,16 +8533,17 @@
         "hunting-resources-irkutsk-bpt-knowledge-20261104-4",
         "pressure23-hunting-resources-irkutsk-bpt",
         "sprint13-hunting2015-full",
-        "sprint14-hunting2022"
+        "sprint14-hunting2022",
+        "sprint21-hunting-scope"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
-      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта14.",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
       "finding_ids": [],
       "open_questions": [
         "Сопоставимость методов, полнота и независимая подлинность зеркал требуют проверки."
       ],
-      "body_sha256": "8430798f428017902673be51d6be915593be3bea199970a3b347194f03c34958",
+      "body_sha256": "5b206f4774e8445461b6d124b9ece48729b45c1a19d01a53b3a74bbe0a2dfa26",
       "source_revisions": {
         "drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab": "26dc3610938c5b8f91e85b4179ee1092f20aa03684135d0534b8ad2ab9629023",
         "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
@@ -8466,6 +8585,25 @@
             "sprint13-hunting2015-full"
           ],
           "scope": "Спринт14: источниковая партия20конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/hunting-resources-irkutsk-bpt.md",
+            "sha256": "fd1a611c4d267171d9d0b883e22aaaec82bac57d06aee671312f980f02d2a809",
+            "path": "data/wiki_updates/versions/fd1a611c4d267171d9d0b883e22aaaec82bac57d06aee671312f980f02d2a809.md"
+          },
+          "previous_body_sha256": "8430798f428017902673be51d6be915593be3bea199970a3b347194f03c34958",
+          "previous_claim_ids": [
+            "hunting-resources-irkutsk-bpt-knowledge-20261104-1",
+            "hunting-resources-irkutsk-bpt-knowledge-20261104-2",
+            "hunting-resources-irkutsk-bpt-knowledge-20261104-3",
+            "hunting-resources-irkutsk-bpt-knowledge-20261104-4",
+            "pressure23-hunting-resources-irkutsk-bpt",
+            "sprint13-hunting2015-full",
+            "sprint14-hunting2022"
+          ],
+          "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ],
       "reviewed_evidence": [
@@ -8479,6 +8617,21 @@
           "source_id": "drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq",
           "sha256": "6363b7b441d241e4718714b0062a2e011647e14b8219193f0a40a08270568e8e",
           "page": 199
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 215
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 216
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 218
         }
       ]
     },
@@ -10957,6 +11110,29 @@
             "pressure23-fish-artificial-reproduction"
           ],
           "scope": "Спринт20: источниковая партия11конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/fish-artificial-reproduction.md",
+            "sha256": "36837255a0c81ec75eeafa3421ce2d87a761a473faff66ec22af07d8668778f0",
+            "path": "data/wiki_updates/versions/36837255a0c81ec75eeafa3421ce2d87a761a473faff66ec22af07d8668778f0.md"
+          },
+          "previous_body_sha256": "bfd4daec5d63b94c287dfc3fa8aed03ded017cba075de212512aaf9d9bedd843",
+          "previous_claim_ids": [
+            "night-reproduction2016-20261108-01",
+            "night-reproduction2016-20261108-02",
+            "night-reproduction2016-20261108-03",
+            "night-reproduction2016-20261108-04",
+            "night-reproduction2016-20261108-05",
+            "night-reproduction2016-20261108-06",
+            "night-reproduction2016-20261108-07",
+            "night-reproduction2016-20261108-08",
+            "night-reproduction2016-20261108-09",
+            "pressure23-fish-artificial-reproduction",
+            "sprint20-cohort-stages"
+          ],
+          "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ],
       "status": "ai_source_checked",
@@ -10964,7 +11140,7 @@
       "reviewed_at": "2026-11-30",
       "human_confirmation": null,
       "scientific_review_required": true,
-      "body_sha256": "bfd4daec5d63b94c287dfc3fa8aed03ded017cba075de212512aaf9d9bedd843",
+      "body_sha256": "ac3ba022cc09bb50b1c7f654f699e131cff8898987f4da25d6aed8d88cfe48b8",
       "source_revisions": {
         "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
@@ -10981,9 +11157,10 @@
         "night-reproduction2016-20261108-08",
         "night-reproduction2016-20261108-09",
         "pressure23-fish-artificial-reproduction",
-        "sprint20-cohort-stages"
+        "sprint20-cohort-stages",
+        "sprint21-release-funding"
       ],
-      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта20.",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
       "review_method": "Agent reads original text,tables,figures and cached context;not specialist review",
       "reviewed_evidence": [
         {
@@ -11015,6 +11192,16 @@
           "source_id": "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos",
           "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
           "page": 191
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 223
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 224
         }
       ],
       "open_questions": [
@@ -12029,7 +12216,9 @@
         "sprint05-anthropogenic-pressure-baikal-01",
         "sprint05-anthropogenic-pressure-baikal-02",
         "sprint05-anthropogenic-pressure-baikal-03",
-        "sprint05-anthropogenic-pressure-baikal-04"
+        "sprint05-anthropogenic-pressure-baikal-04",
+        "sprint21-agri-frame",
+        "sprint21-transport-arithmetic"
       ],
       "scientific_review_required": true,
       "human_confirmation": null,
@@ -12038,8 +12227,8 @@
         "drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB": "9f0ff38111fe9092e96e8bed6e602f92a5b1e63f6cd9bbcb856d76dc3b7fb391",
         "drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8"
       },
-      "coverage": "Выбранные утверждения PDF198–251 доклада 2023 и три прямые сверки с докладами 2021 и 2024.",
-      "body_sha256": "7a5af330207ca789b92d462b41a97a6d4408f46f12a1b24d4bb7890967bafc07",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
+      "body_sha256": "93be7f213d24fb735dcd39ad70a4a719ccaf271dcccb6ebb6a9758fbd616932a",
       "review_history": [
         {
           "at": "2026-11-30",
@@ -12070,6 +12259,115 @@
             "pressure23-comparison-209"
           ],
           "scope": "Добавлены сопоставления и сверки спринта 5."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/anthropogenic-pressure-baikal.md",
+            "sha256": "875da2c1ab03642a47c7089ec4fba02093b6d4f2897806cbe486fb26e9d8a284",
+            "path": "data/wiki_updates/versions/875da2c1ab03642a47c7089ec4fba02093b6d4f2897806cbe486fb26e9d8a284.md"
+          },
+          "previous_body_sha256": "7a5af330207ca789b92d462b41a97a6d4408f46f12a1b24d4bb7890967bafc07",
+          "previous_claim_ids": [
+            "pressure23-synthesis-01",
+            "pressure23-synthesis-02",
+            "pressure23-synthesis-03",
+            "pressure23-synthesis-04",
+            "pressure23-synthesis-05",
+            "pressure23-synthesis-06",
+            "pressure23-synthesis-07",
+            "pressure23-synthesis-08",
+            "pressure23-synthesis-09",
+            "pressure23-synthesis-10",
+            "pressure23-synthesis-11",
+            "pressure23-synthesis-12",
+            "pressure23-synthesis-13",
+            "pressure23-synthesis-14",
+            "pressure23-comparison-187",
+            "pressure23-comparison-188",
+            "pressure23-comparison-209",
+            "sprint05-anthropogenic-pressure-baikal-01",
+            "sprint05-anthropogenic-pressure-baikal-02",
+            "sprint05-anthropogenic-pressure-baikal-03",
+            "sprint05-anthropogenic-pressure-baikal-04"
+          ],
+          "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/anthropogenic-pressure-baikal.md",
+            "sha256": "f30aa21b3ba20395637025e0af9ca840f23b421d7f8d13f1ecbe2771d0ed5d2d",
+            "path": "data/wiki_updates/versions/f30aa21b3ba20395637025e0af9ca840f23b421d7f8d13f1ecbe2771d0ed5d2d.md"
+          },
+          "previous_body_sha256": "c4c76f89809493037bc6f0cc635f421771cb3b34860bcaaf83cec2f4e9fe5a1c",
+          "previous_claim_ids": [
+            "pressure23-synthesis-01",
+            "pressure23-synthesis-02",
+            "pressure23-synthesis-03",
+            "pressure23-synthesis-04",
+            "pressure23-synthesis-05",
+            "pressure23-synthesis-06",
+            "pressure23-synthesis-07",
+            "pressure23-synthesis-08",
+            "pressure23-synthesis-09",
+            "pressure23-synthesis-10",
+            "pressure23-synthesis-11",
+            "pressure23-synthesis-12",
+            "pressure23-synthesis-13",
+            "pressure23-synthesis-14",
+            "pressure23-comparison-187",
+            "pressure23-comparison-188",
+            "pressure23-comparison-209",
+            "sprint05-anthropogenic-pressure-baikal-01",
+            "sprint05-anthropogenic-pressure-baikal-02",
+            "sprint05-anthropogenic-pressure-baikal-03",
+            "sprint05-anthropogenic-pressure-baikal-04",
+            "sprint21-agri-frame"
+          ],
+          "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
+        }
+      ],
+      "reviewed_evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 211
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 212
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 213
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 228
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 229
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 230
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 231
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 233
         }
       ]
     },
@@ -12262,7 +12560,8 @@
         "sprint08-land",
         "sprint08-coverage-gap",
         "sprint08-regional-composition",
-        "sprint09-oversight-case"
+        "sprint09-oversight-case",
+        "sprint21-detection-versus-recovery"
       ],
       "reviewed_evidence": [
         {
@@ -12444,12 +12743,27 @@
           "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
           "report_year": 2024,
           "page": 236
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 225
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 239
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 240
         }
       ],
       "reviewed_at": "2026-11-30",
-      "body_sha256": "0c0ed8ea55fba553f2cb868945edd1d896dd2ff687acdc5e941730c28d446916",
+      "body_sha256": "a1f4cb0cbbbc75bda4c25db21c2e2e104b8509ddf2ce4ef2ddda5497585deae8",
       "review_method": "Сверка оригинальных страниц и уровней агрегации агентом.",
-      "coverage": "Сохранены прежние блоки и добавлены проверенные утверждения спринта 9.",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
       "review_history": [
         {
           "at": "2026-11-30",
@@ -12474,6 +12788,30 @@
             "sprint08-regional-composition"
           ],
           "scope": "Спринт 9, пообъектная сверка."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/environmental-governance-baikal.md",
+            "sha256": "21a8eae4e8c9fd9c95bab135a1ea1bbf568f333e2c4ee1538c8a5410446b5938",
+            "path": "data/wiki_updates/versions/21a8eae4e8c9fd9c95bab135a1ea1bbf568f333e2c4ee1538c8a5410446b5938.md"
+          },
+          "previous_body_sha256": "0c0ed8ea55fba553f2cb868945edd1d896dd2ff687acdc5e941730c28d446916",
+          "previous_claim_ids": [
+            "sprint08-regimes",
+            "sprint08-rates",
+            "sprint08-payments",
+            "sprint08-regional",
+            "sprint08-funding",
+            "sprint08-irkkos",
+            "sprint08-stocking",
+            "sprint08-monitor",
+            "sprint08-land",
+            "sprint08-coverage-gap",
+            "sprint08-regional-composition",
+            "sprint09-oversight-case"
+          ],
+          "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ]
     },
@@ -12513,7 +12851,8 @@
         "sprint09-steklozavod",
         "sprint09-modonkul",
         "sprint09-manganese",
-        "sprint09-listvyanka"
+        "sprint09-listvyanka",
+        "sprint21-bam-quality-subset"
       ],
       "reviewed_evidence": [
         {
@@ -12701,12 +13040,47 @@
           "sha256": "557959d2c8996b990487e9d2acd501ca4048f29e3c7a6fe27e49f8fc1c554fd8",
           "report_year": 2024,
           "page": 236
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 248
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 249
         }
       ],
-      "body_sha256": "2ef1aec7f92f4c69dd61f17922a5f0f1c4ff8824c0010b499a5e9f8ca051ff78",
+      "body_sha256": "81bbce76755cc5d67bf09035b1c012ffd01dbf8a21128e396cafa2ddc46788d1",
       "reviewed_at": "2026-11-30",
       "review_method": "Сверка оригинальных страниц и уровней агрегации агентом.",
-      "coverage": "Сохранены прежние блоки и добавлены проверенные утверждения спринта 9."
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
+      "review_history": [
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/environmental-outcomes-baikal.md",
+            "sha256": "b110cdef47c00e29c4df62dd56e742f20d534ba872b58dc10f324c9c527b87c8",
+            "path": "data/wiki_updates/versions/b110cdef47c00e29c4df62dd56e742f20d534ba872b58dc10f324c9c527b87c8.md"
+          },
+          "previous_body_sha256": "2ef1aec7f92f4c69dd61f17922a5f0f1c4ff8824c0010b499a5e9f8ca051ff78",
+          "previous_claim_ids": [
+            "sprint09-irkutsk-stages",
+            "sprint09-regional-masses",
+            "sprint09-irkutsk-flows",
+            "sprint09-zabaikal-projects",
+            "sprint09-ulan-ude",
+            "sprint09-bcbk-physical",
+            "sprint09-kholboldzhino",
+            "sprint09-steklozavod",
+            "sprint09-modonkul",
+            "sprint09-manganese",
+            "sprint09-listvyanka"
+          ],
+          "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
+        }
+      ]
     },
     "syntheses/integrated-environmental-state-baikal-2015-2025.md": {
       "status": "ai_source_checked",
@@ -12738,7 +13112,8 @@
         "sprint17-reporting-network",
         "sprint18-scope-versus-trend",
         "sprint19-scope-not-ecosystem-trend",
-        "sprint20-administrative-versus-ecological"
+        "sprint20-administrative-versus-ecological",
+        "sprint21-administrative-breaks"
       ],
       "source_revisions": {
         "drive-1jl98YhWpGzbTkJXflFXv0fHB7yKqPRJr": "80935438545af9b1fd55811ea6b4345822b62301ba472e71e76f1a67f7b4967d",
@@ -13211,10 +13586,35 @@
           "source_id": "drive-1VJ2SzyWQ_xLpzOX-SR09GB7_oAI1GYr0",
           "sha256": "60ccb6065b32d959457faf9745023d763c9f6641ad7c9c8cdee7a88fea454139",
           "page": 222
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 202
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 213
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 240
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 242
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "page": 249
         }
       ],
-      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта20.",
-      "body_sha256": "39fd1e82eb1c4620f29c76204ccd8fb24971d142e68a0ab3a8a32bdf2db95b71",
+      "coverage": "Сохранены прежние утверждения; добавлена проверенная источниковая партия спринта21.",
+      "body_sha256": "0444a6e4d44dec55206e559a9e85520c37d4da76d3fe0d55870589e6c32f21df",
       "review_history": [
         {
           "at": "2026-12-02",
@@ -13494,6 +13894,42 @@
             "sprint19-scope-not-ecosystem-trend"
           ],
           "scope": "Спринт20: источниковая партия11конспектов; прежние утверждения сохранены."
+        },
+        {
+          "at": "2026-12-03",
+          "archived_article": {
+            "article": "syntheses/integrated-environmental-state-baikal-2015-2025.md",
+            "sha256": "5879e6e84bfd1d3221a4e013669986b5dc880bb83260f411373f96338d7d6e7b",
+            "path": "data/wiki_updates/versions/5879e6e84bfd1d3221a4e013669986b5dc880bb83260f411373f96338d7d6e7b.md"
+          },
+          "previous_body_sha256": "39fd1e82eb1c4620f29c76204ccd8fb24971d142e68a0ab3a8a32bdf2db95b71",
+          "previous_claim_ids": [
+            "sprint10-integrated-01",
+            "sprint10-integrated-02",
+            "sprint10-integrated-03",
+            "sprint10-integrated-04",
+            "sprint10-integrated-05",
+            "sprint10-integrated-06",
+            "sprint10-integrated-07",
+            "sprint10-integrated-08",
+            "sprint10-integrated-09",
+            "sprint10-integrated-10",
+            "sprint10-integrated-11",
+            "sprint10-integrated-12",
+            "sprint10-integrated-13",
+            "sprint10-integrated-14",
+            "sprint12-integrated-ground",
+            "sprint12-integrated-norm",
+            "sprint13-egp-integrated",
+            "sprint14-integrated14",
+            "sprint15-integration15",
+            "sprint16-hydrobiology16",
+            "sprint17-reporting-network",
+            "sprint18-scope-versus-trend",
+            "sprint19-scope-not-ecosystem-trend",
+            "sprint20-administrative-versus-ecological"
+          ],
+          "scope": "Спринт21: источниковая партия11конспектов; прежние утверждения сохранены."
         }
       ],
       "review_method": "Native-текст, оригинальные изображения, таблицы и ограничения проверены агентом."
@@ -18225,7 +18661,16 @@
       "source_versions": [
         "Доклад 2023, drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi, PDF195, 196."
       ],
-      "next_step": "Нужны авторская таблица и единицы верхних строк: 81931/2598 против 76,51 км³, боковой 37875/1201 и суммарный 106150/3366 против названного в прозе общего 38,09 км³. Отдельно проверить формат 4571, 4561 и 3623."
+      "next_step": "Нужны авторская таблица и единицы верхних строк: 81931/2598 против 76,51 км³, боковой 37875/1201 и суммарный 106150/3366 против названного в прозе общего 38,09 км³. Отдельно проверить формат 4571, 4561 и 3623.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint21",
+          "status": "requires_source_or_methodological_review",
+          "reason": "Повторная сверка оригинальных страниц 2023 года; альтернативные значения и ограничения сохранены. Официальное исправление не получено.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ]
     },
     {
       "id": "cascade2023-level",
@@ -18332,7 +18777,16 @@
       "source_versions": [
         "Доклад 2023, drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi, PDF195, 196, 197."
       ],
-      "next_step": "Сверить первичный ряд и осреднение 457,14/457,15 м ТО, а также применение отметок 456,0–457,0 и 455,54–457,85 при различной водности и подпись «УВ макс 456,0»."
+      "next_step": "Сверить первичный ряд и осреднение 457,14/457,15 м ТО, а также применение отметок 456,0–457,0 и 455,54–457,85 при различной водности и подпись «УВ макс 456,0».",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint21",
+          "status": "requires_source_or_methodological_review",
+          "reason": "Повторная сверка оригинальных страниц 2023 года; альтернативные значения и ограничения сохранены. Официальное исправление не получено.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ]
     },
     {
       "id": "cascade2023-energy",
@@ -18823,7 +19277,16 @@
       "source_versions": [
         "Доклад 2023, PDF 228, 230."
       ],
-      "next_step": "Таблица 1.3.7.1.1 даёт 337 и 401. Вывод сообщает +16 %, расчёт (401 − 337) / 337 × 100 даёт около 19,0 %. Нужна база расчёта; оба сообщения сохранены."
+      "next_step": "Таблица 1.3.7.1.1 даёт 337 и 401. Вывод сообщает +16 %, расчёт (401 − 337) / 337 × 100 даёт около 19,0 %. Нужна база расчёта; оба сообщения сохранены.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint21",
+          "status": "requires_source_or_methodological_review",
+          "reason": "Повторная сверка оригинальных страниц 2023 года; альтернативные значения и ограничения сохранены. Официальное исправление не получено.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ]
     },
     {
       "id": "pressure23-fish",
@@ -18866,7 +19329,16 @@
       "source_versions": [
         "Доклад 2023, PDF 221, 222, 225, 226."
       ],
-      "next_step": "Таблица 1.3.5.1 даёт 547,7 и 553,1 т, а заключение говорит о снижении общего объёма за счёт омуля и плотвы. Снижение отдельных строк не подтверждает снижение итога. Нужны период сравнения и правила включения видов."
+      "next_step": "Таблица 1.3.5.1 даёт 547,7 и 553,1 т, а заключение говорит о снижении общего объёма за счёт омуля и плотвы. Снижение отдельных строк не подтверждает снижение итога. Нужны период сравнения и правила включения видов.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint21",
+          "status": "requires_source_or_methodological_review",
+          "reason": "Повторная сверка оригинальных страниц 2023 года; альтернативные значения и ограничения сохранены. Официальное исправление не получено.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ]
     },
     {
       "id": "pressure23-tourism",
@@ -18895,7 +19367,16 @@
       "source_versions": [
         "Доклад 2023, PDF 234, 235."
       ],
-      "next_step": "Таблица 1.3.8.1 даёт 1700,6 и 1553,3 тыс. чел.; проза говорит о росте на 13 %. При базе 2022 получается (1553,3 − 1700,6) / 1700,6 ≈ −8,66 %. Нужна единая методика, учитывая сноску об изменении статистики."
+      "next_step": "Таблица 1.3.8.1 даёт 1700,6 и 1553,3 тыс. чел.; проза говорит о росте на 13 %. При базе 2022 получается (1553,3 − 1700,6) / 1700,6 ≈ −8,66 %. Нужна единая методика, учитывая сноску об изменении статистики.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint21",
+          "status": "requires_source_or_methodological_review",
+          "reason": "Повторная сверка оригинальных страниц 2023 года; альтернативные значения и ограничения сохранены. Официальное исправление не получено.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ]
     },
     {
       "id": "pressure23-mass",
@@ -18924,7 +19405,16 @@
       "source_versions": [
         "Доклад 2023, PDF 245, 251."
       ],
-      "next_step": "57,11 → 64,63 т, в заключении +11,6 %. Если база 2022 равна 57,11 т, расчёт (64,63 − 57,11) / 57,11 × 100 даёт 13,17 %. Нужны исходные формы и согласованный знаменатель."
+      "next_step": "57,11 → 64,63 т, в заключении +11,6 %. Если база 2022 равна 57,11 т, расчёт (64,63 − 57,11) / 57,11 × 100 даёт 13,17 %. Нужны исходные формы и согласованный знаменатель.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint21",
+          "status": "requires_source_or_methodological_review",
+          "reason": "Повторная сверка оригинальных страниц 2023 года; альтернативные значения и ограничения сохранены. Официальное исправление не получено.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ]
     },
     {
       "id": "pressure23-catch-scopes",
@@ -18962,7 +19452,16 @@
       "source_versions": [
         "Доклад 2023, PDF 221, 223, 224."
       ],
-      "next_step": "90,0 т омуля и нижняя граница любительского лова 120 т имеют разную основу. 982 тыс. осетров и 0,81 млн осетров по госзаданию имеют разный охват. Требуются ведомости целей изъятия и выпуска, пересечения программ и метод оценки любительского лова."
+      "next_step": "90,0 т омуля и нижняя граница любительского лова 120 т имеют разную основу. 982 тыс. осетров и 0,81 млн осетров по госзаданию имеют разный охват. Требуются ведомости целей изъятия и выпуска, пересечения программ и метод оценки любительского лова.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint21",
+          "status": "requires_source_or_methodological_review",
+          "reason": "Повторная сверка оригинальных страниц 2023 года; альтернативные значения и ограничения сохранены. Официальное исправление не получено.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ]
     },
     {
       "id": "pressure23-drinking",
@@ -19005,7 +19504,16 @@
       "source_versions": [
         "Доклад 2023, PDF 205, 206, 207, 208."
       ],
-      "next_step": "Таблицы 1.3.2.5 и 1.3.2.6 дают разные программы отбора и по две колонки на тип объекта. Количество несоответствий определяется внутри соответствующей выборки. Для сравнения субъектов нужны сопоставимые рамки отбора и полный охват."
+      "next_step": "Таблицы 1.3.2.5 и 1.3.2.6 дают разные программы отбора и по две колонки на тип объекта. Количество несоответствий определяется внутри соответствующей выборки. Для сравнения субъектов нужны сопоставимые рамки отбора и полный охват.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint21",
+          "status": "requires_source_or_methodological_review",
+          "reason": "Повторная сверка оригинальных страниц 2023 года; альтернативные значения и ограничения сохранены. Официальное исправление не получено.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ]
     },
     {
       "id": "pressure23-bottling",
@@ -19025,7 +19533,16 @@
       "source_versions": [
         "Доклад 2023, PDF 227."
       ],
-      "next_step": "132,34 тыс. м³ в таблице 1.3.6.1 — фактический забор; 132,34 млн л в прозе — производство. Числа эквивалентны по единицам, но материальный баланс не приведён. Нужны журналы водозабора и розлива."
+      "next_step": "132,34 тыс. м³ в таблице 1.3.6.1 — фактический забор; 132,34 млн л в прозе — производство. Числа эквивалентны по единицам, но материальный баланс не приведён. Нужны журналы водозабора и розлива.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint21",
+          "status": "requires_source_or_methodological_review",
+          "reason": "Повторная сверка оригинальных страниц 2023 года; альтернативные значения и ограничения сохранены. Официальное исправление не получено.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ]
     },
     {
       "id": "pressure23-overlap",
@@ -19077,7 +19594,16 @@
       "source_versions": [
         "Доклад 2023, PDF 203, 204, 245, 246, 250."
       ],
-      "next_step": "ЖКХ, города, БЦБК, Гусиноозёрская ГРЭС и сводки БПТ пересекаются. Отчётные объёмы стоков, массы веществ и передвижные выбросы имеют разные определения. Для объединения нужны идентификаторы респондентов и водоприёмников, категории сброса и правила дедупликации."
+      "next_step": "ЖКХ, города, БЦБК, Гусиноозёрская ГРЭС и сводки БПТ пересекаются. Отчётные объёмы стоков, массы веществ и передвижные выбросы имеют разные определения. Для объединения нужны идентификаторы респондентов и водоприёмников, категории сброса и правила дедупликации.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint21",
+          "status": "requires_source_or_methodological_review",
+          "reason": "Повторная сверка оригинальных страниц 2023 года; альтернативные значения и ограничения сохранены. Официальное исправление не получено.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ]
     },
     {
       "id": "geea-project-counts",
@@ -19592,7 +20118,16 @@
         "Доклад 2023: PDF260, PDF261, PDF268",
         "Доклад 2024: PDF229"
       ],
-      "next_step": "Получить акты выпусков по видам и стадиям, перечень хозяйств и программ и методику программного индикатора."
+      "next_step": "Получить акты выпусков по видам и стадиям, перечень хозяйств и программ и методику программного индикатора.",
+      "verification_history": [
+        {
+          "at": "2026-12-03",
+          "stage": "sprint21",
+          "status": "requires_source_or_methodological_review",
+          "reason": "Повторная сверка оригинальных страниц 2023 года; альтернативные значения и ограничения сохранены. Официальное исправление не получено.",
+          "audit": "datasets/sprint21_note_audit.json"
+        }
+      ]
     },
     {
       "id": "waste-parcels",
@@ -21049,6 +21584,131 @@
       "conclusion": "PDF49 печатает0,2–53 тыс.экз/м³;конспект исправлен с35 на53. PDF и канонические данные неизменны,предыдущий полный текст архивирован.",
       "next_step": "Сохранять исправление как ошибку производного конспекта,не официальную поправкуPDF.",
       "specialist_required": false
+    },
+    {
+      "id": "sprint21-grayling-estimate-scope",
+      "title": "Хариус 2023: экспертная оценка общего вылова ошибочно названа только неучтённым выловом в конспекте",
+      "status": "resolved_in_wiki",
+      "claim_ids": [
+        "sprint21-grayling-total-correction"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 221,
+          "quote": "1.3. Антропогенные объекты и их влияние на окружающую среду                                                                219\n\n\n          где осуществляется вылов омуля, в основном  в объеме 1411 т, пользователями по официаль-\n          в период его летнего нагула.                ным статистическим данным было добыто всего\n                                                           553,1 т (39 % от разрешенного вылова), что со-\n                                                        ответствует уровню 2022 года (547,7 т), но зна-\n      Основные рыбопромысловые      чительно ниже, чем в 2014-2016 гг. (таблица\n      районы озера Байкал                     1.3.5.1). Снижение общего объема вылова прои-                                                  зошло за счет уменьшения уловов основных\n      включают:                            промысловых видов — омуля и плотвы. С 1 ок-\n                                                      тября 2017 года, в соответствии с принятыми\n              ■                                     изменениями в Правила рыболовства для Бай-               Селенгинский (145 тыс. га),                                                        кальского рыбохозяйственного бассейна, дей-\n              ■                                          ствует запрет на промышленный лов омуля,               Прибайкальский (31 тыс. га),\n                                                     а также введены дополнительные ограничения\n\n              ■                Баргузинский (84 тыс. га),              для традиционного рыболовства коренных ма-\n                                                    лочисленных народов, любительского рыболов-\n              ■               Северобайкальский (62 тыс. га),           ства.\n\n\n              ■               Маломорский (55 тыс. га).             В 2023 году в рамках освоения распределенных\n                                                       квот добыто, по официальным данным, 90,0 т\n                                                   омуля (в 2022 году — 133 т), в том числе в целях\n        Общая   площадь   акватории   с глубинами  искусственного   воспроизводства —   34,0 т\n          от 0 до 100 метров составляет 377 тыс. га, что   (в 2022 году — 75,9 т), при традиционном рыбо-\n          составляет около 12 % от общей площади озе-  ловстве КМНС — 51,0 т (2022 год — 52,2 т), в на-\n           ра. Открытая часть Байкала с большими глуби-  учно-исследовательских  и контрольных   це-\n         нами практически не используется для рыбо-  лях — 5 т. Кроме того, рыбаками-любителями\n          ловства   из-за  специфики  распределения  выловлено не менее 120 т.\n         основных промысловых видов рыб и недоступ-\n          ности для облова разреженных концентраций  Любительский лов, ограничения которого ча-\n          в этих зонах.                                 стично отменены начиная с 2023 года после пя-\n                                                       тилетнего перерыва, регулируется в соответ-\n                                                      ствии    с приказом   Минсельхоза   России\n      Кроме мелководных участков      от 22 июля 2022 г. № 463 «О внесении измене-\n       Байкала, в состав рыбопромыс-  ний в приказ Министерства сельского хозяйства                                                     Российской  Федерации  от 24 апреля  2020\n      ловых районов входят следую-      г. „Об утверждении правил рыболовства для\n     щие водоемы:                          Байкальского рыбохозяйственного бассейна“»                                                     путем установления ограничений по суточному\n                                                       вылову, участкам, срокам и времени лова.\n              ■             В Селенгинском промысловом районе:\n                залив Провал (22 тыс. га), Поскольский   Данные мониторинга любительского рыболов-\n                сор (3,5 тыс. га) и Истокский сор (сор      ства в период подледного лова подтвердили\n                Черкалов) (2,5 тыс. га);                 увеличение численности молодых поколений\n                                                   омуля (в основном, поколения 3+ лет). Уловы\n              ■             В Баргузинском промысловом районе:    рыболовов-любителей на Селенгинском мелко-\n                озеро Арангатуй (6,0 тыс. га), мелко-      водье практически полностью представлены\n               водные участки Чивыркуйского и Бар-    пелагической  морфо-экологической  группой.\n                 гузинского заливов, а также озера      В уловах также преобладали особи высоко-уро-\n                в бассейне реки Баргузин — Б. Тулуто    жайных поколений 2020-2021 гг. рождения. Чис-\n                 (140 га) и Духовое (215 га);               ленность и биомасса омуля в акватории Север-\n                                                         ного Байкала в течение  2021-2023 гг. почти\n              ■             В Северобайкальском промысловом                                                     не изменялась, что дополнительно свидетель-\n                 районе: Ангарский (Северобайкаль-                                                         ствует о стабилизации состояния его запасов\n                 ский) сор (2,3 тыс. га), озеро Иркана                                                      в этой части озера за последние три года.\n                    (1,0 тыс. га) и небольшие озера в бас-\n                сейне рек Верхняя Ангара и Кичера.                                                Также после пятилетнего перерыва с некоторы-\n                                               ми ограничениями возобновлен любительский\n                                                     лов байкальского омуля в летний период (водо-\n         Рыболовство. В 2023 году при распределенных  польное любительское рыболовство). В 2023\n         объемов добычи (вылова) рыбы по разрешени-  году  Ангаро-Байкальским  территориальным\n           ям, оформленным в установленном  порядке,  управлением Росрыболовства и Байкальским"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 222,
+          "quote": "220                                           Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2023 году»\n\n\n   филиалом ФГБНУ «ВНИРО» проведены наблю-  бительского рыболовства в 2023 году, по срав-\n    дения за интенсивностью водопольного люби-  нению с периодом до 2015–2016 гг., не произо-\n    тельского рыболовства на всех предназначен-  шло. Средний объем уловов омуля не превышал\n   ных для этого участках акватории озера Байкал.  разрешенные нормы (5 кг/сутки).\n    Существенного увеличения интенсивности лю-\n\n   Таблица 1.3.5.1.\n  Вылов рыбы в озере Байкал по данным статистики\n  в 2014-2023 гг., тонн\n\n\n\n        Группы и виды     2014           2015           2016            2017           2018           2019          2020           2021           2022          2023\n\n\n                                                                                        Лососевые\n\n         Хариус                              11,3               14,5                10,1                11,9                   11,1                 11,4                11,9               13,3               12,6                 21,1\n\n                                                                                           Сиговые\n\n        Омуль                      839,9            793,2           580,9            198,0               82,1            126,8             135,5            138,0              133,7            90,0\n\n         Сиг                               5,6               9,3                10,1               8,5               12,9                 15,1                 12,1               15,8              16,0                15,7\n\n                                                                                Мелкие пресноводные\n\n         Плотва                         702,7              743,7            610,6           524,0              417,2           268,0           280,4             201,7              175,3             166,7\n\n        Елец                            67,9             59,0             58,8              56,7              61,9               51,9             45,6             32,5             30,0             29,2\n\n        Окунь                        100,9             99,5             94,0              75,0            105,4              84,7             64,8             64,6             60,2             64,0\n\n         Карась                          27,5              31,0              24,7             33,8               28,1             29,6             20,3             25,8             22,9             22,9\n\n                                                                                 Крупные пресноводные\n\n       Щука                           27,0             30,9             33,0             28,3             28,6             35,2             36,8             40,2               38,1             54,0\n\n        Язь                            22,2               14,9              18,9               15,6               18,5               9,8              15,0                17,2               13,3             24,3\n\n         Сазан                            3,0               9,6               9,3                 7,5                18,1                 15,1                17,4             20,0                17,6             20,2\n\n       Лещ                              4,3               2,5               2,5                 5,7                    7,1               3,3                7,0               9,5                  5,1              10,9\n\n        Сом                              3,2                  2,1               0,8               0,5                 1,0               0,3                0,7                  1,2               0,9               3,8\n\n                                                                         В том числе: тресковые\n\n        Налим                           26,1             26,0             20,2               14,3             25,0             22,0             26,0             23,8              22,7             30,3\n\n         Всего                        1841,6           1836,2            1473,9            979,8             817,0            673,2            673,5            603,7              547,7             553,1\n\n\n   Общий вылов мелких пресноводных (плотва,  В 2023 году, по официальным данным, было до-\n    окунь, елец, карась) в 2023 году составил 283 т,  быто 21,1 т байкальского хариуса (в 2022 году —\n    или 51 % от общего объема добычи рыбы в Бай-  12,6 т). По экспертной оценке, вылов байкаль-\n    кале (2022 год — 288 т). Вылов крупных пресно-  ского хариуса с учетом неучтенного в эти годы\n    водных — 20 %, сиговых — 19 %, налима — 6 %,  составлял 20-25 т. Хариус является одним из ос-\n    лососевых рыб — 4 %.                       новных объектов любительского рыболовства\n                                               на Байкале.\n   Объемы добычи других видов рыб, по сравне-\n   нию  с мелкими  пресноводными,  невелики,  Вылов сига в 2023 году составил 16 т, но для\n    но при этом прослеживается общая тенденция  данного вида характерна высокая величина не-\n    увеличения вылова (см. таблицу 1.3.5.1).         учтенного  (незаконного) вылова  (экспертная"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 226,
+          "quote": "224                                           Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2023 году»\n\n\n        2. Численность и биомасса омуля в акватории Северного Байкала в течение\n         2021-2023 гг. почти не изменялась, что дополнительно свидетельствует\n         о стабилизации состояния его запасов в этой части озера за последние\n         три года.\n        3. Существенного увеличения интенсивности любительского рыболовства\n         в 2023 году, по сравнению с периодом до 2015–2016 гг., не произошло.\n        Средний объем уловов омуля не превышал разрешенные нормы\n           (5 кг/сутки).\n        4. Общий вылов мелких пресноводных (плотва, окунь, елец, карась) в 2023\n          году составил 283 т, или 51 % от общего объема добычи рыбы в Байкале\n         (2022 год­ — 288 т). Вылов крупных пресноводных — 20 %, сиговых —\n         19 %, налима — 6 %, лососевых рыб — 4 %. Объемы добычи других ви-\n         дов рыб, по сравнению с мелкими пресноводными, невелики, но при этом\n         прослеживается общая тенденция увеличения вылова.\n        5. В 2023 году организациями всех форм собственности осуществлены вы-\n         пуски молоди (личинок) водных биологических ресурсов в озеро Байкал\n         в количестве 833,19 млн. штук, что почти в 3 раза превышает показатель\n         2022 года. Технологическая схема выпуска рыбоводной продукции омуля\n         в основном личинками, а не подрощенной молодью, соответствует есте-\n         ственному процессу развития, в т.ч. скату в озеро именно личинок омуля,\n         и биологически оправдана.\n        6. Запасы озерно-речного сига в Байкале находятся в крайне напряженном\n          состоянии, существует угроза исчезновения этой формы сига. В целях со-\n         хранения ее генофонда и увеличения численности в пределах естествен-\n         ного ареала необходимо организовать искусственное воспроизводство\n         в объеме, рекомендованном наукой.\n        7. В 2023 году выявлено 4752 правонарушения в области рыболовства\n         и сохранения водных биоресурсов на БПТ, что на 11,5 % больше показа-\n          теля 2022 года (в 2022 году — 4264). На нарушителей наложены штрафы\n         в общей сумме 9180,2 тыс. рублей, что больше показателя 2022 года\n         на 14 % (в 2022 году — 8051,5 тыс. рублей)."
+        }
+      ],
+      "source_versions": {
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
+      },
+      "conclusion": "PDF222: 20–25 т — вылов с учётом неучтённого промысла. Исправлен конспект; прежний полный текст архивирован, PDF и канонические данные неизменны.",
+      "next_step": "Сохранять историю исправления производного конспекта.",
+      "specialist_required": false
+    },
+    {
+      "id": "sprint21-municipal-capacity-arithmetic",
+      "title": "Мощность очистки Иркутской БПТ: 27,15 разности против 27,08 в таблице",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint21-municipal-frame-load"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 202,
+          "quote": "200                                           Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2023 году»\n\n\n  Выводы:\n\n        1. Выбросы в атмосферу от предприятий теплоэнергетики в границах ЭЗАВ\n       БПТ в 2023 году увеличились на 8,2 %. Это было обусловлено увеличени-\n        ем сожженного на ТЭЦ топлива на 8,9 % для выработки электроэнергии\n         на тепловых электрических станциях на покрытие региональных и межре-\n         гиональных нагрузок.\n        2. Водопотребление организациями теплоэнергетической отрасли в преде-\n         лах БЭЗ БПТ в 2023 году по сравнению с предыдущим периодом умень-\n        шилось на территории Республики Бурятия, но увеличилось на террито-\n         рии Иркутской области.\n        3. В границах ЦЭЗ БПТ на территории Республики Бурятии в 2023 году\n         водопотребление не изменилось. В то же время, значительно увеличился\n         водозабор (более чем на треть) и водоотведение (более 40 %) на терри-\n         тории Иркутской области.\n\n\n\n   1.3.2. Жилищно-коммунальное хозяйство\n\n   ■Росводресурсы,\n   ■Роспотребнадзор,\n   ■Управление Роспотребнадзора по Республике Бурятия,\n   ■Управление Роспотребнадзора по Забайкальскому краю\n\n   Формирование объемов водопотребления и во-  На предприятиях ЖКХ в 2023 году по сравне-\n    доотведения  по жилищно-коммунальному  хо-  нию с 2022 годом (таблица 1.3.2.1) наблюдались\n    зяйству (далее — ЖКХ) составляют предприя-  следующие изменения:\n    тия, осуществляющие деятельность по забору,\n    очистке и распределению воды, сбору и обра-      ■                                                      забор воды из водных объектов увели-    ботке сточных вод и предоставляющие соответ-                                                      чился на 16,03 %;   ствующие услуги в этих областях.\n                                                     ■                                                      использование воды на хозяйствен-\n                                                       но-питьевые нужды увеличилось\n  Республика Бурятия                     на 16,19 %;\n                                                     ■                                                      использование воды на производствен-\n   В Республике Бурятия в 2023 году на БПТ охва-        ные нужды увеличилось на 71,67 %;\n    чено  государственным  учетом  49 объектов      ■  отведение сточных вод в поверхностные\n   ЖКХ, в 2022 году таких объектов было 41.            водные объекты увеличилось на 0,12 %."
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 203,
+          "quote": "1.3. Антропогенные объекты и их влияние на окружающую среду                                                                201\n\n      Таблица 1.3.2.1.\n      Основные показатели использования водных ресурсов предприя-\n      тиями жилищно-коммунального хозяйства Республики Бурятия\n      в границах БПТ в 2022 и 2023 годах, млн. м³ / год\n\n                     Показатели                                                                                                 Год                                      изменения к 2022 г.\n                                                                                                    2022                  2023                   млн. м³ / год         %\n\n                      Забрано воды из водных объектов, всего -                                                                   36,56                    42,42                        5,86                  16,03\n\n                        в том числе из подземных источников -                                                                      34,56                    40,39                        5,83                    16,87\n\n                      Использовано свежей воды, всего                                                                               23,47                     27,92                        4,45                  18,96\n\n                       из них:                                                                                              20,08                    23,33                        3,25                    16,19\n\n                        -хозяйственно-питьевые\n\n                       -производственные                                                                                                  1,20                      2,06                       0,86                      71,67\n\n                     Сброшено сточных и коллекторно-дренажных вод в поверхностные водные                                             24,71                      24,74                       0,03                     0,12\n                       объекты, всего\n\n                        в том числе:                                                                                                         24,71                      24,74                       0,03                     0,12\n\n                     требующих очистки, всего\n\n                       из них:                                                                                                                                                     -                                    -                                       -                                -\n\n                     сброшено без очистки\n\n                       недостаточно очищенных                                                                                             24,71                      24,74                       0,03                     0,12\n\n                      нормативно очищенных                                                                                                                                -                                    -                                       -                                -\n\n                     Мощность очистных сооружений со сбросом в водные объекты                                                 94,80                    94,60                        -0,20                     -0,21\n\n\n\n\n\n                                                           ■         Увеличение водопотребления связано с пере-        из поверхностных источников —\n         ходом части респондентов на наиболее водоем-         0,86 млн. м³ воды (в 2022 году —\n         кий вид экономической деятельности ОКВЭД2,         0,85 млн. м³ воды).\n         а также с увеличением потребления воды насе-\n          лением.\n                                                    Водоотведение осуществлялось 5 предприятия-\n        В административных границах Республики Бу-  ми. Общий объем отведенных сточных вод в по-\n          рятия в ЦЭЗ БПТ водопотребление составило  верхностные водные объекты за 2023 год соста-\n           4,27 млн. м³, что на 0,65 млн. м³ (17,96 %) боль-  вил 1,45 млн. м³, в 2022 год был зафиксирован\n          ше, чем в 2022 году, в том числе:               аналогичный показатель — 1,45 млн. м³. Пока-\n                                                      затели сброса загрязняющих веществ в поверх-\n              ■                                      ностные водные объекты предприятиями ЖКХ                из подземных водных объектов —                                                    Республики Бурятия в границах БПТ приведены                  3,41 млн. м³ (в 2022 году — 2,77 млн.                                                      в таблице 1.3.2.2.                 м³ воды);\n\n\n         В 2023 году отмечается увеличение объема загрязняющих веществ, посту-\n          пающих со сточными водами в водные объекты БПТ. Основной причиной\n            является снижение эффективности биологической очистки в связи с прове-\n           дением работ по переключению и демонтажу некоторых действующих объек-\n            тов очистки (вторичные отстойники, контактные резервуары) в рамках рекон-\n            струкции правобережных очистных сооружений МУП «Водоканал»\n                  г. Улан-Удэ"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 204,
+          "quote": "202                                           Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2023 году»\n\n   Таблица 1.3.2.2.\n  Сброс загрязняющих веществ в поверхностные водные объекты\n  предприятиями ЖКХ Республики Бурятия в границах БПТ в 2022\n  и 2023 г., т/год\n\n       Виды загрязнений                   БПК полн.          ХПК                Нефте-продук-ты     Взвешенные         Сульфат-анион       Хлорид-анион        Сухой остаток\n                                                                                                (нефть)              вещества            (сульфаты)          (хлориды)\n\n                   БПТ, всего              2023             884,492              2071,576                3,586                771,527            2007,427             1937,464           10584,502\n\n                                    2022             539,898               1657,817                4,458             560,305            1595,656              1763,214           10705,005\n\n           Жилищно-коммунальное         2023              817,682            1884,040               2,866             736,045             1534,357              1703,783           10554,364\n                 хозяйство БПТ\n                                    2022              494,213            1496,345                4,283             537,083             1196,038            1522,529            10686,772\n\n           Жилищно-коммунальное         2023                   13,9                78,497                  0,167                12,891                47,587              89,084               542,157\n               хозяйство ЦЭЗ БПТ\n                                    2022                6,207                35,96                   0,12                        7,11                 38,21                79,96              546,83\n\n\n\n\n                                                     ■  Иркутская область                        из подземных источников — 1,30 млн.                                                           м³ воды, что на 0,02 млн. м³ меньше, чем\n                                                      в 2022 году (1,52 %).   В административных границах Иркутской обла-\n    сти на БПТ государственным учетом охвачено\n    17 респондентов, водопотребление которых со-\n    ставило  111,20 млн.  м³,  что  на 1,93 млн.  м³  Водоотведение в поверхностные водные объек-\n    (1,71 %) меньше, чем в 2022 году, в том числе:   ты в 2023 году составило 110,46 млн. м³, что\n                                               на 8,10 млн. м³ (7,91 %) больше чем в 2022 году.\n\n        ■          из поверхностных источников —                                              Показатели использования водных ресурсов           109,90 млн. м³ воды, что на 1,91 млн.                                              предприятиями ЖКХ Иркутской области в гра-           м³ меньше, чем в 2022 году (1,71 %);                                               ницах БПТ приведены в таблице 1.3.2.3.\n   Таблица 1.3.2.3.\n  Основные показатели использования водных ресурсов предпри-\n  ятиями ЖКХ Иркутской области в границах БПТ в 2022 и 2023\n   годах, млн.м³/год\n\n        Показатели                                                                                        Год                                   изменения к 2022 г.\n                                                                                      2022                  2023                 млн. м³/год        %\n         Забрано воды из водных объектов, всего -                                                                              113,13                       111,20                           -1,93                          -1,71\n\n          в том числе из подземных источников -                                                                                 1,32                        1,30                        -0,02                      -1,52\n\n         Использовано свежей воды, всего                                                                                    69,17                      69,31                          0,14                  0,20\n\n         Использовано на нужды:                                                                                                  12,77                         11,78                        -0,99                       -7,75\n\n          -хозяйственно-питьевые\n\n          -производственные                                                                                             14,55                      15,48                        0,93                   6,39\n\n         Сброшено сточных и коллекторно-дренажных вод в поверхностные водные                                       102,36                     110,46                          8,10                       7,91\n\n          объекты, всего\n\n          в том числе:                                                                                                              101,71                    109,55                          7,84                         7,71\n\n         требующих очистки, всего\n\n          из них:                                                                                                   0,42                        0,41                          -0,01                    -2,38\n\n         сброшено без очистки\n\n          недостаточно очищенных                                                                                     100,61                    108,23                          7,62                       7,57\n\n         нормативно очищенных                                                                                    0,68                     0,90                        0,22                  32,35\n\n         Мощность очистных сооружений со сбросом в водные объекты                                                  188,52                     215,67                       27,08                   14,40"
+        }
+      ],
+      "source_versions": {
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
+      },
+      "conclusion": "PDF204: 215,67−188,52=27,15 млн м³/год. Напечатанные 27,08 сохранены; первичная отчётность не получена.",
+      "next_step": "Нужны первичные формы и официальное пояснение составителей; значения оригинала не заменять.",
+      "specialist_required": true
+    },
+    {
+      "id": "sprint21-road-passenger-total",
+      "title": "Автопассажиры 2023: сумма регионов не равна общему итогу",
+      "status": "requires_source_or_methodological_review",
+      "claim_ids": [
+        "sprint21-transport-arithmetic"
+      ],
+      "evidence": [
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 228,
+          "quote": "226                                           Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2023 году»\n\n   1.3.7. Транспорт\n    1.3.7.1 Байкальский флот\n\n   ■Восточно-Сибирский филиал Российского классификационного общества,\n   ■Главное управление МЧС России по Иркутской области,\n   ■Главное управление МЧС России по Республики Бурятия,\n  ■ФБУ «Администрация Енисейского бассейна внутренних водных путей»,\n  ■АО «Восточно-Сибирское речное пароходство»\n\n\n                                                     ■                                                       грузо-пассажирские суда,    Флот, действующий на озере Байкал и состоя-\n                                                     ■   щий на классификационном учете в 2023 году         научно-исследовательские суда,\n    в Восточно-Сибирском  филиале  Российского      ■  другие суда.\n    классификационного  общества  (ВСФ  РКО),\n    включает следующие категории судов:\n                                       В таблице 1.3.7.1.1 представлены данные клас-\n        ■          буксиры,                             сификационного учета судов на озере Байкал\n        ■          разъездные и прогулочные суда,          за период с 2014 по 2023 годы.\n\n        ■          обстановочные суда,\n\n   Таблица 1.3.7.1.1.\n  Показатели классификационного учета судов на озере Байкал,\n   ед, 2014-2023 гг.\n\n         Показатель                                   2014        2015        2016         2017         2018        2019        2020        2021        2022        2023\n                                                                                   Принадлежность судов:\n\n         ведомственных                                             74          52          43          54          53          46          65            41          52            41\n\n         коммерческих организаций                                     121            131          135           137          148           116          150           97          134              111\n\n          личного пользования                                               71          56          65          89         100            113          136          155            151         249\n\n          Всего                                            266         239         243        280          301          275          351         293          337          401\n\n                                                                            Типы судов, самоходные, в т.ч.:\n\n         буксиры                                           28          26            14              17         20            15            18               11              17           5\n\n         разъездные и прогулочные                                     114          102           116           118           110            74          123            115           118           110\n\n         обстановочные                                       8           5           5           4           6           6          9           3           5           3\n\n          грузо-пассажирские                                    23          25          29         60          94          9           6           5          9           5\n\n          научно-исследовательские                                        7           6           3           4              7           4              7           6              7           6\n\n          другие                                            98           75           76             77          64           167          188          153           181          272\n\n          Всего                                                278         239         243        280          301          275          351         293          337          401\n\n                                                                                             Характер плавания\n\n          перевозка людей                                      33          34          29         60           75          88          102          105            115          219\n\n          хозяйственная деятельность                             245         205          214         220         226           187         249         288         222          182\n\n          Всего                                                278         239         243        280          301          275          351         393          337          401\n\n    Экологическая безопасность судов, включая те,  классификационной   деятельности   Восточ-\n    которые  эксплуатируются  на озере  Байкал,  но-Сибирского филиала Российского классифи-\n    представляет собой одну из ключевых задач  кационного общества (ВСФ РКО). Для достиже-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 229,
+          "quote": "1.3. Антропогенные объекты и их влияние на окружающую среду                                                                227\n\n\n\n\n\n                                                           ■                                                         плавкраны — 6 единиц,         ния этой цели ВСФ РКО проводит техническое\n         наблюдение, которое включает поэтапные про-      ■  специализированные (вспомогательные)\n         верки соблюдения Правил РКО на различных         суда — 5 единиц,\n                                                           ■          этапах —  от строительства  и модернизации        стоечные суда — 27 единиц,\n         до переклассификации и ремонта судов, а так-      ■ баржи для грузоперевозок — 18 единиц.\n        же освидетельствование судов в процессе экс-\n          плуатации.\n                                                  Пассажирскими судами и паромами АО «ВСРП»\n        В ходе освидетельствования судов осуществля-  было  перевезено  686,7  тыс.  пассажирова\n          ется контроль за соблюдением нормативных   (в 2022 году — 452,5 тыс. пассажиров), в том\n          значений выбросов вредных веществ и дымно-  числе на паромах по маршруту Сахюрта —\n          сти газов, выбрасываемых с судовых дизельных   о. Ольхон, — 406,8 тыс. пассажиров  (в 2022\n          двигателей,  в соответствии  с требованиями  году — 376 тыс. пассажиров).\n         Правил РКО. По результатам освидетельство-\n         вания каждому судну выдается свидетельство  Баржами для грузоперевозок было перевезено\n         о предотвращении  загрязнения  окружающей  в 2023 году по озеру Байкал 8916 т.\n          среды. Кроме того, на дизельные двигатели су-\n           дов, после капитального ремонта и проверки  Суда АО «ВСРП» осуществляют сдачу загряз-\n          их соответствия  нормативным  требованиям  ненных хозяйственно-бытовых и подсланевых\n         по выбросам, также оформляется свидетель-  вод на очистку судну комплексной переработки\n          ство о соответствии. Информация о соответ-  отходов (СКПО) «Самотлор» в порту Байкал.\n          ствии маломерных/прогулочных судов требова-  Флот сторонних организаций, занимающийся\n         ниям нормативных значений РКО отражается в  сбором подсланевых вод, обслуживается на ос-\n         Акте классификации и освидетельствовании  нове договорных условий. В 2023 году было сда-\n          маломерного/прогулочного судна.              но  953,9т нефтесодержащей (НВ) и сточной\n                                                         (СВ) воды:\n         Крупнейшим  судовладельцем,  осуществляю-\n        щим хозяйственную деятельность в акватории      ■                                                           НВ: 229,1 т (в том числе со стороннего          озера Байкал, является акционерное общество                                                      флота 9,5 т);          «Восточно-Сибирское  речное  пароходство»\n                                                           ■                                                           СВ: 724,8 т (в том числе со стороннего         (АО «ВСРП»). В 2023 году АО «ВСРП» эксплуа-                                                      флота 93,7 т).          тировал на озере Байкал и реке Ангара 79 плав-\n          средств, в том числе:\n                                                     Контроль за пользованием маломерными суда-\n              ■                                   ми в акватории Байкала осуществляли Главное              паромы — 6 единиц,                                                     управление МЧС России по Иркутской области\n              ■               пассажирские суда — 10 единиц,                                                  и Главное управление МЧС России по Респу-\n              ■               буксиры — 7 единиц,                   блике Бурятия. Основные показатели работы\n                                                    подразделений МЧС указаны в таблице 1.3.7.1.2.\n\n      Таблица 1.3.7.1.2.\n      Основные показатели работы ГИМС по акватории озера Байкал\n       за 2023 год, единицы\n\n\n                     Область / показатель                                                 Иркутская область                 Республика Бурятия                     Всего по акватории Байкала\n\n                    Маломерных судов, состоящих на учете                                                      2239                                  5791                                  8030\n\n                       Баз (сооружений) для маломерных судов                                                                              1                                2                                      3\n\n                    Ледовых переправ                                                                                                     1                               6                                                7\n\n                      Проведено за 2023 год:\n\n                       патрулирований                                                                                      774                              365                                         1139\n\n                      рейдов                                                                            0                              0                                    0\n\n                      выявлено административных правонарушений                                                  258                                      174                                    432"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 230,
+          "quote": "228                                           Государственный доклад «О состоянии озера Байкал и мерах по его охране в 2023 году»\n\n\n   ФБУ «Администрация Енисейского бассейна  баритами судового хода, но не имели освещае-\n    внутренних  водных  путей»  в виде  Ангаро-  мой обстановки.\n    Байкальского филиала в навигационный пери-\n    од 2023 года осуществляло свои функции по со-  Поддержание судоходных условий и гарантиро-\n   держанию и обеспечению безопасности судо-  ванных габаритов судовых ходов на водных пу-\n    ходства на водных путях общей протяженно-  тях бассейна обеспечивалось проведением ком-\n    стью 2707 километров. Из них 2411 километров  плекса работ, включающих русловые изыскания,\n   имели  гарантированные  габариты  судового  траление, установку и содержание судовых на-\n    хода и освещаемую обстановку, в то время как  вигационных огней (СНО), а также дноуглубле-\n    154 километра обладали гарантированными га-  ние.\n\n   Таблица 1.3.7.1.3.\n  Протяженность и категорийность водных путей, количество\n  и сроки действия СНО на озере Байкал, Иркутском водохранили-\n   ще, р.Селенге в 2023 году\n\n\n         Наименование водного    Протяженность,   Гаранти-      Гарантированные   без СНО   Всего знаков,   Плавучие      Плавучие не   Береговые осве-  Береговые не   Дата       Дата\n          пути                   км              рованные     не освещаемые               в том числе:    освещаемые    освещаемые   щаемые, шт.      освещаемые,   открытия   закрытия\n                                              освещаемые                                                     буи, шт          вехи, шт.                          шт.\n\n         Озеро Байкал                     2353        2353                         -              -           83           23             15             43            2  01 июня     10 ноября\n\n          Иркутское водохранилище               74          52                         -       22             18             12                    -             6                    -  15 мая     20 октября\n\n         Перекат Исток Иркутского              6           6                         -              -             19             16                 1              2                    -  15 мая      10 ноября\n         водохранилища\n\n             р. Селенга                           274                    -              154       120            126                     -           8                        -             118  10 мая      10 октября\n\n\n  Выводы:\n\n        1. В 2023 году количество судов внутреннего водного транспорта, зареги-\n         стрированных на озере Байкал и состоящих на классификационном учете\n         в Восточно-Сибирском филиале Российского классификационного обще-\n          ства, составило 401 ед., что на 16 % больше количества судов прошлого\n         года (в 2022 г. —337 ед.). Особенно явный рост происходит в разряде\n         судов для личного пользования — за последние 5 лет отмечается дву-\n         кратный рост количества судов этого типа.\n        2. В 2023 году на 52 % увеличился пассажиропоток, перевозимый паромами\n         и пассажирскими судами АО «ВСРП», до показателя 686,7 тыс. пассажи-\n         ров (в 2022 году — 452,5 тыс. пассажиров).\n        3. Количество маломерных судов, зарегистрированных в акватории озера\n         Байкал в ГИМС Иркутской области и Республики Бурятия составило, со-\n         гласно официальным данным, 8030 ед. За 2023 год сотрудниками ГИМС\n        было проведено 1139 патрулирований и зафиксировано 432 администра-\n         тивных правонарушения."
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 231,
+          "quote": "1.3. Антропогенные объекты и их влияние на окружающую среду                                                                229\n\n           1.3.7.2 Автомобильный транспорт\n        ■Иркутскстат,\n        ■Забайкалкрайстат,\n        ■Бурятстат\n\n         Автомобильный транспорт играет значитель-  отходов, таких как батареи и покрышки, так-\n         ную роль в современном обществе, обеспечивая  же может негативно сказаться на состоянии\n          мобильность и доступность для населения. Од-  экосистем. Несомненно, блага автомобильного\n         нако его влияние на экологическую обстановку  транспорта превышают потенциальный эколо-\n         вызывает серьезные беспокойства. Автомоби-  гический ущерб от его использования. В пре-\n         ли являются одним из основных источников вы-  делах  Байкальского  региона  фиксируется\n          бросов парниковых газов, таких как углекислый  ежегодное увеличение количества автомобиль-\n           газ (CO2), метан (CH4) и оксиды азота (NOx).  ного транспорта, постоянно зарегистрированно-\n         Эти вещества способствуют глобальным изме-   го в границах трех субъектов РФ — Иркутской\n         нениям климата. Кроме того, автомобили вы-  области, Республики Бурятия и Забайкальского\n         брасывают загрязняющие вещества, такие как  края.\n         угарный газ (CO), диоксид серы (SO2) и твер-\n        дые частицы, которые оказывают негативное  Источниками данных выступили сведения, пре-\n          воздействие на качество воздуха и здоровье  доставленные региональными  подразделени-\n          человека.  Автомобильный  транспорт  также  ями Росстата, МВД, а также информация из\n          является источником значительного шумового  Единой  межведомственной  информационно-­\n          загрязнения, особенно в городах. При эксплу-  статистической  системы  (ЕМИСС).  В скоб-\n         атации автомобилей происходит утечка мас-  ках указаны данные непосредственно по БПТ,\n           ла, топлива и других химических веществ, что  в случае их наличия. В некоторых случаях, пре-\n         может привести к загрязнению почвы и водое-  доставление статистических данных закрыто\n          мов. Неправильная утилизация автомобильных  на условиях конфиденциальности этих данных.\n\n      Таблица 1.3.7.2.1.\n      Показатели автомобильного транспорта по субъектам\n      Федерации и в границах БПТ (выделено скобками) в 2021-2023 гг\n\n                     Показатели                         Всего по Байкальскому региону               Иркутская область                   Республика Бурятия                     Забайкальский край\n                      Год                         2021       2022      2023          2021       2022      2023       2021       2022       2023       2021        2022        2023\n\n                       Количество грузовых автомоби-         18,28        17,69            17,26     10,14 (7)     9,12 (5,7)    8,62 (5,8)   3,35 (1,27)   3,28 (1,27)    3,41 (1,31)     4,79 (0,25)    5,29 (0,26)      5,23 (0,32)\n                      лей в организациях всех видов\n                       экономической деятельности\n                      кроме СМП, тыс. шт.\n\n                      Перевезено грузов автотранс-             8,77        9,08           9,83        5,58          5,9         6,29         2,07         2,55         2,78              1,12         0,63            0,76\n                       портом на коммерческой основе\n                      кроме СМП, млн т\n\n                      Перевезено пассажиров, млн чел        164,4         177,2           109,3         95,1        95   89,7 (73,4)   39,7 (2,45)   53,6 (2,33)  63,2 (2,06)       29,6 (3)       28,6 (5)        18,5 (5,2)\n\n                       Количество собственных                          -                -                     -       266,9       270,3        273,9        267,1        267,4       270,5          312,3         318,6           322,7\n                       легковых автомобилей на 1000\n                       жителей, тыс. ш т\n\n\n     Выводы:\n\n              1. Количество грузовых автомобилей в собственности организаций падает\n               год от года, а при этом растет грузопоток, проходящий через Байкаль-"
+        },
+        {
+          "source_id": "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi",
+          "sha256": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066",
+          "report_year": 2023,
+          "page": 233,
+          "quote": "1.3. Антропогенные объекты и их влияние на окружающую среду                                                                231\n\n\n\n\n                      Год                                                        ЦЭЗ                                       БЭЗ                             Итого\n\n                                                   500-метровая водоохранная     Прочие территории              Всего ЦЭЗ\n                                                      зона\n\n                    2019                                                   0,087                             0,107                           0,194                         0,396                         0,590\n\n                  2020                                                0,022                         0,083                           0,105                         0,359                         0,464\n\n                    2021                                                0,022                         0,083                           0,105                           0,357                         0,462\n\n                   2022                                                0,022                         0,083                           0,105                         0,348                         0,453\n\n                   2023                                                0,022                         0,082                           0,104                           0,347                           0,451\n\n                                                                                      Объемы отходов, тыс. т\n\n                    2016                                                2,000                         2,093                         4,093                            15,215                         19,308\n\n                      2017                                                    1,900                         2,024                          3,924                           14,573                           18,497\n\n                    2018                                                     1,896                         2,020                           3,916                            14,413                         18,329\n\n                    2019                                                     1,895                         2,020                            3,915                            14,413                         18,328\n\n                  2020                                                        1,705                           1,892                           3,597                          14,364                             17,961\n\n                    2021                                                        1,705                           1,892                           3,597                          14,356                           17,953\n\n                   2022                                                        1,705                           1,882                            3,587                          14,007                           17,594\n\n                   2023                                                             1,671                            1,844                            3,515                             13,727                           17,242\n\n\n     Выводы:\n\n              1. В 2023 году в сравнении с 2022 годом на БПТ достигнуто уменьшение вы-\n              бросов в атмосферу на 0,1 % и снижение образования отходов от подраз-\n              делений железнодорожного транспорта на 2 %.\n              2. Начиная с 2016 года, отмечается устойчивая тенденция к снижению ан-\n               тропогенного воздействия предприятий железнодорожного транспорта на\n           ЦЭЗ и БЭЗ БПТ.\n\n\n        1.3.8. Туризм и отдых\n       ■Министерство экономического развития и промышленности Иркутской области,\n        ■Агентство по туризму Иркутской области,\n       ■Министерство туризма Республики Бурятия\n\n          Байкал, как самое глубокое и одно из самых  сомненно, само озеро является главной досто-\n         больших по запасу пресной воды озер в мире,  примечательностью. В летние месяцы его воды\n          является  уникальным природным  объектом,  становятся теплым местом для купания, а зи-\n         привлекающим туристов из любого уголка Рос-  мой озеро замерзает, создавая необычные ле-\n         сии и других стран. Кристально чистые воды  дяные пейзажи.\n           озера, восхитительные пейзажи, богатая флора\n         и фауна, а также уникальная культура местных  Вокруг озера расположены три государствен-\n         народов делают озеро Байкал популярным на-  ных  природных  заповедника  (Байкальский,\n         правлением для различных видов туризма. Не-  Байкало–Ленский и Баргузинский) и три нацио-"
+        }
+      ],
+      "source_versions": {
+        "drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi": "da48b7061dc74cdc300213ca2e4b6f0d124ac5aab5aa7f2da84d3c3451d07066"
+      },
+      "conclusion": "PDF231: 89,7+63,2+18,5=171,4 млн против общего 109,3. Разность 62,1 млн — диагностика публикации, а не исправленная статистика.",
+      "next_step": "Нужны первичные формы и официальное пояснение составителей; значения оригинала не заменять.",
+      "specialist_required": true
     }
   ],
   "findings": [

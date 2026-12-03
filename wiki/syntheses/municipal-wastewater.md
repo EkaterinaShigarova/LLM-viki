@@ -92,4 +92,10 @@
 
 [Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/municipal-water.md) · [Источниковые таблицы и ограничения](../../datasets/sprint14_source_tables.json) · [Расчёты](../../datasets/sprint14_arithmetic_checks.csv).
 
+## Рост учётных объёмов и изменение рамки респондентов
+
+В Бурятии на БПТ число учтённых объектов ЖКХ выросло с 41 до 49; источник прямо называет переход части респондентов между видами ОКВЭД2. Сброс 24,71→24,74 млн м³ и масса БПК 494,213→817,682 т/год описывают разные величины и меняющуюся отчётную совокупность. Их различная динамика не позволяет оценить эффект реконструкции как контролируемое изменение эффективности очистки: нет постоянной панели объектов, входных/выходных проб и неопределённостей. Для Иркутской области разность мощностей 215,67−188,52=27,15 млн м³/год расходится с напечатанными 27,08; исходная колонка сохранена. Мощность сооружений не объём фактического сброса и не доказательство ввода или экологического улучшения. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p202](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-202) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p203](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-203) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p204](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-204)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/municipal-services.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
+
 <!-- HUMAN NOTES -->

@@ -126,4 +126,16 @@
 
 [Парные расчёты](../../datasets/sprint05_paired_statistics.csv) · [Расхождение флота](../../docs/figures/sprint05/fleet-2021-discrepancy.png) · [Туризм](tourism-pressure.md) · [Отходы](waste-and-pollution.md).
 
+## Рыбоводство внутри сельскохозяйственного водоучёта
+
+Сельскохозяйственный водоучёт Бурятии охватывает 25 объектов против 24, включая рыбоводные заводы ЦЭЗ. Большереченский завод увеличил опубликованный сброс нормативно чистой воды с 0,52 до 1,13 млн м³; авторы объясняют это полным годом работы после реконструкции. Такой отраслевой агрегат нельзя интерпретировать как расход воды только на растениеводство или как измерение деградации угодий. Для Иркутской ЦЭЗ отдельно зарегистрировано снятие респондента с учёта по критерию охвата. Табличные 100% при переходе требующих очистки вод с нуля до 0,43 млн м³ не воспроизводятся обычной формулой относительного прироста: результат при нулевом основании не определён. Земельные категории муниципалитетов 2015/2019, продукция хозяйств и учёт воды предприятий не образуют один территориально однородный ряд. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p211](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-211) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p212](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-212) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p213](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-213)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/agriculture.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
+
+## Транспортная статистика: проверка общего и региональных итогов
+
+В таблице автотранспорта 2023 сумма региональных пассажирских показателей 89,7+63,2+18,5=171,4 млн человек расходится с общим итогом 109,3 млн на 62,1 млн. Ни один вариант не заменён предположительным исправлением; значения БПТ в скобках отделены от полных субъектов. Рост реестра РКО с 337 до 401 судна по предыдущему году составляет около 18,991%, при напечатанных 16%. Железнодорожные стационарные выбросы 0,453→0,451 тыс. т дают около −0,4415%, при авторских −0,1%. Эти диагностические расхождения не устанавливают экологический тренд; реестры РКО и ГИМС нельзя складывать как непересекающиеся совокупности, а принятые Самотлором воды не являются сбросом в озеро. [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p228](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-228) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p229](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-229) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p230](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-230) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p231](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-231) [drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi:p233](../sources/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi.md#page-233)
+
+[Подробный конспект](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/transport.md) · [Источниковые таблицы и ограничения](../../datasets/sprint21_source_extracts.json) · [Расчёты](../../datasets/sprint21_recalculations.csv).
+
 <!-- HUMAN NOTES -->
