@@ -133,7 +133,7 @@ def build(root=ROOT, output=None, require_local=False):
             context=a['native_context'].replace('[further original context not included in this sample]','')
             for line in context.splitlines():
                 if line.strip() and line.strip() not in native:raise ValueError('Article audit fragment absent from original PDF')
-    write(output,'sprint23_article_audit.csv',[dict(a,current_article_sha256=digest(root/'wiki'/a['article']),current_registered_note_links=[n['path'] for n in notes.values() if a['article'] in n['articles'] and n['source_id']==a['source_id'] and a['pdf_page'] in n['pages']]) for a in article_audit])
+    write(output,'sprint23_article_audit.csv',[dict(a,native_context=json.dumps(a['native_context'],ensure_ascii=False),native_context_encoding='JSON string; exact native whitespace preserved',current_article_sha256=digest(root/'wiki'/a['article']),current_registered_note_links=[n['path'] for n in notes.values() if a['article'] in n['articles'] and n['source_id']==a['source_id'] and a['pdf_page'] in n['pages']]) for a in article_audit])
     inventory=[]
     for path in sorted((root/'datasets').glob('*.csv')):
         kind='calculation' if 'recalculation' in path.name or 'calculations' in path.name else 'comparability' if 'comparability' in path.name else None
