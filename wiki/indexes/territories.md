@@ -361,6 +361,7 @@
 - [2022: численность охотничьих ресурсов и ограничения ЗМУ](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/hunting.md) — доклад 2022.
 - [2023: осадки и снежный покров трёх регионов БПТ — периоды, территории и исключения](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/precipitation-snow-regime.md) — доклад 2023.
 - [2023: температура и сезонные переходы иркутской части БПТ](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/climate-irkutsk.md) — доклад 2023.
+- [Леса иркутской части БПТ: пользование, восстановление и пожары2015](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/forest-irkutsk-fragment-2015.md) — доклад 2015.
 
 ## Исток Ангары
 
@@ -523,6 +524,7 @@
 - [2023: уровенный ход, балансовый фон и весенние ледовые события](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/hydrology.md) — доклад 2023.
 - [2023: Берега, водоохранная зона и гидрохимия по программе Росводресурсов](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/water-resources-monitoring.md) — доклад 2023.
 - [2024: Береговые створы, водоохранная зона и пробы прибрежного Байкала](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/water-resources-monitoring.md) — доклад 2024.
+- [Байкальская нерпа2024: район учёта, экстраполяция и изъятие](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/seal-survey-scope-2024.md) — доклад 2024.
 
 ## Озеро Байкал и Ангара
 

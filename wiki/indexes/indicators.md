@@ -683,6 +683,10 @@
 
 - [2024: лесаБПТ — площади,назначение и использование со всеми таблицами](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/forest-resources-use.md) — доклад 2024.
 
+## Лесной учёт и пожары
+
+- [Леса иркутской части БПТ: пользование, восстановление и пожары2015](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/forest-irkutsk-fragment-2015.md) — доклад 2015.
+
 ## Лесной фонд
 
 - [2024: лесаБПТ — площади,назначение и использование со всеми таблицами](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/forest-resources-use.md) — доклад 2024.
@@ -1297,6 +1301,10 @@
 ## Расчётная площадь загрязнения
 
 - [2025: донные отложения, грунтовая вода и литотипы Байкала](../notes/official-b4e3fcfe0e41e26ea03b/bottom-sediment-monitoring.md) — доклад 2025.
+
+## Расчётная численность нерпы
+
+- [Байкальская нерпа2024: район учёта, экстраполяция и изъятие](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/seal-survey-scope-2024.md) — доклад 2024.
 
 ## Региональная категория качества
 

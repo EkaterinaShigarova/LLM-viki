@@ -13,3 +13,9 @@
 ## Границы регионального учёта
 
 В сводке регионального надзора 1415 проверок по видам, 828 правонарушений, 17 предписаний, 399 наказаний; назначено 1200,3 тыс. руб., уплачено 987,5. Для проверки перехода к мероприятийному учёту 2023 нужны отдельные формы субъектов. [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p275](../../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-275) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p278](../../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-278)
+
+## Федеральные виды,региональная сводка и программный индикатор: спринт 23
+
+98проверок/191нарушение общей федеральной формы отличаются от148/355по видам надзора в окончании таблицы275. Региональные1415проверок и828нарушений на275/278принадлежат другой форме;никакое из этих трёх разбиений не подменено другим. Сноска275об оплате ущерба прошлого периода относится к обозначенной клетке,не ко всем денежным потокам. Показатель277,0034га плана/факта2022не тождественен102,34га объекта или131,23га ретроспективных выводов:противоречия площадей,проверенные в спринте22,сохранены открытыми. Смена форм не доказывает экологический тренд.
+
+[drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p256](../../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-256) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p269](../../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-269) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p270](../../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-270) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p275](../../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-275) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p278](../../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-278)

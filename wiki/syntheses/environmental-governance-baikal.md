@@ -72,4 +72,10 @@
 
 [Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/environmental-governance-selected.md) · [Источниковые таблицы и ограничения](../../datasets/sprint22_source_extracts.json) · [Расчёты](../../datasets/sprint22_recalculations.csv).
 
+## Общая форма, виды надзора и привязка сносок
+
+Сноска 2015 прямо предупреждает:комплексные проверки не обязаны давать тот же итог,что разбиение по направлениям. В 2021 общая федеральная форма содержит 229 проверок/485 нарушений,а окончание формы по видам —356/515;в 2022 соответствующие итоги 98/191 и 148/355. Это разные опубликованные счётные совокупности,не самостоятельные региональные результаты и не показатель распространённости нарушений населения. НаPDF266 доклада 2018 отдельно оговорены наказания без учёта назначенных судом и мероприятия вне формы№1-контроль,а сведения о штрафах прошлых периодов находятся в другом табличном окончанииPDF272. Сноски необходимо связывать со своей клеткой;правило комплексного учёта 2015 может объяснять часть расхождений других лет лишь как гипотеза до получения их форм,а не как доказанное разрешение 121/214 за 2020. [drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab:p287](../sources/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab.md#page-287) [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p266](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-266) [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p272](../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-272) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p274](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-274) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p279](../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-279) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p270](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-270) [drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq:p275](../sources/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq.md#page-275)
+
+[Подробный конспект](../notes/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB/environmental-governance-selected.md) · [Источниковые таблицы и ограничения](../../datasets/sprint23_source_extracts.json) · [Расчёты](../../datasets/sprint23_recalculations.csv).
+
 <!-- HUMAN NOTES -->

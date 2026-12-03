@@ -15,3 +15,9 @@
 ## Границы регионального учёта
 
 Региональный итог: 667 проверок, 563 правонарушения, 186 предписаний и 349 наказаний; назначено 6500,5 тыс. руб., уплачено 2208 тыс. руб. Соседний федеральный итог относится к другим органам. [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p272](../../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-272)
+
+## Разделение сносок федерального и регионального блоков: спринт 23
+
+На PDF266 звёздочка означает,что отдельные административные наказания учтены без назначенных судом;другое примечание перечисляет не вошедшие в форму№1-контроль проверки физических лиц1,рейды98,лицензионные проверки93. Сообщение о штрафах прошлых периодов стоит отдельно наPDF272 в окончании другой таблицы. Эти ограничения нельзя переносить между клетками автоматически. Для показателей175нарушений/146проверок и54совместных проверок Иркутской области при30в общей строке требуются определения единиц и полные ведомственные формы;это не показатель распространённости нарушений населения.
+
+[drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p235](../../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-235) [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p236](../../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-236) [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p265](../../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-265) [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p266](../../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-266) [drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ:p272](../../sources/drive-1QKhC57MB-qveIXhYWKGfSOkTmzdFw_mJ.md#page-272)

@@ -15,3 +15,9 @@
 ## Границы регионального учёта
 
 Итоги 356 проверок и 515 нарушений на странице относятся к продолжению таблицы 2.5.2 федеральных видов надзора. Их нельзя подставить в ряд региональных итогов. [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p279](../../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-279)
+
+## Подтверждение учётных различий: спринт 23
+
+Таблица2.5.1 сообщает229проверок и485нарушений,а окончание федеральной таблицы по видам2.5.2 —356проверок и515нарушений. Это разные опубликованные счётные совокупности,не два независимых региональных результата. Сноска274включает нарушения неисполнения ранее выданных предписаний и исключает сведения о некоторых нарушениях/суммах,рассмотренных судом. Нормативные тексты описывают компетенцию,а не подтверждают фактическое исполнение каждого предписания. Две карты перед§2.5 просмотрены только как контекст,точные значения по цветным точкам не извлекались.
+
+[drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p257](../../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-257) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p258](../../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-258) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p273](../../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-273) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p274](../../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-274) [drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB:p279](../../sources/drive-1oLnz6N8ueMCEL8p2HnPDtT7dx1tAE8RB.md#page-279)

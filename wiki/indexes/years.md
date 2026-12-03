@@ -14,6 +14,7 @@
 - [2015: Избранные таблицы надзора и природоохранных программ](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/environmental-governance-selected.md) — доклад 2015.
 - [2015: Стеклозавод и Закаменск: ранние этапы восстановления](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/industrial-restoration-records.md) — доклад 2015.
 - [2015: Радиационный мониторинг БПТ в 2015 году](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/radiation-2015.md) — доклад 2015.
+- [Леса иркутской части БПТ: пользование, восстановление и пожары2015](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/forest-irkutsk-fragment-2015.md) — доклад 2015.
 
 ## 2016
 
@@ -196,6 +197,7 @@
 - [2024: Климатические условия и опасные явления БПТ в 2024 году](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/climate-2024.md) — доклад 2024.
 - [Подземные воды БПТ: сеть, ресурсы, добыча и качество в 2024](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/groundwater-2024.md) — доклад 2024.
 - [2024: экзогенные процессы БПТ, береговые склоны Ольхона и подтопление](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/exogenous-processes-2024.md) — доклад 2024.
+- [Байкальская нерпа2024: район учёта, экстраполяция и изъятие](../notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/seal-survey-scope-2024.md) — доклад 2024.
 
 ## 2025
 

@@ -77,4 +77,8 @@
 
 [Подробный конспект](../notes/drive-1oYm8VhJ3_eRNdxbrGfLXhf6_vI6s6SJq/air-temperature.md) · [Источниковые таблицы и ограничения](../../datasets/sprint14_source_tables.json) · [Расчёты](../../datasets/sprint14_arithmetic_checks.csv).
 
+## Источниковая цепочка,проверенная в спринте23
+
+[air-temperature](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/air-temperature.md) · [hunting-resources](../notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/hunting-resources.md). Эти связи подтверждают указанные фрагменты;полнота всех утверждений статьи не подразумевается.
+
 <!-- HUMAN NOTES -->

@@ -205,4 +205,8 @@
 
 <!-- CURATED LINKS END -->
 
+## Проверка корпуса — Sprint 23
+
+[Результаты и пределы проверки](../docs/SPRINT_23_CORPUS_COMPLETION_AND_WIKI_AUDIT.md) · [индивидуальная матрица 49 статей](../datasets/sprint23_article_audit.csv). Полный аудит статей ещё не завершён: verified у одной, partial у 48. Два новых подробных конспекта: [лесной фрагмент 2015](notes/drive-1FFG7dMsfKpCRp3yWVm8m2C9vjxK8ATab/forest-irkutsk-fragment-2015.md) и [нерпа 2024](notes/drive-1y2zBx9zaIIBEdcyHf7kwIwOOaA-uaeos/seal-survey-scope-2024.md).
+
 <!-- HUMAN NOTES -->

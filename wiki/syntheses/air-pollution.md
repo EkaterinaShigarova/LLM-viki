@@ -157,4 +157,8 @@
 
 [Подробный конспект](../notes/drive-1ScikzOKs0VW7ZZS1XWKyoOfcHeYklUEP/air-monitoring.md) · [Источниковые таблицы и ограничения](../../datasets/sprint20_source_extracts.json) · [Расчёты](../../datasets/sprint20_recalculations.csv).
 
+## Источниковая цепочка,проверенная в спринте23
+
+[anthropogenic-assessment](../notes/drive-1C-SRfbklf00M5rsLajYO_2nFCdmCL1fi/anthropogenic-assessment.md). Эти связи подтверждают указанные фрагменты;полнота всех утверждений статьи не подразумевается.
+
 <!-- HUMAN NOTES -->
